@@ -2,16 +2,6 @@ package marketdata
 
 import "fmt"
 
-type DailyBar struct {
-	Symbol         string
-	Open           float64
-	High           float64
-	Low            float64
-	Close          float64
-	Volume         uint64
-	AdjustmentType string
-}
-
 func ValidateBar(bar DailyBar) error {
 	if bar.Symbol == "" {
 		return fmt.Errorf("empty symbol")

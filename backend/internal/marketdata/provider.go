@@ -6,12 +6,12 @@ import (
 )
 
 type Instrument struct {
-	Symbol       string
-	CompanyName  string
-	ExchangeCode string
-	AssetClass   string
+	Symbol        string
+	CompanyName   string
+	ExchangeCode  string
+	AssetClass    string
 	ListingStatus string
-	SourceID     string
+	SourceID      string
 }
 
 type DailyBar struct {
