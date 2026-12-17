@@ -19,6 +19,22 @@ type Config struct {
 	Version    string
 	DB         DBConfig
 	MarketData MarketDataConfig
+	Telegram   TelegramConfig
+	Security   SecurityConfig
+}
+
+// TelegramConfig holds server-side Telegram Bot API credentials (never sent to browsers).
+type TelegramConfig struct {
+	BotToken   string
+	ChatID     string
+	APIBaseURL string
+	Enabled    bool
+}
+
+// SecurityConfig holds API hardening knobs.
+type SecurityConfig struct {
+	AdminAPIToken string
+	RateLimitRPM  int
 }
 
 // DBConfig holds MySQL connection and pool settings.
@@ -89,6 +105,13 @@ func Load() (*Config, error) {
 	if err != nil || batchSize < 1 {
 		return nil, fmt.Errorf("invalid SYNC_BATCH_SIZE")
 	}
+	rpm, err := envInt("API_RATE_LIMIT_RPM", 120)
+	if err != nil || rpm < 10 {
+		return nil, fmt.Errorf("invalid API_RATE_LIMIT_RPM")
+	}
+
+	tgToken := strings.TrimSpace(os.Getenv("TELEGRAM_BOT_TOKEN"))
+	tgChat := strings.TrimSpace(os.Getenv("TELEGRAM_CHAT_ID"))
 
 	return &Config{
 		Env:      envOr("APP_ENV", "development"),
@@ -96,7 +119,7 @@ func Load() (*Config, error) {
 		Port:     envOr("APP_PORT", "3100"),
 		Timezone: tz,
 		Location: loc,
-		Version:  envOr("APP_VERSION", "0.1.0-phase1"),
+		Version:  envOr("APP_VERSION", "1.0.0"),
 		DB: DBConfig{
 			Host:            envOr("DB_HOST", "127.0.0.1"),
 			Port:            envOr("DB_PORT", "3306"),
@@ -120,6 +143,16 @@ func Load() (*Config, error) {
 			RateLimitRPS:     rps,
 			SyncBatchSize:    batchSize,
 		},
+		Telegram: TelegramConfig{
+			BotToken:   tgToken,
+			ChatID:     tgChat,
+			APIBaseURL: strings.TrimRight(envOr("TELEGRAM_API_BASE_URL", "https://api.telegram.org"), "/"),
+			Enabled:    tgToken != "" && tgChat != "",
+		},
+		Security: SecurityConfig{
+			AdminAPIToken: strings.TrimSpace(os.Getenv("ADMIN_API_TOKEN")),
+			RateLimitRPM:  rpm,
+		},
 	}, nil
 }
 
@@ -139,6 +172,8 @@ func (c *Config) Secrets() []string {
 		c.DB.Password,
 		c.MarketData.DataCedarAPIKey,
 		c.MarketData.APICoIDAPIKey,
+		c.Telegram.BotToken,
+		c.Security.AdminAPIToken,
 	}
 	var out []string
 	for _, s := range candidates {

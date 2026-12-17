@@ -13,6 +13,9 @@ import (
 	"syscall"
 	"time"
 
+	"github.com/wahyudi-komite/idx-swing/backend/internal/api"
+	"github.com/wahyudi-komite/idx-swing/backend/internal/backtest"
+	"github.com/wahyudi-komite/idx-swing/backend/internal/calendar"
 	"github.com/wahyudi-komite/idx-swing/backend/internal/config"
 	"github.com/wahyudi-komite/idx-swing/backend/internal/database"
 	"github.com/wahyudi-komite/idx-swing/backend/internal/health"
@@ -20,7 +23,9 @@ import (
 	"github.com/wahyudi-komite/idx-swing/backend/internal/marketdata"
 	"github.com/wahyudi-komite/idx-swing/backend/internal/marketdata/providers/apicoid"
 	"github.com/wahyudi-komite/idx-swing/backend/internal/marketdata/providers/datacedar"
+	"github.com/wahyudi-komite/idx-swing/backend/internal/notify"
 	"github.com/wahyudi-komite/idx-swing/backend/internal/ohlcv"
+	"github.com/wahyudi-komite/idx-swing/backend/internal/scanner"
 	syncsvc "github.com/wahyudi-komite/idx-swing/backend/internal/sync"
 	"github.com/wahyudi-komite/idx-swing/backend/migrations"
 )
@@ -38,11 +43,11 @@ func main() {
 
 	if command == "version" {
 		cfg, err := config.Load()
-		ver := "0.1.0-phase1"
+		ver := "1.0.0"
 		if err == nil {
 			ver = cfg.Version
 		}
-		fmt.Printf("idx-scanner %s (Go + Chi + MySQL 8)\n", ver)
+		fmt.Printf("idx-scanner %s (Go + Chi + MySQL 8 | Phases 1-5)\n", ver)
 		return
 	}
 
@@ -68,8 +73,18 @@ func main() {
 			logger.Error("sync failed", "error", cfg.Redact(err.Error()))
 			os.Exit(1)
 		}
+	case "scan":
+		if err := runScan(cfg, logger, args); err != nil {
+			logger.Error("scan failed", "error", cfg.Redact(err.Error()))
+			os.Exit(1)
+		}
+	case "backtest":
+		if err := runBacktest(cfg, logger, args); err != nil {
+			logger.Error("backtest failed", "error", cfg.Redact(err.Error()))
+			os.Exit(1)
+		}
 	default:
-		logger.Error("unknown command; use serve, migrate, sync, or version", "command", command)
+		logger.Error("unknown command; use serve, migrate, sync, scan, backtest, or version", "command", command)
 		os.Exit(2)
 	}
 }
@@ -104,6 +119,16 @@ func runServe(cfg *config.Config, logger *slog.Logger) error {
 	instRepo := instruments.NewMySQLRepository(db)
 	ohlcvRepo := ohlcv.NewMySQLRepository(db)
 	syncRepo := syncsvc.NewMySQLRepository(db)
+	scannerRepo := scanner.NewMySQLRepository(db)
+	btRepo := backtest.NewMySQLRepository(db)
+	notifRepo := notify.NewMySQLRepository(db)
+
+	cal := calendar.New(nil, cfg.Location)
+	calCtx, calCancel := context.WithTimeout(context.Background(), 2*time.Second)
+	if loaded, err := calendar.LoadFromDB(calCtx, db, cfg.Location); err == nil {
+		cal = loaded
+	}
+	calCancel()
 
 	healthSvc := health.NewService(health.ServiceParams{
 		PingDB: func(ctx context.Context) error {
@@ -119,20 +144,32 @@ func runServe(cfg *config.Config, logger *slog.Logger) error {
 		Location:         cfg.Location,
 		Version:          cfg.Version,
 	})
-	handler := health.NewHandler(healthSvc, instRepo, syncRepo, logger)
+
+	srv := api.NewServer(api.Dependencies{
+		Config:       cfg,
+		HealthSvc:    healthSvc,
+		Instruments:  instRepo,
+		OHLCV:        ohlcvRepo,
+		SyncRepo:     syncRepo,
+		ScannerRepo:  scannerRepo,
+		BacktestRepo: btRepo,
+		NotifyRepo:   notifRepo,
+		Calendar:     cal,
+		Logger:       logger,
+	})
 
 	server := &http.Server{
 		Addr:              cfg.ListenAddr(),
-		Handler:           handler.Router(),
+		Handler:           srv.Router(),
 		ReadHeaderTimeout: 5 * time.Second,
-		ReadTimeout:       10 * time.Second,
-		WriteTimeout:      20 * time.Second,
+		ReadTimeout:       15 * time.Second,
+		WriteTimeout:      25 * time.Second,
 		IdleTimeout:       60 * time.Second,
 	}
 
 	errCh := make(chan error, 1)
 	go func() {
-		logger.Info("starting HTTP API", "addr", cfg.ListenAddr(), "env", cfg.Env, "timezone", cfg.Timezone)
+		logger.Info("starting HTTP API", "addr", cfg.ListenAddr(), "env", cfg.Env, "timezone", cfg.Timezone, "version", cfg.Version)
 		errCh <- server.ListenAndServe()
 	}()
 
@@ -216,10 +253,12 @@ func runSync(cfg *config.Config, logger *slog.Logger, args []string) error {
 		return fmt.Errorf("connect mysql: %w", err)
 	}
 
+	syncRepo := syncsvc.NewMySQLRepository(db)
+	notifSvc := notify.NewTelegramService(cfg.Telegram, notify.NewMySQLRepository(db), cfg.Redact)
 	svc := syncsvc.NewService(
 		instruments.NewMySQLRepository(db),
 		ohlcv.NewMySQLRepository(db),
-		syncsvc.NewMySQLRepository(db),
+		syncRepo,
 		cfg.MarketData.SyncBatchSize,
 		cfg.Redact,
 	)
@@ -254,16 +293,10 @@ func runSync(cfg *config.Config, logger *slog.Logger, args []string) error {
 	if *syncType == "all" || *syncType == "instruments" {
 		summary, err := svc.SyncInstruments(ctx, prov)
 		if err != nil {
+			notifSvc.NotifyOperationalAlert(ctx, fmt.Sprintf("sync-inst:%s:%s", prov.Name(), toDate.Format("2006-01-02")), "Instrument Sync Failed", err.Error())
 			return err
 		}
-		logger.Info("instrument sync finished",
-			"provider", summary.Provider,
-			"status", summary.Status,
-			"read", summary.RecordsRead,
-			"inserted", summary.RecordsInserted,
-			"updated", summary.RecordsUpdated,
-			"rejected", summary.RecordsRejected,
-		)
+		logger.Info("instrument sync finished", "provider", summary.Provider, "status", summary.Status, "read", summary.RecordsRead, "inserted", summary.RecordsInserted, "updated", summary.RecordsUpdated)
 	}
 
 	if *syncType == "all" || *syncType == "ohlcv" {
@@ -275,18 +308,225 @@ func runSync(cfg *config.Config, logger *slog.Logger, args []string) error {
 			Resume:         *resume,
 		})
 		if err != nil {
+			notifSvc.NotifyOperationalAlert(ctx, fmt.Sprintf("sync-ohlcv:%s:%s", prov.Name(), toDate.Format("2006-01-02")), "OHLCV Sync Failed", err.Error())
 			return err
 		}
-		logger.Info("ohlcv sync finished",
-			"provider", summary.Provider,
-			"status", summary.Status,
-			"read", summary.RecordsRead,
-			"inserted", summary.RecordsInserted,
-			"updated", summary.RecordsUpdated,
-			"rejected", summary.RecordsRejected,
-			"symbols_failed", summary.SymbolsFailed,
-		)
+		logger.Info("ohlcv sync finished", "provider", summary.Provider, "status", summary.Status, "read", summary.RecordsRead, "inserted", summary.RecordsInserted, "updated", summary.RecordsUpdated, "rejected", summary.RecordsRejected)
+	}
+	return nil
+}
+
+func runScan(cfg *config.Config, logger *slog.Logger, args []string) error {
+	fs := flag.NewFlagSet("scan", flag.ContinueOnError)
+	dateStr := fs.String("date", "", "target IDX trading date YYYY-MM-DD (default: latest completed session)")
+	providerName := fs.String("provider", cfg.MarketData.Primary, "market data provider series to scan")
+	adjType := fs.String("adjustment", marketdata.AdjustmentRaw, "OHLCV adjustment series: raw, split, dividend, all")
+	sendNotif := fs.Bool("notify", false, "send Telegram summary & qualifying candidate alerts after successful scan")
+	if err := fs.Parse(args); err != nil {
+		return err
 	}
 
+	db, err := database.Open(cfg.DB)
+	if err != nil {
+		return err
+	}
+	defer db.Close()
+
+	ctx, cancel := signal.NotifyContext(context.Background(), syscall.SIGINT, syscall.SIGTERM)
+	defer cancel()
+
+	if err := database.Ping(ctx, db, 5*time.Second); err != nil {
+		return fmt.Errorf("connect mysql: %w", err)
+	}
+
+	cal, err := calendar.LoadFromDB(ctx, db, cfg.Location)
+	if err != nil {
+		cal = calendar.New(nil, cfg.Location)
+	}
+
+	scanDate := cal.LatestCompletedSession(time.Now())
+	if *dateStr != "" {
+		parsed, err := time.Parse("2006-01-02", *dateStr)
+		if err != nil {
+			return fmt.Errorf("invalid --date: %w", err)
+		}
+		scanDate = parsed
+	}
+
+	scannerRepo := scanner.NewMySQLRepository(db)
+	_, stratCfg, err := scannerRepo.GetActiveStrategyConfig(ctx)
+	if err != nil {
+		return err
+	}
+
+	svc := scanner.NewService(
+		instruments.NewMySQLRepository(db),
+		ohlcv.NewMySQLRepository(db),
+		scannerRepo,
+		cal,
+	)
+
+	run, qualified, err := svc.RunDailyScan(ctx, scanner.RunOptions{
+		ScanDate:       scanDate,
+		Provider:       *providerName,
+		AdjustmentType: *adjType,
+		Config:         stratCfg,
+	})
+	if err != nil {
+		return err
+	}
+
+	logger.Info("daily scan completed",
+		"run_id", run.ID,
+		"scan_date", run.ScanDate,
+		"universe", run.UniverseCount,
+		"eligible", run.EligibleCount,
+		"qualified", run.QualifiedCount,
+	)
+
+	if *sendNotif {
+		notifSvc := notify.NewTelegramService(cfg.Telegram, notify.NewMySQLRepository(db), cfg.Redact)
+		sent := notifSvc.NotifyScanResult(ctx, run, qualified, stratCfg)
+		logger.Info("telegram notification dispatch complete", "messages_sent", sent)
+	}
+	return nil
+}
+
+func runBacktest(cfg *config.Config, logger *slog.Logger, args []string) error {
+	fs := flag.NewFlagSet("backtest", flag.ContinueOnError)
+	name := fs.String("name", "CLI Backtest", "backtest run name")
+	fromStr := fs.String("from", "", "start date YYYY-MM-DD (required)")
+	toStr := fs.String("to", "", "end date YYYY-MM-DD (required)")
+	providerName := fs.String("provider", cfg.MarketData.Primary, "provider series")
+	adjType := fs.String("adjustment", marketdata.AdjustmentRaw, "adjustment type")
+	wf := fs.Bool("walk-forward", true, "include chronological train/val/test walk-forward report")
+	csvPath := fs.String("csv", "", "optional output path for trades CSV export")
+	if err := fs.Parse(args); err != nil {
+		return err
+	}
+
+	startDt, err := time.Parse("2006-01-02", *fromStr)
+	if err != nil {
+		return fmt.Errorf("invalid --from date (YYYY-MM-DD required): %w", err)
+	}
+	endDt, err := time.Parse("2006-01-02", *toStr)
+	if err != nil || startDt.After(endDt) {
+		return fmt.Errorf("invalid --to date (YYYY-MM-DD >= --from required)")
+	}
+
+	db, err := database.Open(cfg.DB)
+	if err != nil {
+		return err
+	}
+	defer db.Close()
+
+	ctx, cancel := signal.NotifyContext(context.Background(), syscall.SIGINT, syscall.SIGTERM)
+	defer cancel()
+
+	if err := database.Ping(ctx, db, 5*time.Second); err != nil {
+		return fmt.Errorf("connect mysql: %w", err)
+	}
+
+	cal, err := calendar.LoadFromDB(ctx, db, cfg.Location)
+	if err != nil {
+		cal = calendar.New(nil, cfg.Location)
+	}
+
+	instRepo := instruments.NewMySQLRepository(db)
+	ohlcvRepo := ohlcv.NewMySQLRepository(db)
+	scannerRepo := scanner.NewMySQLRepository(db)
+	btRepo := backtest.NewMySQLRepository(db)
+
+	cfgID, stratCfg, err := scannerRepo.GetActiveStrategyConfig(ctx)
+	if err != nil {
+		return err
+	}
+	if cfgID == 0 {
+		cfgID, err = scannerRepo.EnsureStrategyConfig(ctx, stratCfg, true)
+		if err != nil {
+			return err
+		}
+	}
+
+	var allInsts []instruments.Record
+	for offset := 0; ; offset += 200 {
+		page, _, err := instRepo.List(ctx, instruments.ListFilter{Limit: 200, Offset: offset})
+		if err != nil {
+			return err
+		}
+		allInsts = append(allInsts, page...)
+		if len(page) < 200 {
+			break
+		}
+	}
+
+	warmupStart := startDt.AddDate(0, 0, -120)
+	dataset := make([]backtest.TickerSeries, 0, len(allInsts))
+	for _, inst := range allInsts {
+		bars, err := ohlcvRepo.ListBarsInRange(ctx, inst.ID, *providerName, *adjType, warmupStart, endDt.AddDate(0, 0, 30))
+		if err != nil {
+			return err
+		}
+		if len(bars) > 0 {
+			dataset = append(dataset, backtest.TickerSeries{Instrument: inst, Bars: bars})
+		}
+	}
+
+	costs := backtest.DefaultCostConfig()
+	runID, err := btRepo.CreateRun(ctx, backtest.RunRecord{
+		Name:             *name,
+		StartDate:        *fromStr,
+		EndDate:          *toStr,
+		Provider:         *providerName,
+		AdjustmentType:   *adjType,
+		StrategyConfigID: cfgID,
+		CostConfig:       costs,
+		Status:           "running",
+		StartedAt:        time.Now().UTC(),
+	})
+	if err != nil {
+		return err
+	}
+
+	res, err := backtest.Run(ctx, dataset, backtest.RunOptions{
+		Name:            *name,
+		StartDate:       startDt,
+		EndDate:         endDt,
+		Provider:        *providerName,
+		AdjustmentType:  *adjType,
+		Strategy:        stratCfg,
+		Costs:           costs,
+		WalkForwardFold: *wf,
+	}, cal)
+	if err != nil {
+		_ = btRepo.FailRun(ctx, runID, time.Now().UTC(), err.Error())
+		return err
+	}
+	res.ID = runID
+	res.StrategyConfigID = cfgID
+	if err := btRepo.CompleteRun(ctx, res); err != nil {
+		return err
+	}
+
+	if *csvPath != "" {
+		f, err := os.Create(*csvPath)
+		if err != nil {
+			return fmt.Errorf("create csv %s: %w", *csvPath, err)
+		}
+		defer f.Close()
+		if err := backtest.WriteTradesCSV(f, res.Trades); err != nil {
+			return err
+		}
+	}
+
+	logger.Info("backtest completed",
+		"run_id", res.ID,
+		"signals", res.Summary.SignalCount,
+		"completed_trades", res.Summary.CompletedTrades,
+		"win_rate_pct", res.Summary.WinRatePct,
+		"avg_net_return_pct", res.Summary.AvgNetReturnPct,
+		"profit_factor", res.Summary.ProfitFactor,
+		"max_drawdown_pct", res.Summary.MaxDrawdownPct,
+	)
 	return nil
 }
