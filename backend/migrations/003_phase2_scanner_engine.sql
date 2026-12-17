@@ -1,0 +1,93 @@
+-- Phase 2: Scanner Engine, Versioned Strategy Configurations, Scan Results, and Signal Lifecycle
+
+CREATE TABLE IF NOT EXISTS idx_strategy_configs (
+    id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    version_name VARCHAR(64) NOT NULL,
+    config_hash CHAR(64) NOT NULL,
+    config_json JSON NOT NULL,
+    is_active BOOLEAN NOT NULL DEFAULT FALSE,
+    created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    UNIQUE KEY uk_strategy_config_hash (config_hash),
+    KEY idx_strategy_active (is_active, created_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS idx_scan_runs (
+    id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    scan_date DATE NOT NULL,
+    strategy_config_id BIGINT UNSIGNED NOT NULL,
+    provider VARCHAR(32) NOT NULL,
+    adjustment_type VARCHAR(16) NOT NULL DEFAULT 'raw',
+    input_data_latest_date DATE NULL,
+    status VARCHAR(20) NOT NULL,
+    universe_count INT UNSIGNED NOT NULL DEFAULT 0,
+    eligible_count INT UNSIGNED NOT NULL DEFAULT 0,
+    qualified_count INT UNSIGNED NOT NULL DEFAULT 0,
+    rejection_breakdown JSON NULL,
+    started_at DATETIME NOT NULL,
+    finished_at DATETIME NULL,
+    error_message TEXT NULL,
+    created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    CONSTRAINT fk_scan_run_config FOREIGN KEY (strategy_config_id) REFERENCES idx_strategy_configs(id),
+    KEY idx_scan_runs_date (scan_date, started_at),
+    KEY idx_scan_runs_status (status, scan_date)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS idx_scan_results (
+    id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    scan_run_id BIGINT UNSIGNED NOT NULL,
+    instrument_id BIGINT UNSIGNED NOT NULL,
+    symbol VARCHAR(16) NOT NULL,
+    company_name VARCHAR(255) NULL,
+    trading_date DATE NOT NULL,
+    close_price DECIMAL(18,4) NOT NULL,
+    median_value_traded DECIMAL(22,2) NULL,
+    active_sessions_20d INT UNSIGNED NOT NULL DEFAULT 0,
+    hard_filter_passed BOOLEAN NOT NULL DEFAULT FALSE,
+    rejection_reasons JSON NULL,
+    total_score DECIMAL(6,2) NOT NULL DEFAULT 0.00,
+    score_band VARCHAR(20) NOT NULL DEFAULT 'rejected',
+    rank_position INT UNSIGNED NULL,
+    qualified BOOLEAN NOT NULL DEFAULT FALSE,
+    component_scores JSON NULL,
+    indicators_json JSON NULL,
+    evidence_json JSON NULL,
+    risk_warnings_json JSON NULL,
+    created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    CONSTRAINT fk_scan_result_run FOREIGN KEY (scan_run_id) REFERENCES idx_scan_runs(id),
+    CONSTRAINT fk_scan_result_instrument FOREIGN KEY (instrument_id) REFERENCES idx_instruments(id),
+    UNIQUE KEY uk_scan_result_run_inst (scan_run_id, instrument_id),
+    KEY idx_scan_result_qualified (scan_run_id, qualified, total_score),
+    KEY idx_scan_result_symbol_date (symbol, trading_date)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS idx_signals (
+    id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    scan_result_id BIGINT UNSIGNED NOT NULL,
+    instrument_id BIGINT UNSIGNED NOT NULL,
+    symbol VARCHAR(16) NOT NULL,
+    signal_date DATE NOT NULL,
+    signal_close DECIMAL(18,4) NOT NULL,
+    total_score DECIMAL(6,2) NOT NULL,
+    score_band VARCHAR(20) NOT NULL,
+    status VARCHAR(32) NOT NULL DEFAULT 'candidate',
+    entry_date DATE NULL,
+    entry_price DECIMAL(18,4) NULL,
+    stop_loss_price DECIMAL(18,4) NULL,
+    tp1_price DECIMAL(18,4) NULL,
+    tp2_price DECIMAL(18,4) NULL,
+    max_hold_sessions INT UNSIGNED NOT NULL DEFAULT 15,
+    exit_date DATE NULL,
+    exit_price DECIMAL(18,4) NULL,
+    holding_sessions INT UNSIGNED NOT NULL DEFAULT 0,
+    net_return_pct DECIMAL(8,4) NULL,
+    mae_pct DECIMAL(8,4) NULL,
+    mfe_pct DECIMAL(8,4) NULL,
+    notes VARCHAR(255) NULL,
+    created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    CONSTRAINT fk_signal_scan_result FOREIGN KEY (scan_result_id) REFERENCES idx_scan_results(id),
+    CONSTRAINT fk_signal_instrument FOREIGN KEY (instrument_id) REFERENCES idx_instruments(id),
+    UNIQUE KEY uk_signal_scan_result (scan_result_id),
+    KEY idx_signals_status_date (status, signal_date),
+    KEY idx_signals_symbol_date (symbol, signal_date)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

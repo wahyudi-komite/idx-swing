@@ -9,6 +9,7 @@ import (
 	"time"
 
 	"github.com/wahyudi-komite/idx-swing/backend/internal/decimal"
+	"github.com/wahyudi-komite/idx-swing/backend/internal/indicators"
 	"github.com/wahyudi-komite/idx-swing/backend/internal/instruments"
 	"github.com/wahyudi-komite/idx-swing/backend/internal/marketdata"
 	"github.com/wahyudi-komite/idx-swing/backend/internal/ohlcv"
@@ -128,6 +129,14 @@ func (f *fakeOHLCVRepo) LatestDateByInstrument(_ context.Context, instID uint64,
 
 func (f *fakeOHLCVRepo) Stats(_ context.Context) (ohlcv.Stats, error) {
 	return ohlcv.Stats{TotalBars: int64(len(f.bars))}, nil
+}
+
+func (f *fakeOHLCVRepo) ListBarsUpTo(_ context.Context, _ uint64, _, _ string, _ time.Time, _ int) ([]indicators.Bar, error) {
+	return nil, nil
+}
+
+func (f *fakeOHLCVRepo) ListBarsInRange(_ context.Context, _ uint64, _, _ string, _, _ time.Time) ([]indicators.Bar, error) {
+	return nil, nil
 }
 
 type fakeSyncRepo struct {

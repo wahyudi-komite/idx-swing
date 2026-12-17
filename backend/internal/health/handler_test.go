@@ -9,6 +9,7 @@ import (
 	"testing"
 	"time"
 
+	"github.com/wahyudi-komite/idx-swing/backend/internal/indicators"
 	"github.com/wahyudi-komite/idx-swing/backend/internal/instruments"
 	"github.com/wahyudi-komite/idx-swing/backend/internal/marketdata"
 	"github.com/wahyudi-komite/idx-swing/backend/internal/marketdata/providers/apicoid"
@@ -37,6 +38,12 @@ func (s stubOHLCVRepo) LatestDateByInstrument(context.Context, uint64, string, s
 	return nil, nil
 }
 func (s stubOHLCVRepo) Stats(context.Context) (ohlcv.Stats, error) { return s.stats, nil }
+func (s stubOHLCVRepo) ListBarsUpTo(context.Context, uint64, string, string, time.Time, int) ([]indicators.Bar, error) {
+	return nil, nil
+}
+func (s stubOHLCVRepo) ListBarsInRange(context.Context, uint64, string, string, time.Time, time.Time) ([]indicators.Bar, error) {
+	return nil, nil
+}
 
 type stubSyncRepo struct {
 	logs   []sync.SyncLog

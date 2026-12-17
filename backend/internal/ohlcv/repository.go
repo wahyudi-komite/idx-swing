@@ -6,6 +6,8 @@ import (
 	"fmt"
 	"time"
 
+	"github.com/wahyudi-komite/idx-swing/backend/internal/decimal"
+	"github.com/wahyudi-komite/idx-swing/backend/internal/indicators"
 	"github.com/wahyudi-komite/idx-swing/backend/internal/marketdata"
 )
 
@@ -37,6 +39,8 @@ type Stats struct {
 type Repository interface {
 	UpsertBatch(ctx context.Context, instrumentIDs map[string]uint64, bars []marketdata.DailyBar) (UpsertResult, error)
 	LatestDateByInstrument(ctx context.Context, instrumentID uint64, provider, adjustmentType string) (*time.Time, error)
+	ListBarsUpTo(ctx context.Context, instrumentID uint64, provider, adjustmentType string, upTo time.Time, limit int) ([]indicators.Bar, error)
+	ListBarsInRange(ctx context.Context, instrumentID uint64, provider, adjustmentType string, from, to time.Time) ([]indicators.Bar, error)
 	Stats(ctx context.Context) (Stats, error)
 }
 
@@ -150,6 +154,65 @@ WHERE instrument_id = ? AND provider = ? AND adjustment_type = ?
 	}
 	t := latest.Time
 	return &t, nil
+}
+
+// ListBarsUpTo returns up to limit bars on or before upTo, sorted ascending by trading_date.
+// This guarantees strictly point-in-time reads with zero look-ahead bias.
+func (r *MySQLRepository) ListBarsUpTo(ctx context.Context, instrumentID uint64, provider, adjustmentType string, upTo time.Time, limit int) ([]indicators.Bar, error) {
+	if limit <= 0 || limit > 1500 {
+		limit = 260
+	}
+	rows, err := r.db.QueryContext(ctx, `
+SELECT trading_date, open_price, high_price, low_price, close_price, volume, value_traded, is_no_trade
+FROM (
+    SELECT trading_date, open_price, high_price, low_price, close_price, volume, value_traded, is_no_trade
+    FROM idx_ohlcv_daily
+    WHERE instrument_id = ? AND provider = ? AND adjustment_type = ? AND trading_date <= ?
+    ORDER BY trading_date DESC
+    LIMIT ?
+) AS recent
+ORDER BY trading_date ASC
+`, instrumentID, provider, adjustmentType, upTo.Format("2006-01-02"), limit)
+	if err != nil {
+		return nil, fmt.Errorf("list bars up to %s: %w", upTo.Format("2006-01-02"), err)
+	}
+	defer rows.Close()
+	return scanIndicatorBars(rows)
+}
+
+// ListBarsInRange returns bars within [from, to] inclusive, sorted ascending by trading_date.
+func (r *MySQLRepository) ListBarsInRange(ctx context.Context, instrumentID uint64, provider, adjustmentType string, from, to time.Time) ([]indicators.Bar, error) {
+	rows, err := r.db.QueryContext(ctx, `
+SELECT trading_date, open_price, high_price, low_price, close_price, volume, value_traded, is_no_trade
+FROM idx_ohlcv_daily
+WHERE instrument_id = ? AND provider = ? AND adjustment_type = ?
+  AND trading_date >= ? AND trading_date <= ?
+ORDER BY trading_date ASC
+`, instrumentID, provider, adjustmentType, from.Format("2006-01-02"), to.Format("2006-01-02"))
+	if err != nil {
+		return nil, fmt.Errorf("list bars in range: %w", err)
+	}
+	defer rows.Close()
+	return scanIndicatorBars(rows)
+}
+
+func scanIndicatorBars(rows *sql.Rows) ([]indicators.Bar, error) {
+	out := make([]indicators.Bar, 0)
+	for rows.Next() {
+		var b indicators.Bar
+		var rawVal sql.NullString
+		if err := rows.Scan(&b.TradingDate, &b.Open, &b.High, &b.Low, &b.Close, &b.Volume, &rawVal, &b.IsNoTrade); err != nil {
+			return nil, err
+		}
+		if rawVal.Valid && rawVal.String != "" {
+			parsed, err := decimal.Parse(rawVal.String)
+			if err == nil {
+				b.ValueTraded = &parsed
+			}
+		}
+		out = append(out, b)
+	}
+	return out, rows.Err()
 }
 
 // Stats returns overall and per-(provider, adjustment_type) OHLCV coverage.

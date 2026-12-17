@@ -160,6 +160,11 @@ func (f Fixed) Float64() float64 {
 	return float64(f) / float64(Factor)
 }
 
+// IntPart returns the truncated whole integer part of Fixed.
+func (f Fixed) IntPart() int64 {
+	return int64(f) / Factor
+}
+
 // Add returns f + other.
 func (f Fixed) Add(other Fixed) Fixed { return f + other }
 
