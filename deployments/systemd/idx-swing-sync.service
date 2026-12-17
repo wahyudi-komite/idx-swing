@@ -1,0 +1,16 @@
+[Unit]
+Description=IDX Swing Scanner Market Data Sync
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=idxscanner
+Group=idxscanner
+WorkingDirectory=/opt/idx-swing
+EnvironmentFile=/etc/idx-swing/idx-swing.env
+ExecStart=/opt/idx-swing/bin/idx-scanner sync
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
