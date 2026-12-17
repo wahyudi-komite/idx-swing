@@ -1,0 +1,10 @@
+[Unit]
+Description=Schedule IDX daily swing scan after market-data sync
+
+[Timer]
+OnCalendar=Mon..Fri *-*-* 17:30:00 Asia/Jakarta
+Persistent=true
+Unit=idx-swing-scan.service
+
+[Install]
+WantedBy=timers.target

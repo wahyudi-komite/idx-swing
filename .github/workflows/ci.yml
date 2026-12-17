@@ -7,7 +7,7 @@ on:
 
 jobs:
   backend:
-    name: Backend (Go)
+    name: Backend Unit Tests & Linux Build (Go)
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -28,16 +28,48 @@ jobs:
           fi
       - name: Vet
         run: go vet ./...
-      - name: Test with race detector
-        run: go test -race -v ./...
-      - name: Build Linux binary
+      - name: Unit tests with race detector
+        run: go test -race -cover ./...
+      - name: Build static Linux binary
         run: |
           mkdir -p bin
           CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -trimpath -o bin/idx-scanner ./cmd/scanner
           ./bin/idx-scanner version
 
+  mysql-integration:
+    name: MySQL 8 Migration & Idempotency Integration Test
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ROOT_PASSWORD: rootpassword
+          MYSQL_DATABASE: idx_scanner_test
+          MYSQL_USER: idx_scanner_app
+          MYSQL_PASSWORD: testpassword
+        ports:
+          - 3306:3306
+        options: >-
+          --health-cmd="mysqladmin ping -h 127.0.0.1 -u root -prootpassword"
+          --health-interval=10s
+          --health-timeout=5s
+          --health-retries=5
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.23'
+          cache-dependency-path: backend/go.sum
+      - name: Run live MySQL 8 integration tests
+        env:
+          MYSQL_TEST_DSN: idx_scanner_app:testpassword@tcp(127.0.0.1:3306)/idx_scanner_test?parseTime=true&charset=utf8mb4&collation=utf8mb4_unicode_ci
+        run: go test -v -run TestMySQLMigrationsAndIdempotency ./internal/database/...
+
   frontend:
-    name: Frontend (Svelte 5 + Vite)
+    name: Frontend Typecheck & Static Build (Svelte 5)
     runs-on: ubuntu-latest
     defaults:
       run:
