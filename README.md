@@ -48,3 +48,9 @@ Requirements: Go 1.23+, Node.js 20+ (development/build only), MySQL 8.
 
 ## Status
 Phase 1 bootstrap is being implemented. Provider endpoints and JSON response contracts must be tested against authenticated live responses before enabling production ingestion.
+
+## Project documentation
+
+- [Product Requirements Document (PRD)](docs/PRD.md) — full product scope, strategy rules, data requirements, architecture, milestones, acceptance criteria, and Antigravity implementation instructions.
+- [Architecture](docs/ARCHITECTURE.md)
+- [Phase 1 acceptance checklist](docs/PHASE1_ACCEPTANCE.md)
