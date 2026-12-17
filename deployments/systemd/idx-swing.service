@@ -1,0 +1,21 @@
+[Unit]
+Description=IDX Penny Stock Swing Scanner API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=idxscanner
+Group=idxscanner
+WorkingDirectory=/opt/idx-swing
+EnvironmentFile=/etc/idx-swing/idx-swing.env
+ExecStart=/opt/idx-swing/bin/idx-scanner serve
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target
