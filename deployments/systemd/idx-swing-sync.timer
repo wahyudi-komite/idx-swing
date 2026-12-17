@@ -1,0 +1,10 @@
+[Unit]
+Description=Schedule IDX market data sync
+
+[Timer]
+OnCalendar=Mon..Fri *-*-* 17:00:00 Asia/Jakarta
+Persistent=true
+Unit=idx-swing-sync.service
+
+[Install]
+WantedBy=timers.target
