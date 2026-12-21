@@ -12,13 +12,13 @@
 
   type TabId = 'dashboard' | 'scanner' | 'candidate' | 'backtest' | 'data-health' | 'settings';
 
-  const navItems: Array<{ id: TabId; label: string }> = [
-    { id: 'dashboard', label: 'Dashboard' },
-    { id: 'scanner', label: 'Daily Scanner' },
-    { id: 'candidate', label: 'Candidate Detail' },
-    { id: 'backtest', label: 'Backtest' },
-    { id: 'data-health', label: 'Data Health' },
-    { id: 'settings', label: 'Settings' }
+  const navItems: Array<{ id: TabId; label: string; shortLabel: string }> = [
+    { id: 'dashboard', label: 'Dashboard', shortLabel: 'Home' },
+    { id: 'scanner', label: 'Daily Scanner', shortLabel: 'Scan' },
+    { id: 'candidate', label: 'Candidate Detail', shortLabel: 'Chart' },
+    { id: 'backtest', label: 'Backtest', shortLabel: 'Test' },
+    { id: 'data-health', label: 'Data Health', shortLabel: 'Health' },
+    { id: 'settings', label: 'Settings', shortLabel: 'Set' }
   ];
 
   let activeTab: TabId = $state('dashboard');
@@ -26,23 +26,33 @@
   let sysHealth: SystemHealth | null = $state(null);
   let theme: ThemeMode = $state(getInitialTheme());
 
+  function syncThemeColorMeta(mode: ThemeMode) {
+    if (typeof document === 'undefined') return;
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', mode === 'light' ? '#f4f6fa' : '#0b1220');
+  }
+
   function toggleTheme() {
     theme = theme === 'dark' ? 'light' : 'dark';
     applyTheme(theme);
+    syncThemeColorMeta(theme);
   }
 
   function openSymbol(sym: string) {
     selectedSymbol = sym;
     activeTab = 'candidate';
+    if (typeof window !== 'undefined') window.scrollTo({ top: 0 });
   }
 
   function navigate(tab: string) {
     if (navItems.some((n) => n.id === tab)) {
       activeTab = tab as TabId;
+      if (typeof window !== 'undefined') window.scrollTo({ top: 0 });
     }
   }
 
   onMount(async () => {
+    syncThemeColorMeta(theme);
     try {
       const res = await fetch('/api/health');
       if ((res.headers.get('content-type') || '').includes('application/json')) {
@@ -61,17 +71,17 @@
 <div class="shell">
   <header class="app-header">
     <div class="brand">
-      <p class="eyebrow">IDX / BEI · EARLY ACCUMULATION RESEARCH</p>
+      <p class="eyebrow desktop-only-inline">IDX / BEI · EARLY ACCUMULATION RESEARCH</p>
       <h1>IDX Swing Scanner</h1>
     </div>
     <div class="header-meta">
       <span class={badgeClass(sysHealth?.status ?? 'unavailable')}>
         API: {sysHealth?.status ?? 'offline'}
       </span>
-      <span class={badgeClass(sysHealth?.database ?? 'unavailable')}>
+      <span class="{badgeClass(sysHealth?.database ?? 'unavailable')} desktop-only-inline">
         DB: {sysHealth?.database ?? 'offline'}
       </span>
-      <span class="pill">v{sysHealth?.version ?? '1.0.0'}</span>
+      <span class="pill desktop-only-inline">v{sysHealth?.version ?? '1.0.0'}</span>
       <button
         type="button"
         class="theme-toggle"
@@ -79,19 +89,19 @@
         aria-pressed={theme === 'light'}
         aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
       >
-        {theme === 'dark' ? 'Light Mode' : 'Dark Mode'}
+        {theme === 'dark' ? 'Light' : 'Dark'}
       </button>
     </div>
   </header>
 
-  <nav class="tabs" aria-label="Main navigation">
+  <nav class="tabs desktop-nav" aria-label="Main navigation">
     {#each navItems as item}
       <button
         type="button"
         class="tab-btn"
         class:active={activeTab === item.id}
         aria-current={activeTab === item.id ? 'page' : undefined}
-        onclick={() => (activeTab = item.id)}
+        onclick={() => navigate(item.id)}
       >
         {item.label}
       </button>
@@ -119,3 +129,38 @@
     <span>Timezone: Asia/Jakarta</span>
   </footer>
 </div>
+
+<nav class="bottom-nav" aria-label="Mobile navigation">
+  {#each navItems as item}
+    <button
+      type="button"
+      class="bottom-nav-btn"
+      class:active={activeTab === item.id}
+      aria-current={activeTab === item.id ? 'page' : undefined}
+      onclick={() => navigate(item.id)}
+    >
+      <svg class="bnav-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        {#if item.id === 'dashboard'}
+          <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6.5h-5V21H4a1 1 0 0 1-1-1z" />
+        {:else if item.id === 'scanner'}
+          <circle cx="11" cy="11" r="7" />
+          <path d="M21 21l-4.35-4.35" />
+        {:else if item.id === 'candidate'}
+          <path d="M4 19V5" />
+          <path d="M4 19h16" />
+          <path d="M8 14l3-4 4 3 4-6" />
+        {:else if item.id === 'backtest'}
+          <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
+          <path d="M3 3v5h5" />
+          <path d="M12 7v5l3 2" />
+        {:else if item.id === 'data-health'}
+          <path d="M3 12h4l2.5-6 4 12 2.5-6H21" />
+        {:else}
+          <circle cx="12" cy="12" r="3" />
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+        {/if}
+      </svg>
+      <span>{item.shortLabel}</span>
+    </button>
+  {/each}
+</nav>

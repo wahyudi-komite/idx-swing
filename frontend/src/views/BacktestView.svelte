@@ -19,8 +19,9 @@
 
   // Form state for background backtest trigger
   let btName = $state('IDX Baseline Walk-Forward');
-  let startDate = $state('2025-01-02');
-  let endDate = $state('2026-12-16');
+  let symbolFilter = $state('');
+  let startDate = $state('2026-08-20');
+  let endDate = $state('2026-12-18');
   let walkForward = $state(true);
   let adminToken = $state('');
   let triggering = $state(false);
@@ -68,6 +69,7 @@
         headers,
         body: JSON.stringify({
           name: btName,
+          symbol: symbolFilter.trim().toUpperCase(),
           start_date: startDate,
           end_date: endDate,
           walk_forward: walkForward
@@ -106,6 +108,10 @@
       <input id="bt-name" placeholder="Run Name" bind:value={btName} required />
     </div>
     <div class="field-group">
+      <label for="bt-symbol">Symbol (optional)</label>
+      <input id="bt-symbol" placeholder="e.g. INDO (blank = all)" bind:value={symbolFilter} />
+    </div>
+    <div class="field-group">
       <label for="bt-start">Start Date</label>
       <input id="bt-start" type="date" bind:value={startDate} required />
     </div>
@@ -125,7 +131,7 @@
 <section class="panel">
   <p class="eyebrow">PERSISTED BACKTEST RUNS</p>
   <div class="table-wrap">
-    <table>
+    <table class="m-cards">
       <thead>
         <tr><th>ID</th><th>Name</th><th>Range</th><th>Status</th><th>Trades</th><th>Win Rate</th><th>Avg Net</th><th>Max DD</th><th>Actions</th></tr>
       </thead>
@@ -135,15 +141,15 @@
         {:else}
           {#each runs as r}
             <tr>
-              <td>#{r.id}</td>
-              <td><strong>{r.name}</strong><br /><span class="sub">{r.provider} ({r.adjustment_type}) · {formatTimestamp(r.started_at)}</span></td>
-              <td>{r.start_date} → {r.end_date}</td>
-              <td><span class={badgeClass(r.status)}>{r.status}</span></td>
-              <td>{r.summary?.completed_trades ?? 0}</td>
-              <td>{formatPct(r.summary?.win_rate_pct)}</td>
-              <td>{formatPct(r.summary?.avg_net_return_pct, true)}</td>
-              <td>{formatPct(r.summary?.max_drawdown_pct)}</td>
-              <td class="action-cell">
+              <td data-label="ID">#{r.id}</td>
+              <td data-label="Name"><div><strong>{r.name}</strong><br /><span class="sub">{r.provider} ({r.adjustment_type}) · {formatTimestamp(r.started_at)}</span></div></td>
+              <td data-label="Range">{r.start_date} → {r.end_date}</td>
+              <td data-label="Status"><span class={badgeClass(r.status)}>{r.status}</span></td>
+              <td data-label="Trades">{r.summary?.completed_trades ?? 0}</td>
+              <td data-label="Win Rate">{formatPct(r.summary?.win_rate_pct)}</td>
+              <td data-label="Avg Net">{formatPct(r.summary?.avg_net_return_pct, true)}</td>
+              <td data-label="Max DD">{formatPct(r.summary?.max_drawdown_pct)}</td>
+              <td data-label="Actions" class="action-cell">
                 <button type="button" class="btn-secondary" onclick={() => loadDetail(r.id)}>Inspect</button>
                 <a class="link-btn" href={`/api/v1/backtests/${r.id}/export.csv`} download>CSV</a>
               </td>
@@ -195,18 +201,18 @@
       <h4 style="margin:18px 0 8px">Walk-Forward Out-of-Sample Splits ({selected.walk_forward.method})</h4>
       <p class="sub" style="margin-bottom:8px">{selected.walk_forward.note}</p>
       <div class="table-wrap">
-        <table>
+        <table class="m-cards">
           <thead><tr><th>Fold</th><th>Train Span</th><th>OOS Test Span</th><th>Trades</th><th>Win Rate</th><th>Avg Net</th><th>Profit Factor</th></tr></thead>
           <tbody>
             {#each selected.walk_forward.folds as fold}
               <tr>
-                <td><strong>{fold.name}</strong></td>
-                <td>{fold.train_start} → {fold.train_end}</td>
-                <td>{fold.test_start} → {fold.test_end}</td>
-                <td>{formatNumber(fold.out_of_sample_metrics.completed_trades)}</td>
-                <td>{formatPct(fold.out_of_sample_metrics.win_rate_pct)}</td>
-                <td>{formatPct(fold.out_of_sample_metrics.avg_net_return_pct, true)}</td>
-                <td>{fold.out_of_sample_metrics.profit_factor.toFixed(2)}</td>
+                <td data-label="Fold"><strong>{fold.name}</strong></td>
+                <td data-label="Train Span">{fold.train_start} → {fold.train_end}</td>
+                <td data-label="OOS Test Span">{fold.test_start} → {fold.test_end}</td>
+                <td data-label="Trades">{formatNumber(fold.out_of_sample_metrics.completed_trades)}</td>
+                <td data-label="Win Rate">{formatPct(fold.out_of_sample_metrics.win_rate_pct)}</td>
+                <td data-label="Avg Net">{formatPct(fold.out_of_sample_metrics.avg_net_return_pct, true)}</td>
+                <td data-label="Profit Factor">{fold.out_of_sample_metrics.profit_factor.toFixed(2)}</td>
               </tr>
             {/each}
           </tbody>

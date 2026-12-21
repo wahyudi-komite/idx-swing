@@ -6,9 +6,9 @@
     "semantic_hash": ""
   },
   "backend/cmd/scanner/main.go": {
-    "mtime": 1797565645.0696514,
-    "seen": 1797825888.3247607,
-    "ast_hash": "dfac878ea1cec55bdbaf43a636950102",
+    "mtime": 1797827343.1654558,
+    "seen": 1797828047.0610847,
+    "ast_hash": "bfbdf99c3abd802bc6513abdb228e615",
     "semantic_hash": ""
   },
   "backend/go.mod": {
@@ -234,9 +234,9 @@
     "semantic_hash": ""
   },
   "backend/internal/notify/telegram.go": {
-    "mtime": 1797548431.058696,
-    "seen": 1797825888.3248897,
-    "ast_hash": "b3e0c8571124c047f84bb394a8e6ed6e",
+    "mtime": 1797827438.5628762,
+    "seen": 1797828047.0611913,
+    "ast_hash": "23a56a36063e818f35316dc3fe07eb67",
     "semantic_hash": ""
   },
   "backend/internal/notify/telegram_test.go": {
@@ -270,9 +270,9 @@
     "semantic_hash": ""
   },
   "backend/internal/scanner/repository.go": {
-    "mtime": 1797567466.73119,
-    "seen": 1797825888.3249145,
-    "ast_hash": "ecdea545631675cdde8a2fdb00d344c8",
+    "mtime": 1797827334.465143,
+    "seen": 1797828047.0612123,
+    "ast_hash": "152f7c4cc3ae8f78d097b4419fe4169f",
     "semantic_hash": ""
   },
   "backend/internal/scanner/scanner_test.go": {
@@ -495,6 +495,48 @@
     "mtime": 1797685215.5570989,
     "seen": 1797825888.325055,
     "ast_hash": "1509f20c8ae983f5b467e524846013d9",
+    "semantic_hash": ""
+  },
+  "backend/internal/scanner/lifecycle.go": {
+    "mtime": 1797827334.5231452,
+    "seen": 1797828047.0612068,
+    "ast_hash": "b6bd7e68ad6f73dbc5c9c2652010c960",
+    "semantic_hash": ""
+  },
+  "backend/internal/scanner/lifecycle_test.go": {
+    "mtime": 1797827334.5571463,
+    "seen": 1797828047.06121,
+    "ast_hash": "efea4075ac0140349392f0093a6c2480",
+    "semantic_hash": ""
+  },
+  "backend/migrations/001_initial_schema.sql": {
+    "mtime": 1797522671.3553495,
+    "seen": 1797828047.0612268,
+    "ast_hash": "6aa52e9330e657f3455d743f13484957",
+    "semantic_hash": ""
+  },
+  "backend/migrations/002_phase1_data_foundation.sql": {
+    "mtime": 1797522994.571184,
+    "seen": 1797828047.061232,
+    "ast_hash": "ead412d00c4d5bb91b7e83ce50a84dd5",
+    "semantic_hash": ""
+  },
+  "backend/migrations/003_phase2_scanner_engine.sql": {
+    "mtime": 1797548202.28261,
+    "seen": 1797828047.0612342,
+    "ast_hash": "597deaea4137b7fb8ff20206eb690ce3",
+    "semantic_hash": ""
+  },
+  "backend/migrations/004_phase3_4_notifications_backtests.sql": {
+    "mtime": 1797548402.6907897,
+    "seen": 1797828047.0612361,
+    "ast_hash": "c7a2decf3b54717ca5de75a38b8f87bc",
+    "semantic_hash": ""
+  },
+  "backend/migrations/005_widen_backtest_exit_reason.sql": {
+    "mtime": 1797568964.247554,
+    "seen": 1797828047.0612383,
+    "ast_hash": "79522d62b46e3f84977ce3c265e4edf9",
     "semantic_hash": ""
   },
   "frontend/package-lock.json": {

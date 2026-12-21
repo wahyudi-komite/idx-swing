@@ -18,10 +18,11 @@
     cleanup();
     if (!container || points.length === 0) return;
 
+    const isMobile = typeof window !== 'undefined' && window.innerWidth <= 680;
     const pal = getChartPalette(theme);
     chart = createChart(container, {
-      width: container.clientWidth || 640,
-      height: 240,
+      width: container.clientWidth || 340,
+      height: isMobile ? 190 : 240,
       layout: {
         background: { type: ColorType.Solid, color: pal.bg },
         textColor: pal.text

@@ -105,7 +105,7 @@
   <p class="eyebrow">PROVIDERS</p>
   <h3>Provider Health &amp; Contract Verification</h3>
   <div class="table-wrap">
-    <table>
+    <table class="m-cards">
       <thead>
         <tr><th>Provider</th><th>Role</th><th>API Key</th><th>Contract</th><th>Status</th><th>Failures</th><th>Last Success</th><th>Notes / Error</th></tr>
       </thead>
@@ -113,14 +113,14 @@
         {#if dataHealth && dataHealth.providers.length > 0}
           {#each dataHealth.providers as p}
             <tr>
-              <td><strong>{p.name}</strong><br /><span class="sub">{p.base_url}</span></td>
-              <td>{p.role}</td>
-              <td><span class={badgeClass(p.configured ? 'ok' : 'warning')}>{p.configured ? 'set' : 'missing'}</span></td>
-              <td><span class={badgeClass(p.contract_verified ? 'ok' : 'blocked')}>{p.contract_verified ? 'verified' : 'unverified'}</span></td>
-              <td><span class={badgeClass(p.last_status)}>{p.last_status}</span></td>
-              <td>{p.consecutive_failures}</td>
-              <td>{formatTimestamp(p.last_success_at)}</td>
-              <td class={p.last_error ? 'err-text' : 'muted'}>{p.last_error || p.notes}</td>
+              <td data-label="Provider"><div><strong>{p.name}</strong><br /><span class="sub">{p.base_url}</span></div></td>
+              <td data-label="Role">{p.role}</td>
+              <td data-label="API Key"><span class={badgeClass(p.configured ? 'ok' : 'warning')}>{p.configured ? 'set' : 'missing'}</span></td>
+              <td data-label="Contract"><span class={badgeClass(p.contract_verified ? 'ok' : 'blocked')}>{p.contract_verified ? 'verified' : 'unverified'}</span></td>
+              <td data-label="Status"><span class={badgeClass(p.last_status)}>{p.last_status}</span></td>
+              <td data-label="Failures">{p.consecutive_failures}</td>
+              <td data-label="Last Success">{formatTimestamp(p.last_success_at)}</td>
+              <td data-label="Notes" class="cell-block {p.last_error ? 'err-text' : 'muted'}">{p.last_error || p.notes}</td>
             </tr>
           {/each}
         {:else}
@@ -135,17 +135,17 @@
   <p class="eyebrow">SERIES SEPARATION</p>
   <h3>Raw vs Adjusted OHLCV Series</h3>
   <div class="table-wrap">
-    <table>
+    <table class="m-cards">
       <thead><tr><th>Provider</th><th>Adjustment Type</th><th>Bars</th><th>Tickers</th><th>Latest Date</th></tr></thead>
       <tbody>
         {#if dataHealth && dataHealth.ohlcv.series.length > 0}
           {#each dataHealth.ohlcv.series as s}
             <tr>
-              <td><strong>{s.provider}</strong></td>
-              <td><span class="badge badge-neutral">{s.adjustment_type}</span></td>
-              <td>{formatNumber(s.bar_count)}</td>
-              <td>{formatNumber(s.instrument_count)}</td>
-              <td>{s.latest_date ?? '-'}</td>
+              <td data-label="Provider"><strong>{s.provider}</strong></td>
+              <td data-label="Adjustment"><span class="badge badge-neutral">{s.adjustment_type}</span></td>
+              <td data-label="Bars">{formatNumber(s.bar_count)}</td>
+              <td data-label="Tickers">{formatNumber(s.instrument_count)}</td>
+              <td data-label="Latest Date">{s.latest_date ?? '-'}</td>
             </tr>
           {/each}
         {:else}
@@ -160,19 +160,19 @@
   <p class="eyebrow">AUDIT LOGS</p>
   <h3>Recent Sync Runs</h3>
   <div class="table-wrap">
-    <table>
+    <table class="m-cards">
       <thead><tr><th>ID</th><th>Provider</th><th>Type</th><th>Status</th><th>Read / Ins / Upd</th><th>Started</th><th>Error</th></tr></thead>
       <tbody>
         {#if dataHealth && dataHealth.recent_syncs.length > 0}
           {#each dataHealth.recent_syncs as run}
             <tr>
-              <td>#{run.id}</td>
-              <td>{run.provider}</td>
-              <td>{run.sync_type}</td>
-              <td><span class={badgeClass(run.status)}>{run.status}</span></td>
-              <td>{formatNumber(run.records_read)} / {formatNumber(run.records_inserted)} / {formatNumber(run.records_updated)}</td>
-              <td>{formatTimestamp(run.started_at)}</td>
-              <td class="err-text">{run.error_message || '-'}</td>
+              <td data-label="ID">#{run.id}</td>
+              <td data-label="Provider">{run.provider}</td>
+              <td data-label="Type">{run.sync_type}</td>
+              <td data-label="Status"><span class={badgeClass(run.status)}>{run.status}</span></td>
+              <td data-label="Read / Ins / Upd">{formatNumber(run.records_read)} / {formatNumber(run.records_inserted)} / {formatNumber(run.records_updated)}</td>
+              <td data-label="Started">{formatTimestamp(run.started_at)}</td>
+              <td data-label="Error" class="err-text">{run.error_message || '-'}</td>
             </tr>
           {/each}
         {:else}

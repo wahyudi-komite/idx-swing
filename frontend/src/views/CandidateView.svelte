@@ -318,7 +318,7 @@
     <p class="eyebrow">SIGNAL LIFECYCLE</p>
     <h3>Historical Signals &amp; Outcomes</h3>
     <div class="table-wrap">
-      <table>
+      <table class="m-cards">
         <thead>
           <tr><th>Signal Date</th><th>Score</th><th>Status</th><th>Entry</th><th>SL / TP1 / TP2</th><th>Exit</th><th>Hold</th><th>Net Return</th></tr>
         </thead>
@@ -329,10 +329,10 @@
             {#each detail.signal_history as sig}
               {@const sigArea = entryArea(sig.signal_close)}
               <tr>
-                <td>{sig.signal_date}</td>
-                <td>{sig.total_score.toFixed(1)}</td>
-                <td><span class={badgeClass(sig.status)}>{sig.status}</span></td>
-                <td>
+                <td data-label="Signal Date">{sig.signal_date}</td>
+                <td data-label="Score">{sig.total_score.toFixed(1)}</td>
+                <td data-label="Status"><span class={badgeClass(sig.status)}>{sig.status}</span></td>
+                <td data-label="Entry">
                   {#if sig.entry_price}
                     {sig.entry_date} ({formatIDR(sig.entry_price)})
                   {:else if sigArea}
@@ -341,10 +341,10 @@
                     pending ({formatIDR(sig.signal_close)})
                   {/if}
                 </td>
-                <td>{formatIDR(sig.stop_loss_price)} / {formatIDR(sig.tp1_price)} / {formatIDR(sig.tp2_price)}</td>
-                <td>{sig.exit_date ?? '-'} ({formatIDR(sig.exit_price)})</td>
-                <td>{sig.holding_sessions}d</td>
-                <td>{formatPct(sig.net_return_pct, true)}</td>
+                <td data-label="SL / TP1 / TP2">{formatIDR(sig.stop_loss_price)} / {formatIDR(sig.tp1_price)} / {formatIDR(sig.tp2_price)}</td>
+                <td data-label="Exit">{sig.exit_date ?? '-'} ({formatIDR(sig.exit_price)})</td>
+                <td data-label="Hold">{sig.holding_sessions}d</td>
+                <td data-label="Net Return">{formatPct(sig.net_return_pct, true)}</td>
               </tr>
             {/each}
           {/if}

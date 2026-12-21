@@ -44,10 +44,11 @@
       timeScale: { borderColor: pal.border, timeVisible: false }
     };
 
+    const isMobile = typeof window !== 'undefined' && window.innerWidth <= 680;
     priceChart = createChart(priceEl, {
       ...baseOpts,
-      width: priceEl.clientWidth || 640,
-      height: 360
+      width: priceEl.clientWidth || 340,
+      height: isMobile ? 260 : 360
     });
 
     const candles = priceChart.addSeries(CandlestickSeries, {
@@ -116,8 +117,8 @@
 
     rsiChart = createChart(rsiEl, {
       ...baseOpts,
-      width: rsiEl.clientWidth || 640,
-      height: 140
+      width: rsiEl.clientWidth || 340,
+      height: isMobile ? 120 : 140
     });
     const rsiLine = rsiChart.addSeries(LineSeries, { color: pal.rsi, lineWidth: 2, title: 'RSI(14)' });
     rsiLine.setData(series.filter((p) => p.rsi14 != null).map((p) => ({ time: p.date, value: p.rsi14! })));

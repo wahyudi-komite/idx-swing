@@ -71,7 +71,7 @@
     <p class="eyebrow">TELEGRAM NOTIFICATION AUDIT</p>
     <h3>Recent Deduplicated Notifications</h3>
     <div class="table-wrap">
-      <table>
+      <table class="m-cards">
         <thead><tr><th>ID</th><th>Type</th><th>Dedup Key</th><th>Status</th><th>Sent At</th><th>Error</th></tr></thead>
         <tbody>
           {#if settings.recent_notifications.length === 0}
@@ -79,12 +79,12 @@
           {:else}
             {#each settings.recent_notifications as n}
               <tr>
-                <td>#{n.id}</td>
-                <td>{n.notification_type}</td>
-                <td><code>{n.dedup_key}</code></td>
-                <td><span class={badgeClass(n.status)}>{n.status}</span></td>
-                <td>{formatTimestamp(n.sent_at)}</td>
-                <td class="err-text">{n.error_message || '-'}</td>
+                <td data-label="ID">#{n.id}</td>
+                <td data-label="Type">{n.notification_type}</td>
+                <td data-label="Dedup Key"><code>{n.dedup_key}</code></td>
+                <td data-label="Status"><span class={badgeClass(n.status)}>{n.status}</span></td>
+                <td data-label="Sent At">{formatTimestamp(n.sent_at)}</td>
+                <td data-label="Error" class="err-text">{n.error_message || '-'}</td>
               </tr>
             {/each}
           {/if}

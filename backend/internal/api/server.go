@@ -396,6 +396,7 @@ func (s *Server) handleExportBacktestCSV(w http.ResponseWriter, r *http.Request)
 
 type triggerBacktestRequest struct {
 	Name           string               `json:"name"`
+	Symbol         string               `json:"symbol,omitempty"`
 	StartDate      string               `json:"start_date"`
 	EndDate        string               `json:"end_date"`
 	Provider       string               `json:"provider"`
@@ -427,8 +428,33 @@ func (s *Server) handleTriggerBacktest(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
+	filterSym := ""
+	if strings.TrimSpace(req.Symbol) != "" {
+		norm, err := marketdata.NormalizeSymbol(req.Symbol)
+		if err != nil {
+			writeJSON(w, http.StatusBadRequest, map[string]string{"error": "invalid symbol format"})
+			return
+		}
+		found, _, err := s.instruments.List(r.Context(), instruments.ListFilter{ExactSymbol: norm, Limit: 1})
+		if err != nil {
+			writeJSON(w, http.StatusServiceUnavailable, map[string]string{"error": "unable to verify symbol"})
+			return
+		}
+		if len(found) == 0 {
+			writeJSON(w, http.StatusNotFound, map[string]string{"error": fmt.Sprintf("symbol %s not found", norm)})
+			return
+		}
+		filterSym = norm
+	}
+
 	if req.Name == "" {
-		req.Name = fmt.Sprintf("Backtest %s to %s", req.StartDate, req.EndDate)
+		if filterSym != "" {
+			req.Name = fmt.Sprintf("Backtest %s (%s to %s)", filterSym, req.StartDate, req.EndDate)
+		} else {
+			req.Name = fmt.Sprintf("Backtest %s to %s", req.StartDate, req.EndDate)
+		}
+	} else if filterSym != "" && !strings.Contains(strings.ToUpper(req.Name), filterSym) {
+		req.Name = fmt.Sprintf("%s [%s]", req.Name, filterSym)
 	}
 	if req.Provider == "" {
 		req.Provider = s.cfg.MarketData.Primary
@@ -486,15 +512,24 @@ func (s *Server) handleTriggerBacktest(w http.ResponseWriter, r *http.Request) {
 		defer cancel()
 
 		var allInsts []instruments.Record
-		for offset := 0; ; offset += 200 {
-			page, _, err := s.instruments.List(bgCtx, instruments.ListFilter{Limit: 200, Offset: offset})
+		if filterSym != "" {
+			page, _, err := s.instruments.List(bgCtx, instruments.ListFilter{ExactSymbol: filterSym, Limit: 1})
 			if err != nil {
 				_ = s.backtestRepo.FailRun(bgCtx, runID, time.Now().UTC(), err.Error())
 				return
 			}
-			allInsts = append(allInsts, page...)
-			if len(page) < 200 {
-				break
+			allInsts = page
+		} else {
+			for offset := 0; ; offset += 200 {
+				page, _, err := s.instruments.List(bgCtx, instruments.ListFilter{Limit: 200, Offset: offset})
+				if err != nil {
+					_ = s.backtestRepo.FailRun(bgCtx, runID, time.Now().UTC(), err.Error())
+					return
+				}
+				allInsts = append(allInsts, page...)
+				if len(page) < 200 {
+					break
+				}
 			}
 		}
 
