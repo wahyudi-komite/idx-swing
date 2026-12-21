@@ -1,0 +1,7610 @@
+[
+  {
+    "symbol": "AADI",
+    "company_name": "Adaro Andalan Indonesia Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "AALI",
+    "company_name": "Astra Agro Lestari Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ABBA",
+    "company_name": "Mahaka Media Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "ABDA",
+    "company_name": "Asuransi Bina Dana Arta Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "ABMM",
+    "company_name": "ABM Investama Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ACES",
+    "company_name": "Aspirasi Hidup Indonesia Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ACRO",
+    "company_name": "Samcro Hyosung Adilestari Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ACST",
+    "company_name": "Acset Indonusa Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ADCP",
+    "company_name": "Adhi Commuter Properti Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ADES",
+    "company_name": "Akasha Wira International Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ADHI",
+    "company_name": "Adhi Karya (Persero) Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ADMF",
+    "company_name": "Adira Dinamika Multi Finance T",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ADMG",
+    "company_name": "Polychem Indonesia Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ADMR",
+    "company_name": "Adaro Minerals Indonesia Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ADRO",
+    "company_name": "Alamtri Resources Indonesia Tb",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "AEGS",
+    "company_name": "Anugerah Spareparts Sejahtera",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "AGAR",
+    "company_name": "Asia Sejahtera Mina Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "AGII",
+    "company_name": "Samator Indo Gas Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "AGRO",
+    "company_name": "Bank Raya Indonesia Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "AGRS",
+    "company_name": "Bank IBK Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "AHAP",
+    "company_name": "Asuransi Harta Aman Pratama Tb",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "AIMS",
+    "company_name": "Artha Mahiya Investama Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "AISA",
+    "company_name": "FKS Food Sejahtera Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "AKKU",
+    "company_name": "Anugerah Kagum Karya Utama Tbk",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "AKPI",
+    "company_name": "Argha Karya Prima Industry Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "AKRA",
+    "company_name": "AKR Corporindo Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "AKSI",
+    "company_name": "Mineral Sumberdaya Mandiri Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ALDO",
+    "company_name": "Alkindo Naratama Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ALII",
+    "company_name": "Ancara Logistics Indonesia Tbk",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ALKA",
+    "company_name": "Alakasa Industrindo Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ALMI",
+    "company_name": "Alumindo Light Metal Industry",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "ALTO",
+    "company_name": "Tri Banyan Tirta Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "AMAG",
+    "company_name": "Asuransi Multi Artha Guna Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "AMAN",
+    "company_name": "Makmur Berkah Amanda Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "AMAR",
+    "company_name": "Bank Amar Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "AMFG",
+    "company_name": "Asahimas Flat Glass Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "AMIN",
+    "company_name": "Ateliers Mecaniques D Indonesi",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "AMMN",
+    "company_name": "Amman Mineral Internasional Tb",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "AMMS",
+    "company_name": "Agung Menjangan Mas Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "AMOR",
+    "company_name": "Ashmore Asset Management Indon",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "AMRT",
+    "company_name": "Sumber Alfaria Trijaya Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ANDI",
+    "company_name": "Andira Agro Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "ANJT",
+    "company_name": "Austindo Nusantara Jaya Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ANTM",
+    "company_name": "Aneka Tambang Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "APEX",
+    "company_name": "Apexindo Pratama Duta Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "APIC",
+    "company_name": "Pacific Strategic Financial Tb",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "APII",
+    "company_name": "Arita Prima Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "APLI",
+    "company_name": "Asiaplast Industries Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "APLN",
+    "company_name": "Agung Podomoro Land Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ARCI",
+    "company_name": "Archi Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "AREA",
+    "company_name": "Dunia Virtual Online Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ARGO",
+    "company_name": "Argo Pantes Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ARII",
+    "company_name": "Atlas Resources Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ARKA",
+    "company_name": "Arkha Jayanti Persada Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "ARKO",
+    "company_name": "Arkora Hydro Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ARMY",
+    "company_name": "Armidian Karyatama Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "ARNA",
+    "company_name": "Arwana Citramulia Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ARTA",
+    "company_name": "Arthavest Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ARTI",
+    "company_name": "Ratu Prabu Energi Tbk",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "ARTO",
+    "company_name": "Bank Jago Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ASBI",
+    "company_name": "Asuransi Bintang Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ASDM",
+    "company_name": "Asuransi Dayin Mitra Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ASGR",
+    "company_name": "Astra Graphia Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ASHA",
+    "company_name": "Cilacap Samudera Fishing Indus",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "ASII",
+    "company_name": "Astra International Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ASJT",
+    "company_name": "Asuransi Jasa Tania Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ASLC",
+    "company_name": "Autopedia Sukses Lestari Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ASLI",
+    "company_name": "Asri Karya Lestari Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ASMI",
+    "company_name": "Asuransi Maximus Graha Persada",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "ASPI",
+    "company_name": "Andalan Sakti Primaindo Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ASRI",
+    "company_name": "Alam Sutera Realty Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ASRM",
+    "company_name": "Asuransi Ramayana Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ASSA",
+    "company_name": "Adi Sarana Armada Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ATAP",
+    "company_name": "Trimitra Prawara Goldland Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "ATIC",
+    "company_name": "Anabatic Technologies Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ATLA",
+    "company_name": "Atlantis Subsea Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "AUTO",
+    "company_name": "Astra Otoparts Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "AVIA",
+    "company_name": "Avia Avian Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "AWAN",
+    "company_name": "Era Digital Media Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "AXIO",
+    "company_name": "Tera Data Indonusa Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "AYAM",
+    "company_name": "Janu Putra Sejahtera Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "AYLS",
+    "company_name": "Agro Yasa Lestari Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BABP",
+    "company_name": "Bank MNC Internasional Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BABY",
+    "company_name": "Multitrend Indo Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BACA",
+    "company_name": "Bank Capital Indonesia Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BAIK",
+    "company_name": "Bersama Mencapai Puncak Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BAJA",
+    "company_name": "Saranacentral Bajatama Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BALI",
+    "company_name": "Bali Towerindo Sentra Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BANK",
+    "company_name": "Bank Aladin Syariah Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BAPA",
+    "company_name": "Bekasi Asri Pemula Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BAPI",
+    "company_name": "Bhakti Agung Propertindo Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "BATA",
+    "company_name": "Sepatu Bata Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BATR",
+    "company_name": "Benteng Api Technic Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BAUT",
+    "company_name": "Mitra Angkasa Sejahtera Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "BAYU",
+    "company_name": "Bayu Buana Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BBCA",
+    "company_name": "Bank Central Asia Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BBHI",
+    "company_name": "Allo Bank Indonesia Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BBKP",
+    "company_name": "Bank KB Bukopin Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BBLD",
+    "company_name": "Buana Finance Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BBMD",
+    "company_name": "Bank Mestika Dharma Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BBNI",
+    "company_name": "Bank Negara Indonesia (Persero",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BBRI",
+    "company_name": "Bank Rakyat Indonesia (Persero",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BBRM",
+    "company_name": "Pelayaran Nasional Bina Buana",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BBSI",
+    "company_name": "Krom Bank Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BBSS",
+    "company_name": "Bumi Benowo Sukses Sejahtera T",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BBTN",
+    "company_name": "Bank Tabungan Negara (Persero)",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BBYB",
+    "company_name": "Bank Neo Commerce Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BCAP",
+    "company_name": "MNC Kapital Indonesia Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BCIC",
+    "company_name": "Bank JTrust Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BCIP",
+    "company_name": "Bumi Citra Permai Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BDKR",
+    "company_name": "Berdikari Pondasi Perkasa Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BDMN",
+    "company_name": "Bank Danamon Indonesia Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BEBS",
+    "company_name": "Berkah Beton Sadaya Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "BEEF",
+    "company_name": "Estika Tata Tiara Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BEER",
+    "company_name": "Jobubu Jarum Minahasa Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BEKS",
+    "company_name": "Bank Pembangunan Daerah Banten",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "BELI",
+    "company_name": "Global Digital Niaga Tbk.",
+    "board": "Ekonomi Baru",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BELL",
+    "company_name": "Trisula Textile Industries Tbk",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "BESS",
+    "company_name": "Batulicin Nusantara Maritim Tb",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BEST",
+    "company_name": "Bekasi Fajar Industrial Estate",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BFIN",
+    "company_name": "BFI Finance  Indonesia Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BGTG",
+    "company_name": "Bank Ganesha Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BHAT",
+    "company_name": "Bhakti Multi Artha Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BHIT",
+    "company_name": "MNC Asia Holding Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "BIKA",
+    "company_name": "Binakarya Jaya Abadi Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "BIKE",
+    "company_name": "Sepeda Bersama Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BIMA",
+    "company_name": "Primarindo Asia Infrastructure",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BINA",
+    "company_name": "Bank Ina Perdana Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BINO",
+    "company_name": "Perma Plasindo Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BIPI",
+    "company_name": "Astrindo Nusantara Infrastrukt",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BIPP",
+    "company_name": "Bhuwanatala Indah Permai Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "BIRD",
+    "company_name": "Blue Bird Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BISI",
+    "company_name": "BISI International Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BJBR",
+    "company_name": "Bank Pembangunan Daerah Jawa B",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BJTM",
+    "company_name": "Bank Pembangunan Daerah Jawa T",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BKDP",
+    "company_name": "Bukit Darmo Property Tbk",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "BKSL",
+    "company_name": "Sentul City Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "BKSW",
+    "company_name": "Bank QNB Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BLES",
+    "company_name": "Superior Prima Sukses Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BLTA",
+    "company_name": "Berlian Laju Tanker Tbk",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "BLTZ",
+    "company_name": "Graha Layar Prima Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "BLUE",
+    "company_name": "Berkah Prima Perkasa Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BMAS",
+    "company_name": "Bank Maspion Indonesia Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "BMBL",
+    "company_name": "Lavender Bina Cendikia Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BMHS",
+    "company_name": "Bundamedik Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BMRI",
+    "company_name": "Bank Mandiri (Persero) Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BMSR",
+    "company_name": "Bintang Mitra Semestaraya Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BMTR",
+    "company_name": "Global Mediacom Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BNBA",
+    "company_name": "Bank Bumi Arta Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BNBR",
+    "company_name": "Bakrie & Brothers Tbk",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "BNGA",
+    "company_name": "Bank CIMB Niaga Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BNII",
+    "company_name": "Bank Maybank Indonesia Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BNLI",
+    "company_name": "Bank Permata Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BOAT",
+    "company_name": "Newport Marine Services Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BOBA",
+    "company_name": "Formosa Ingredient Factory Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BOGA",
+    "company_name": "Bintang Oto Global Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BOLA",
+    "company_name": "Bali Bintang Sejahtera Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BOLT",
+    "company_name": "Garuda Metalindo Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BOSS",
+    "company_name": "Borneo Olah Sarana Sukses Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "BPFI",
+    "company_name": "Woori Finance Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BPII",
+    "company_name": "Batavia Prosperindo Internasio",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BPTR",
+    "company_name": "Batavia Prosperindo Trans Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BRAM",
+    "company_name": "Indo Kordsa Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BREN",
+    "company_name": "Barito Renewables Energy Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BRIS",
+    "company_name": "Bank Syariah Indonesia Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BRMS",
+    "company_name": "Bumi Resources Minerals Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BRNA",
+    "company_name": "Berlina Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BRPT",
+    "company_name": "Barito Pacific Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BRRC",
+    "company_name": "Raja Roti Cemerlang Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BSBK",
+    "company_name": "Wulandari Bangun Laksana Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BSDE",
+    "company_name": "Bumi Serpong Damai Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BSIM",
+    "company_name": "Bank Sinarmas Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BSML",
+    "company_name": "Bintang Samudera Mandiri Lines",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BSSR",
+    "company_name": "Baramulti Suksessarana Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BSWD",
+    "company_name": "Bank Of India Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BTEK",
+    "company_name": "Bumi Teknokultura Unggul Tbk",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "BTEL",
+    "company_name": "Bakrie Telecom Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "BTON",
+    "company_name": "Betonjaya Manunggal Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "BTPN",
+    "company_name": "Bank SMBC Indonesia Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BTPS",
+    "company_name": "Bank BTPN Syariah Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BUAH",
+    "company_name": "Segar Kumala Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BUDI",
+    "company_name": "Budi Starch & Sweetener Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BUKA",
+    "company_name": "Bukalapak.com Tbk.",
+    "board": "Ekonomi Baru",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BUKK",
+    "company_name": "Bukaka Teknik Utama Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BULL",
+    "company_name": "Buana Lintas Lautan Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BUMI",
+    "company_name": "Bumi Resources Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BUVA",
+    "company_name": "Bukit Uluwatu Villa Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BVIC",
+    "company_name": "Bank Victoria International Tb",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BWPT",
+    "company_name": "Eagle High Plantations Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "BYAN",
+    "company_name": "Bayan Resources Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CAKK",
+    "company_name": "Cahayaputra Asa Keramik Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CAMP",
+    "company_name": "Campina Ice Cream Industry Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CANI",
+    "company_name": "Capitol Nusantara Indonesia Tb",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "CARE",
+    "company_name": "Metro Healthcare Indonesia Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CARS",
+    "company_name": "Industri dan Perdagangan Bintr",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CASA",
+    "company_name": "Capital Financial Indonesia Tb",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CASH",
+    "company_name": "Cashlez Worldwide Indonesia Tb",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CASS",
+    "company_name": "Cardig Aero Services Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CBDK",
+    "company_name": "Bangun Kosambi Sukses Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CBMF",
+    "company_name": "Cahaya Bintang Medan Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "CBPE",
+    "company_name": "Citra Buana Prasida Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CBRE",
+    "company_name": "Cakra Buana Resources Energi T",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "CBUT",
+    "company_name": "Citra Borneo Utama Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "CCSI",
+    "company_name": "Communication Cable Systems In",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CEKA",
+    "company_name": "Wilmar Cahaya Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CENT",
+    "company_name": "Centratama Telekomunikasi Indo",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "CFIN",
+    "company_name": "Clipan Finance Indonesia Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CGAS",
+    "company_name": "Citra Nusantara Gemilang Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CHEM",
+    "company_name": "Chemstar Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CHIP",
+    "company_name": "Pelita Teknologi Global Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CINT",
+    "company_name": "Chitose Internasional Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CITA",
+    "company_name": "Cita Mineral Investindo Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CITY",
+    "company_name": "Natura City Developments Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CLAY",
+    "company_name": "Citra Putra Realty Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "CLEO",
+    "company_name": "Sariguna Primatirta Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CLPI",
+    "company_name": "Colorpak Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CMNP",
+    "company_name": "Citra Marga Nusaphala Persada",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CMNT",
+    "company_name": "Cemindo Gemilang Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CMPP",
+    "company_name": "AirAsia Indonesia Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "CMRY",
+    "company_name": "Cisarua Mountain Dairy Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CNKO",
+    "company_name": "Exploitasi Energi Indonesia Tb",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "CNMA",
+    "company_name": "Nusantara Sejahtera Raya Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CNTX",
+    "company_name": "Century Textile Industry Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "COAL",
+    "company_name": "Black Diamond Resources Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "COCO",
+    "company_name": "Wahana Interfood Nusantara Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "COWL",
+    "company_name": "Cowell Development Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "CPIN",
+    "company_name": "Charoen Pokphand Indonesia Tbk",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CPRI",
+    "company_name": "Capri Nusa Satu Properti Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "CPRO",
+    "company_name": "Central Proteina Prima Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CRAB",
+    "company_name": "Toba Surimi Industries Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CRSN",
+    "company_name": "Carsurin Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CSAP",
+    "company_name": "Catur Sentosa Adiprana Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CSIS",
+    "company_name": "Cahayasakti Investindo Sukses",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "CSMI",
+    "company_name": "Cipta Selera Murni Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "CSRA",
+    "company_name": "Cisadane Sawit Raya Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CTBN",
+    "company_name": "Citra Tubindo Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "CTRA",
+    "company_name": "Ciputra Development Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CTTH",
+    "company_name": "Citatah Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "CUAN",
+    "company_name": "Petrindo Jaya Kreasi Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "CYBR",
+    "company_name": "ITSEC Asia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DAAZ",
+    "company_name": "Daaz Bara Lestari Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DADA",
+    "company_name": "Diamond Citra Propertindo Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "DART",
+    "company_name": "Duta Anggada Realty Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DATA",
+    "company_name": "Remala Abadi Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DAYA",
+    "company_name": "Duta Intidaya Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DCII",
+    "company_name": "DCI Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DEAL",
+    "company_name": "Dewata Freightinternational Tb",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "DEFI",
+    "company_name": "Danasupra Erapacific Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "DEPO",
+    "company_name": "Caturkarda Depo Bangunan Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DEWA",
+    "company_name": "Darma Henwa Tbk",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DEWI",
+    "company_name": "Dewi Shri Farmindo Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DFAM",
+    "company_name": "Dafam Property Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DGIK",
+    "company_name": "Nusa Konstruksi Enjiniring Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DGNS",
+    "company_name": "Diagnos Laboratorium Utama Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DGWG",
+    "company_name": "Delta Giri Wacana Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DIGI",
+    "company_name": "Arkadia Digital Media Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "DILD",
+    "company_name": "Intiland Development Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DIVA",
+    "company_name": "Distribusi Voucher Nusantara T",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DKFT",
+    "company_name": "Central Omega Resources Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DLTA",
+    "company_name": "Delta Djakarta Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DMAS",
+    "company_name": "Puradelta Lestari Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DMMX",
+    "company_name": "Digital Mediatama Maxima Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DMND",
+    "company_name": "Diamond Food Indonesia Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "DNAR",
+    "company_name": "Bank Oke Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DNET",
+    "company_name": "Indoritel Makmur Internasional",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DOID",
+    "company_name": "Delta Dunia Makmur Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DOOH",
+    "company_name": "Era Media Sejahtera Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DOSS",
+    "company_name": "Global Sukses Digital Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DPNS",
+    "company_name": "Duta Pertiwi Nusantara Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DPUM",
+    "company_name": "Dua Putra Utama Makmur Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DRMA",
+    "company_name": "Dharma Polimetal Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DSFI",
+    "company_name": "Dharma Samudera Fishing Indust",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DSNG",
+    "company_name": "Dharma Satya Nusantara Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DSSA",
+    "company_name": "Dian Swastatika Sentosa Tbk",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DUCK",
+    "company_name": "Jaya Bersama Indo Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "DUTI",
+    "company_name": "Duta Pertiwi Tbk",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "DVLA",
+    "company_name": "Darya-Varia Laboratoria Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DWGL",
+    "company_name": "Dwi Guna Laksana Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "DYAN",
+    "company_name": "Dyandra Media International Tb",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "EAST",
+    "company_name": "Eastparc Hotel Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ECII",
+    "company_name": "Electronic City Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "EDGE",
+    "company_name": "Indointernet Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "EKAD",
+    "company_name": "Ekadharma International Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ELIT",
+    "company_name": "Data Sinergitama Jaya Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ELPI",
+    "company_name": "Pelayaran Nasional Ekalya Purn",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ELSA",
+    "company_name": "Elnusa Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ELTY",
+    "company_name": "Bakrieland Development Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "EMDE",
+    "company_name": "Megapolitan Developments Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "EMTK",
+    "company_name": "Elang Mahkota Teknologi Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ENAK",
+    "company_name": "Champ Resto Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ENRG",
+    "company_name": "Energi Mega Persada Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ENVY",
+    "company_name": "Envy Technologies Indonesia Tb",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "ENZO",
+    "company_name": "Morenzo Abadi Perkasa Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "EPAC",
+    "company_name": "Megalestari Epack Sentosaraya",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "EPMT",
+    "company_name": "Enseval Putera Megatrading Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ERAA",
+    "company_name": "Erajaya Swasembada Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ERAL",
+    "company_name": "Sinar Eka Selaras Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ERTX",
+    "company_name": "Eratex Djaja Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ESIP",
+    "company_name": "Sinergi Inti Plastindo Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "ESSA",
+    "company_name": "ESSA Industries Indonesia Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ESTA",
+    "company_name": "Esta Multi Usaha Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ESTI",
+    "company_name": "Ever Shine Tex Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "ETWA",
+    "company_name": "Eterindo Wahanatama Tbk",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "EURO",
+    "company_name": "Estee Gold Feet Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "EXCL",
+    "company_name": "XL Axiata Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "FAPA",
+    "company_name": "FAP Agri Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "FAST",
+    "company_name": "Fast Food Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "FASW",
+    "company_name": "Fajar Surya Wisesa Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "FILM",
+    "company_name": "MD Entertainment Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "FIMP",
+    "company_name": "Fimperkasa Utama Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "FIRE",
+    "company_name": "Alfa Energi Investama Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "FISH",
+    "company_name": "FKS Multi Agro Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "FITT",
+    "company_name": "Hotel Fitra International Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "FLMC",
+    "company_name": "Falmaco Nonwoven Industri Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "FMII",
+    "company_name": "Fortune Mate Indonesia Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "FOLK",
+    "company_name": "Multi Garam Utama Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "FOOD",
+    "company_name": "Sentra Food Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "FORU",
+    "company_name": "Fortune Indonesia Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "FORZ",
+    "company_name": "Forza Land Indonesia Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "FPNI",
+    "company_name": "Lotte Chemical Titan Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "FREN",
+    "company_name": "Smartfren Telecom Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "FUJI",
+    "company_name": "Fuji Finance Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "FUTR",
+    "company_name": "Lini Imaji Kreasi Ekosistem Tb",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "FWCT",
+    "company_name": "Wijaya Cahaya Timber Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "GAMA",
+    "company_name": "Aksara Global Development Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "GDST",
+    "company_name": "Gunawan Dianjaya Steel Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "GDYR",
+    "company_name": "Goodyear Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "GEMA",
+    "company_name": "Gema Grahasarana Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "GEMS",
+    "company_name": "Golden Energy Mines Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "GGRM",
+    "company_name": "Gudang Garam Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "GGRP",
+    "company_name": "Gunung Raja Paksi Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "GHON",
+    "company_name": "Gihon Telekomunikasi Indonesia",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "GIAA",
+    "company_name": "Garuda Indonesia (Persero) Tbk",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "GJTL",
+    "company_name": "Gajah Tunggal Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "GLOB",
+    "company_name": "Globe Kita Terang Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "GLVA",
+    "company_name": "Galva Technologies Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "GMFI",
+    "company_name": "Garuda Maintenance Facility Ae",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "GMTD",
+    "company_name": "Gowa Makassar Tourism Developm",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "GOLD",
+    "company_name": "Visi Telekomunikasi Infrastruk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "GOLF",
+    "company_name": "Intra Golflink Resorts Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "GOLL",
+    "company_name": "Golden Plantation Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "GOOD",
+    "company_name": "Garudafood Putra Putri Jaya Tb",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "GOTO",
+    "company_name": "GoTo Gojek Tokopedia Tbk.",
+    "board": "Ekonomi Baru",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "GPRA",
+    "company_name": "Perdana Gapuraprima Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "GPSO",
+    "company_name": "Geoprima Solusi Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "GRIA",
+    "company_name": "Ingria Pratama Capitalindo Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "GRPH",
+    "company_name": "Griptha Putra Persada Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "GRPM",
+    "company_name": "Graha Prima Mentari Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "GSMF",
+    "company_name": "Equity Development Investment",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "GTBO",
+    "company_name": "Garda Tujuh Buana Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "GTRA",
+    "company_name": "Grahaprima Suksesmandiri Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "GTSI",
+    "company_name": "GTS Internasional Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "GULA",
+    "company_name": "Aman Agrindo Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "GUNA",
+    "company_name": "Gunanusa Eramandiri Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "GWSA",
+    "company_name": "Greenwood Sejahtera Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "GZCO",
+    "company_name": "Gozco Plantations Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "HADE",
+    "company_name": "Himalaya Energi Perkasa Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "HAIS",
+    "company_name": "Hasnur Internasional Shipping",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "HAJJ",
+    "company_name": "Arsy Buana Travelindo Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "HALO",
+    "company_name": "Haloni Jane Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "HATM",
+    "company_name": "Habco Trans Maritima Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "HBAT",
+    "company_name": "Minahasa Membangun Hebat Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "HDFA",
+    "company_name": "Radana Bhaskara Finance Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "HDIT",
+    "company_name": "Hensel Davest Indonesia Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "HDTX",
+    "company_name": "Panasia Indo Resources Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "HEAL",
+    "company_name": "Medikaloka Hermina Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "HELI",
+    "company_name": "Jaya Trishindo Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "HERO",
+    "company_name": "DFI Retail Nusantara Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "HEXA",
+    "company_name": "Hexindo Adiperkasa Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "HGII",
+    "company_name": "Hero Global Investment Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "HILL",
+    "company_name": "Hillcon Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "HITS",
+    "company_name": "Humpuss Intermoda Transportasi",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "HKMU",
+    "company_name": "HK Metals Utama Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "HMSP",
+    "company_name": "H.M. Sampoerna Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "HOKI",
+    "company_name": "Buyung Poetra Sembada Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "HOME",
+    "company_name": "Hotel Mandarine Regency Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "HOMI",
+    "company_name": "Grand House Mulia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "HOPE",
+    "company_name": "Harapan Duta Pertiwi Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "HOTL",
+    "company_name": "Saraswati Griya Lestari Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "HRME",
+    "company_name": "Menteng Heritage Realty Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "HRTA",
+    "company_name": "Hartadinata Abadi Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "HRUM",
+    "company_name": "Harum Energy Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "HUMI",
+    "company_name": "Humpuss Maritim Internasional",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "HYGN",
+    "company_name": "Ecocare Indo Pasifik Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "IATA",
+    "company_name": "MNC Energy Investments Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "IBFN",
+    "company_name": "Intan Baru Prana Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "IBOS",
+    "company_name": "Indo Boga Sukses Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "IBST",
+    "company_name": "Inti Bangun Sejahtera Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "ICBP",
+    "company_name": "Indofood CBP Sukses Makmur Tbk",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ICON",
+    "company_name": "Island Concepts Indonesia Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "IDEA",
+    "company_name": "Idea Indonesia Akademi Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "IDPR",
+    "company_name": "Indonesia Pondasi Raya Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "IFII",
+    "company_name": "Indonesia Fibreboard Industry",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "IFSH",
+    "company_name": "Ifishdeco Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "IGAR",
+    "company_name": "Champion Pacific Indonesia Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "IIKP",
+    "company_name": "Inti Agri Resources Tbk",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "IKAI",
+    "company_name": "Intikeramik Alamasri Industri",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "IKAN",
+    "company_name": "Era Mandiri Cemerlang Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "IKBI",
+    "company_name": "Sumi Indo Kabel Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "IKPM",
+    "company_name": "Ikapharmindo Putramas Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "IMAS",
+    "company_name": "Indomobil Sukses Internasional",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "IMJS",
+    "company_name": "Indomobil Multi Jasa Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "IMPC",
+    "company_name": "Impack Pratama Industri Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "INAF",
+    "company_name": "Indofarma Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "INAI",
+    "company_name": "Indal Aluminium Industry Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "INCF",
+    "company_name": "Indo Komoditi Korpora Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "INCI",
+    "company_name": "Intanwijaya Internasional Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "INCO",
+    "company_name": "Vale Indonesia Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "INDF",
+    "company_name": "Indofood Sukses Makmur Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "INDO",
+    "company_name": "Royalindo Investa Wijaya Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "INDR",
+    "company_name": "Indo-Rama Synthetics Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "INDS",
+    "company_name": "Indospring Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "INDX",
+    "company_name": "Tanah Laut Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "INDY",
+    "company_name": "Indika Energy Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "INET",
+    "company_name": "Sinergi Inti Andalan Prima Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "INKP",
+    "company_name": "Indah Kiat Pulp & Paper Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "INOV",
+    "company_name": "Inocycle Technology Group Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "INPC",
+    "company_name": "Bank Artha Graha Internasional",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "INPP",
+    "company_name": "Indonesian Paradise Property T",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "INPS",
+    "company_name": "Indah Prakasa Sentosa Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "INRU",
+    "company_name": "Toba Pulp Lestari Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "INTA",
+    "company_name": "Intraco Penta Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "INTD",
+    "company_name": "Inter Delta Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "INTP",
+    "company_name": "Indocement Tunggal Prakarsa Tb",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "IOTF",
+    "company_name": "Sumber Sinergi Makmur Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "IPAC",
+    "company_name": "Era Graharealty Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "IPCC",
+    "company_name": "Indonesia Kendaraan Terminal T",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "IPCM",
+    "company_name": "Jasa Armada Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "IPOL",
+    "company_name": "Indopoly Swakarsa Industry Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "IPPE",
+    "company_name": "Indo Pureco Pratama Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "IPTV",
+    "company_name": "MNC Vision Networks Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "IRRA",
+    "company_name": "Itama Ranoraya Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "IRSX",
+    "company_name": "Aviana Sinar Abadi Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "ISAP",
+    "company_name": "Isra Presisi Indonesia Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ISAT",
+    "company_name": "Indosat Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ISEA",
+    "company_name": "Indo American Seafoods Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ISSP",
+    "company_name": "Steel Pipe Industry of Indones",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ITIC",
+    "company_name": "Indonesian Tobacco Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ITMA",
+    "company_name": "Sumber Energi Andalan Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ITMG",
+    "company_name": "Indo Tambangraya Megah Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "JARR",
+    "company_name": "Jhonlin Agro Raya Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "JAST",
+    "company_name": "Jasnita Telekomindo Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "JATI",
+    "company_name": "Informasi Teknologi Indonesia",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "JAWA",
+    "company_name": "Jaya Agra Wattie Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "JAYA",
+    "company_name": "Armada Berjaya Trans Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "JECC",
+    "company_name": "Jembo Cable Company Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "JGLE",
+    "company_name": "Graha Andrasentra Propertindo",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "JIHD",
+    "company_name": "Jakarta International Hotels &",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "JKON",
+    "company_name": "Jaya Konstruksi Manggala Prata",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "JKSW",
+    "company_name": "Jakarta Kyoei Steel Works Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "JMAS",
+    "company_name": "Asuransi Jiwa Syariah Jasa Mit",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "JPFA",
+    "company_name": "Japfa Comfeed Indonesia Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "JRPT",
+    "company_name": "Jaya Real Property Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "JSKY",
+    "company_name": "Sky Energy Indonesia Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "JSMR",
+    "company_name": "Jasa Marga (Persero) Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "JSPT",
+    "company_name": "Jakarta Setiabudi Internasiona",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "JTPE",
+    "company_name": "Jasuindo Tiga Perkasa Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "KAEF",
+    "company_name": "Kimia Farma Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "KARW",
+    "company_name": "Meratus Jasa Prima Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "KAYU",
+    "company_name": "Darmi Bersaudara Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "KBAG",
+    "company_name": "Karya Bersama Anugerah Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "KBLI",
+    "company_name": "KMI Wire & Cable Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "KBLM",
+    "company_name": "Kabelindo Murni Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "KBLV",
+    "company_name": "First Media Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "KBRI",
+    "company_name": "Kertas Basuki Rachmat Indonesi",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "KDSI",
+    "company_name": "Kedawung Setia Industrial Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "KDTN",
+    "company_name": "Puri Sentul Permai Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "KEEN",
+    "company_name": "Kencana Energi Lestari Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "KEJU",
+    "company_name": "Mulia Boga Raya Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "KETR",
+    "company_name": "Ketrosden Triasmitra Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "KIAS",
+    "company_name": "Keramika Indonesia Assosiasi T",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "KICI",
+    "company_name": "Kedaung Indah Can Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "KIJA",
+    "company_name": "Kawasan Industri Jababeka Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "KING",
+    "company_name": "Hoffmen Cleanindo Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "KINO",
+    "company_name": "Kino Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "KIOS",
+    "company_name": "Kioson Komersial Indonesia Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "KJEN",
+    "company_name": "Krida Jaringan Nusantara Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "KKES",
+    "company_name": "Kusuma Kemindo Sentosa Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "KKGI",
+    "company_name": "Resource Alam Indonesia Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "KLAS",
+    "company_name": "Pelayaran Kurnia Lautan Semest",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "KLBF",
+    "company_name": "Kalbe Farma Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "KLIN",
+    "company_name": "Klinko Karya Imaji Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "KMDS",
+    "company_name": "Kurniamitra Duta Sentosa Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "KMTR",
+    "company_name": "Kirana Megatara Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "KOBX",
+    "company_name": "Kobexindo Tractors Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "KOCI",
+    "company_name": "Kokoh Exa Nusantara Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "KOIN",
+    "company_name": "Kokoh Inti Arebama Tbk",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "KOKA",
+    "company_name": "Koka Indonesia Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "KONI",
+    "company_name": "Perdana Bangun Pusaka Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "KOPI",
+    "company_name": "Mitra Energi Persada Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "KOTA",
+    "company_name": "DMS Propertindo Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "KPAL",
+    "company_name": "Steadfast Marine Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "KPAS",
+    "company_name": "Cottonindo Ariesta Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "KPIG",
+    "company_name": "MNC Land Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "KRAH",
+    "company_name": "Grand Kartech Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "KRAS",
+    "company_name": "Krakatau Steel (Persero) Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "KREN",
+    "company_name": "Quantum Clovera Investama Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "KRYA",
+    "company_name": "Bangun Karya Perkasa Jaya Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "KSIX",
+    "company_name": "Kentanix Supra International T",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "KUAS",
+    "company_name": "Ace Oldfields Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "LABA",
+    "company_name": "Green Power Group Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "LABS",
+    "company_name": "UBC Medical Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "LAJU",
+    "company_name": "Jasa Berdikari Logistics Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "LAND",
+    "company_name": "Trimitra Propertindo Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "LAPD",
+    "company_name": "Leyand International Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "LCGP",
+    "company_name": "Eureka Prima Jakarta Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "LCKM",
+    "company_name": "LCK Global Kedaton Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "LEAD",
+    "company_name": "Logindo Samudramakmur Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "LFLO",
+    "company_name": "Imago Mulia Persada Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "LIFE",
+    "company_name": "MSIG Life Insurance Indonesia",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "LINK",
+    "company_name": "Link Net Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "LION",
+    "company_name": "Lion Metal Works Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "LIVE",
+    "company_name": "Homeco Victoria Makmur Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "LMAS",
+    "company_name": "Limas Indonesia Makmur Tbk",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "LMAX",
+    "company_name": "Lupromax Pelumas Indonesia Tbk",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "LMPI",
+    "company_name": "Langgeng Makmur Industri Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "LMSH",
+    "company_name": "Lionmesh Prima Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "LOPI",
+    "company_name": "Logisticsplus International Tb",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "LPCK",
+    "company_name": "Lippo Cikarang Tbk",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "LPGI",
+    "company_name": "Lippo General Insurance Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "LPIN",
+    "company_name": "Multi Prima Sejahtera Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "LPKR",
+    "company_name": "Lippo Karawaci Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "LPLI",
+    "company_name": "Star Pacific Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "LPPF",
+    "company_name": "Matahari Department Store Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "LPPS",
+    "company_name": "Lenox Pasifik Investama Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "LRNA",
+    "company_name": "Eka Sari Lorena Transport Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "LSIP",
+    "company_name": "PP London Sumatra Indonesia Tb",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "LTLS",
+    "company_name": "Lautan Luas Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "LUCK",
+    "company_name": "Sentral Mitra Informatika Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "LUCY",
+    "company_name": "Lima Dua Lima Tiga Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MABA",
+    "company_name": "Marga Abhinaya Abadi Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "MAGP",
+    "company_name": "Multi Agro Gemilang Plantation",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "MAHA",
+    "company_name": "Mandiri Herindo Adiperkasa Tbk",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MAIN",
+    "company_name": "Malindo Feedmill Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MAMI",
+    "company_name": "Mas Murni Indonesia Tbk",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "MANG",
+    "company_name": "Manggung Polahraya Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MAPA",
+    "company_name": "Map Aktif Adiperkasa Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MAPB",
+    "company_name": "MAP Boga Adiperkasa Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "MAPI",
+    "company_name": "Mitra Adiperkasa Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MARI",
+    "company_name": "Mahaka Radio Integra Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MARK",
+    "company_name": "Mark Dynamics Indonesia Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MASA",
+    "company_name": "Multistrada Arah Sarana Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MASB",
+    "company_name": "Bank Multiarta Sentosa Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MAXI",
+    "company_name": "Maxindo Karya Anugerah Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MAYA",
+    "company_name": "Bank Mayapada Internasional Tb",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MBAP",
+    "company_name": "Mitrabara Adiperdana Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MBMA",
+    "company_name": "Merdeka Battery Materials Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MBSS",
+    "company_name": "Mitrabahtera Segara Sejati Tbk",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MBTO",
+    "company_name": "Martina Berto Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MCAS",
+    "company_name": "M Cash Integrasi Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MCOL",
+    "company_name": "Prima Andalan Mandiri Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MCOR",
+    "company_name": "Bank China Construction Bank I",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MDIA",
+    "company_name": "Intermedia Capital Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "MDIY",
+    "company_name": "Daya Intiguna Yasa Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MDKA",
+    "company_name": "Merdeka Copper Gold Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MDKI",
+    "company_name": "Emdeki Utama Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MDLN",
+    "company_name": "Modernland Realty Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MDRN",
+    "company_name": "Modern Internasional Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "MEDC",
+    "company_name": "Medco Energi Internasional Tbk",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MEDS",
+    "company_name": "Hetzer Medical Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MEGA",
+    "company_name": "Bank Mega Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MEJA",
+    "company_name": "Harta Djaya Karya Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MENN",
+    "company_name": "Menn Teknologi Indonesia Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MERK",
+    "company_name": "Merck Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "META",
+    "company_name": "Nusantara Infrastructure Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "MFIN",
+    "company_name": "Mandala Multifinance Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MFMI",
+    "company_name": "Multifiling Mitra Indonesia Tb",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "MGLV",
+    "company_name": "Panca Anugrah Wisesa Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MGNA",
+    "company_name": "Magna Investama Mandiri Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "MGRO",
+    "company_name": "Mahkota Group Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MHKI",
+    "company_name": "Multi Hanna Kreasindo Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MICE",
+    "company_name": "Multi Indocitra Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MIDI",
+    "company_name": "Midi Utama Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MIKA",
+    "company_name": "Mitra Keluarga Karyasehat Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MINA",
+    "company_name": "Sanurhasta Mitra Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "MIRA",
+    "company_name": "Mitra International Resources",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "MITI",
+    "company_name": "Mitra Investindo Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MKAP",
+    "company_name": "Multikarya Asia Pasifik Raya T",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MKNT",
+    "company_name": "Mitra Komunikasi Nusantara Tbk",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "MKPI",
+    "company_name": "Metropolitan Kentjana Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MKTR",
+    "company_name": "Menthobi Karyatama Raya Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MLBI",
+    "company_name": "Multi Bintang Indonesia Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MLIA",
+    "company_name": "Mulia Industrindo Tbk",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MLPL",
+    "company_name": "Multipolar Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MLPT",
+    "company_name": "Multipolar Technology Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MMIX",
+    "company_name": "Multi Medika Internasional Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MMLP",
+    "company_name": "Mega Manunggal Property Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MNCN",
+    "company_name": "Media Nusantara Citra Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MOLI",
+    "company_name": "Madusari Murni Indah Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MORA",
+    "company_name": "Mora Telematika Indonesia Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MPIX",
+    "company_name": "Mitra Pedagang Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MPMX",
+    "company_name": "Mitra Pinasthika Mustika Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MPOW",
+    "company_name": "Megapower Makmur Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MPPA",
+    "company_name": "Matahari Putra Prima Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MPRO",
+    "company_name": "Maha Properti Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MPXL",
+    "company_name": "MPX Logistics International Tb",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MRAT",
+    "company_name": "Mustika Ratu Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MREI",
+    "company_name": "Maskapai Reasuransi Indonesia",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MSIE",
+    "company_name": "Multisarana Intan Eduka Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MSIN",
+    "company_name": "MNC Digital Entertainment Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MSJA",
+    "company_name": "Multi Spunindo Jaya Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MSKY",
+    "company_name": "MNC Sky Vision Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MSTI",
+    "company_name": "Mastersystem Infotama Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MTDL",
+    "company_name": "Metrodata Electronics Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MTEL",
+    "company_name": "Dayamitra Telekomunikasi Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MTFN",
+    "company_name": "Capitalinc Investment Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "MTLA",
+    "company_name": "Metropolitan Land Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MTMH",
+    "company_name": "Murni Sadar Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MTPS",
+    "company_name": "Meta Epsi Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "MTRA",
+    "company_name": "Mitra Pemuda Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "MTSM",
+    "company_name": "Metro Realty Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "MTWI",
+    "company_name": "Malacca Trust Wuwungan Insuran",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MUTU",
+    "company_name": "Mutuagung Lestari Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MYOH",
+    "company_name": "Samindo Resources Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MYOR",
+    "company_name": "Mayora Indah Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "MYRX",
+    "company_name": "Hanson International Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "MYTX",
+    "company_name": "Asia Pacific Investama Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "NAIK",
+    "company_name": "Adiwarna Anugerah Abadi Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "NANO",
+    "company_name": "Nanotech Indonesia Global Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "NASA",
+    "company_name": "Andalan Perkasa Abadi Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "NASI",
+    "company_name": "Wahana Inti Makmur Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "NATO",
+    "company_name": "Surya Permata Andalan Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "NAYZ",
+    "company_name": "Hassana Boga Sejahtera Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "NCKL",
+    "company_name": "Trimegah Bangun Persada Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "NELY",
+    "company_name": "Pelayaran Nelly Dwi Putri Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "NEST",
+    "company_name": "Esta Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "NETV",
+    "company_name": "MDTV Media Technologies Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "NFCX",
+    "company_name": "NFC Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "NICE",
+    "company_name": "Adhi Kartiko Pratama Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "NICK",
+    "company_name": "Charnic Capital Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "NICL",
+    "company_name": "PAM Mineral Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "NIKL",
+    "company_name": "Pelat Timah Nusantara Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "NINE",
+    "company_name": "Techno9 Indonesia Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "NIPS",
+    "company_name": "Nipress Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "NIRO",
+    "company_name": "City Retail Developments Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "NISP",
+    "company_name": "Bank OCBC NISP Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "NOBU",
+    "company_name": "Bank Nationalnobu Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "NPGF",
+    "company_name": "Nusa Palapa Gemilang Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "NRCA",
+    "company_name": "Nusa Raya Cipta Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "NSSS",
+    "company_name": "Nusantara Sawit Sejahtera Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "NTBK",
+    "company_name": "Nusatama Berkah Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "NUSA",
+    "company_name": "Sinergi Megah Internusa Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "NZIA",
+    "company_name": "Nusantara Almazia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "OASA",
+    "company_name": "Maharaksa Biru Energi Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "OBAT",
+    "company_name": "Brigit Biofarmaka Teknologi Tb",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "OBMD",
+    "company_name": "OBM Drilchem Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "OCAP",
+    "company_name": "Onix Capital Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "OILS",
+    "company_name": "Indo Oil Perkasa Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "OKAS",
+    "company_name": "Ancora Indonesia Resources Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "OLIV",
+    "company_name": "Oscar Mitra Sukses Sejahtera T",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "OMED",
+    "company_name": "Jayamas Medica Industri Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "OMRE",
+    "company_name": "Indonesia Prima Property Tbk",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "OPMS",
+    "company_name": "Optima Prima Metal Sinergi Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PACK",
+    "company_name": "Abadi Nusantara Hijau Investam",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PADA",
+    "company_name": "Personel Alih Daya Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "PADI",
+    "company_name": "Minna Padi Investama Sekuritas",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "PALM",
+    "company_name": "Provident Investasi Bersama Tb",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PAMG",
+    "company_name": "Bima Sakti Pertiwi Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PANI",
+    "company_name": "Pantai Indah Kapuk Dua Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PANR",
+    "company_name": "Panorama Sentrawisata Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PANS",
+    "company_name": "Panin Sekuritas Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PART",
+    "company_name": "Cipta Perdana Lancar Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PBID",
+    "company_name": "Panca Budi Idaman Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PBRX",
+    "company_name": "Pan Brothers Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "PBSA",
+    "company_name": "Paramita Bangun Sarana Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PCAR",
+    "company_name": "Prima Cakrawala Abadi Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PDES",
+    "company_name": "Destinasi Tirta Nusantara Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PDPP",
+    "company_name": "Primadaya Plastisindo Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PEGE",
+    "company_name": "Panca Global Kapital Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PEHA",
+    "company_name": "Phapros Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PEVE",
+    "company_name": "Penta Valent Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PGAS",
+    "company_name": "Perusahaan Gas Negara Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PGEO",
+    "company_name": "Pertamina Geothermal Energy Tb",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PGJO",
+    "company_name": "Tourindo Guide Indonesia Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PGLI",
+    "company_name": "Pembangunan Graha Lestari Inda",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PGUN",
+    "company_name": "Pradiksi Gunatama Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "PICO",
+    "company_name": "Pelangi Indah Canindo Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PIPA",
+    "company_name": "Multi Makmur Lemindo Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "PJAA",
+    "company_name": "Pembangunan Jaya Ancol Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PKPK",
+    "company_name": "Perdana Karya Perkasa Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PLAN",
+    "company_name": "Planet Properindo Jaya Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PLAS",
+    "company_name": "Polaris Investama Tbk",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "PLIN",
+    "company_name": "Plaza Indonesia Realty Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "PMJS",
+    "company_name": "Putra Mandiri Jembar Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PMMP",
+    "company_name": "Panca Mitra Multiperdana Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PNBN",
+    "company_name": "Bank Pan Indonesia Tbk",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PNBS",
+    "company_name": "Bank Panin Dubai Syariah Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PNGO",
+    "company_name": "Pinago Utama Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PNIN",
+    "company_name": "Paninvest Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PNLF",
+    "company_name": "Panin Financial Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PNSE",
+    "company_name": "Pudjiadi & Sons Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "POLA",
+    "company_name": "Pool Advista Finance Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "POLI",
+    "company_name": "Pollux Hotels Group Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "POLL",
+    "company_name": "Pollux Properties Indonesia Tb",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "POLU",
+    "company_name": "Golden Flower Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "POLY",
+    "company_name": "Asia Pacific Fibers Tbk",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "POOL",
+    "company_name": "Pool Advista Indonesia Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "PORT",
+    "company_name": "Nusantara Pelabuhan Handal Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "POSA",
+    "company_name": "Bliss Properti Indonesia Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "POWR",
+    "company_name": "Cikarang Listrindo Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PPGL",
+    "company_name": "Prima Globalindo Logistik Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PPRE",
+    "company_name": "PP Presisi Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PPRI",
+    "company_name": "Paperocks Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PPRO",
+    "company_name": "PP Properti Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "PRAS",
+    "company_name": "Prima Alloy Steel Universal Tb",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "PRAY",
+    "company_name": "Famon Awal Bros Sedaya Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PRDA",
+    "company_name": "Prodia Widyahusada Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PRIM",
+    "company_name": "Royal Prima Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PSAB",
+    "company_name": "J Resources Asia Pasifik Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PSDN",
+    "company_name": "Prasidha Aneka Niaga Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PSGO",
+    "company_name": "Palma Serasih Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PSKT",
+    "company_name": "Red Planet Indonesia Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "PSSI",
+    "company_name": "IMC Pelita Logistik Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PTBA",
+    "company_name": "Bukit Asam Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PTDU",
+    "company_name": "Djasa Ubersakti Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "PTIS",
+    "company_name": "Indo Straits Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PTMP",
+    "company_name": "Mitra Pack Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PTMR",
+    "company_name": "Master Print Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PTPP",
+    "company_name": "PP (Persero) Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PTPS",
+    "company_name": "Pulau Subur Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PTPW",
+    "company_name": "Pratama Widya Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PTRO",
+    "company_name": "Petrosea Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PTSN",
+    "company_name": "Sat Nusapersada Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PTSP",
+    "company_name": "Pioneerindo Gourmet Internatio",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PUDP",
+    "company_name": "Pudjiadi Prestige Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PURA",
+    "company_name": "Putra Rajawali Kencana Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "PURE",
+    "company_name": "Trinitan Metals and Minerals T",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "PURI",
+    "company_name": "Puri Global Sukses Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PWON",
+    "company_name": "Pakuwon Jati Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PYFA",
+    "company_name": "Pyridam Farma Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "PZZA",
+    "company_name": "Sarimelati Kencana Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "RAAM",
+    "company_name": "Tripar Multivision Plus Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "RAFI",
+    "company_name": "Sari Kreasi Boga Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "RAJA",
+    "company_name": "Rukun Raharja Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "RALS",
+    "company_name": "Ramayana Lestari Sentosa Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "RANC",
+    "company_name": "Supra Boga Lestari Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "RATU",
+    "company_name": "Raharja Energi Cepu Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "RBMS",
+    "company_name": "Ristia Bintang Mahkotasejati T",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "RCCC",
+    "company_name": "Utama Radar Cahaya Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "RDTX",
+    "company_name": "Roda Vivatex Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "REAL",
+    "company_name": "Repower Asia Indonesia Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "RELF",
+    "company_name": "Graha Mitra Asia Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "RELI",
+    "company_name": "Reliance Sekuritas Indonesia T",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "RGAS",
+    "company_name": "Kian Santang Muliatama Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "RICY",
+    "company_name": "Ricky Putra Globalindo Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "RIGS",
+    "company_name": "Rig Tenders Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "RIMO",
+    "company_name": "Rimo International Lestari Tbk",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "RISE",
+    "company_name": "Jaya Sukses Makmur Sentosa Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "RMKE",
+    "company_name": "RMK Energy Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "RMKO",
+    "company_name": "Royaltama Mulia Kontraktorindo",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ROCK",
+    "company_name": "Rockfields Properti Indonesia",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "RODA",
+    "company_name": "Pikko Land Development Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "RONY",
+    "company_name": "Aesler Grup Internasional Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ROTI",
+    "company_name": "Nippon Indosari Corpindo Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "RSCH",
+    "company_name": "Charlie Hospital Semarang Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "RSGK",
+    "company_name": "Kedoya Adyaraya Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "RUIS",
+    "company_name": "Radiant Utama Interinsco Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "RUNS",
+    "company_name": "Global Sukses Solusi Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SAFE",
+    "company_name": "Steady Safe Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SAGE",
+    "company_name": "Saptausaha Gemilangindah Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "SAME",
+    "company_name": "Sarana Meditama Metropolitan T",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SAMF",
+    "company_name": "Saraswanti Anugerah Makmur Tbk",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SAPX",
+    "company_name": "Satria Antaran Prima Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SATU",
+    "company_name": "Kota Satu Properti Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SBAT",
+    "company_name": "Sejahtera Bintang Abadi Textil",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "SBMA",
+    "company_name": "Surya Biru Murni Acetylene Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SCCO",
+    "company_name": "Supreme Cable Manufacturing &",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SCMA",
+    "company_name": "Surya Citra Media Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SCNP",
+    "company_name": "Selaras Citra Nusantara Perkas",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SCPI",
+    "company_name": "Organon Pharma Indonesia Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "SDMU",
+    "company_name": "Sidomulyo Selaras Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "SDPC",
+    "company_name": "Millennium Pharmacon Internati",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SDRA",
+    "company_name": "Bank Woori Saudara Indonesia 1",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SEMA",
+    "company_name": "Semacom Integrated Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SFAN",
+    "company_name": "Surya Fajar Capital Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SGER",
+    "company_name": "Sumber Global Energy Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SGRO",
+    "company_name": "Sampoerna Agro Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SHID",
+    "company_name": "Hotel Sahid Jaya International",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SHIP",
+    "company_name": "Sillo Maritime Perdana Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SICO",
+    "company_name": "Sigma Energy Compressindo Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SIDO",
+    "company_name": "Industri Jamu dan Farmasi Sido",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SILO",
+    "company_name": "Siloam International Hospitals",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SIMA",
+    "company_name": "Siwani Makmur Tbk",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "SIMP",
+    "company_name": "Salim Ivomas Pratama Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SINI",
+    "company_name": "Singaraja Putra Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "SIPD",
+    "company_name": "Sreeya Sewu Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SKBM",
+    "company_name": "Sekar Bumi Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SKLT",
+    "company_name": "Sekar Laut Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SKRN",
+    "company_name": "Superkrane Mitra Utama Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SKYB",
+    "company_name": "Northcliff Citranusa Indonesia",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "SLIS",
+    "company_name": "Gaya Abadi Sempurna Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SMAR",
+    "company_name": "Smart Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SMBR",
+    "company_name": "Semen Baturaja Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SMCB",
+    "company_name": "Solusi Bangun Indonesia Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "SMDM",
+    "company_name": "Suryamas Dutamakmur Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SMDR",
+    "company_name": "Samudera Indonesia  Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SMGA",
+    "company_name": "Sumber Mineral Global Abadi Tb",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SMGR",
+    "company_name": "Semen Indonesia (Persero) Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SMIL",
+    "company_name": "Sarana Mitra Luas Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SMKL",
+    "company_name": "Satyamitra Kemas Lestari Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SMKM",
+    "company_name": "Sumber Mas Konstruksi Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SMLE",
+    "company_name": "Sinergi Multi Lestarindo Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SMMA",
+    "company_name": "Sinarmas Multiartha Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SMMT",
+    "company_name": "Golden Eagle Energy Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "SMRA",
+    "company_name": "Summarecon Agung Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SMRU",
+    "company_name": "SMR Utama Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "SMSM",
+    "company_name": "Selamat Sempurna Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SNLK",
+    "company_name": "Sunter Lakeside Hotel Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SOCI",
+    "company_name": "Soechi Lines Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SOFA",
+    "company_name": "Boston Furniture Industries Tb",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SOHO",
+    "company_name": "Soho Global Health Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SOLA",
+    "company_name": "Xolare RCR Energy Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SONA",
+    "company_name": "Sona Topas Tourism Industry Tb",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SOSS",
+    "company_name": "Shield On Service Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "SOTS",
+    "company_name": "Satria Mega Kencana Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SOUL",
+    "company_name": "Mitra Tirta Buwana Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SPMA",
+    "company_name": "Suparma Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SPRE",
+    "company_name": "Soraya Berjaya Indonesia Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SPTO",
+    "company_name": "Surya Pertiwi Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SQMI",
+    "company_name": "Wilton Makmur Indonesia Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "SRAJ",
+    "company_name": "Sejahteraraya Anugrahjaya Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SRIL",
+    "company_name": "Sri Rejeki Isman Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "SRSN",
+    "company_name": "Indo Acidatama Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SRTG",
+    "company_name": "Saratoga Investama Sedaya Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SSIA",
+    "company_name": "Surya Semesta Internusa Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SSMS",
+    "company_name": "Sawit Sumbermas Sarana Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SSTM",
+    "company_name": "Sunson Textile Manufacture Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "STAA",
+    "company_name": "Sumber Tani Agung Resources Tb",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "STAR",
+    "company_name": "Buana Artha Anugerah Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "STRK",
+    "company_name": "Lovina Beach Brewery Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "STTP",
+    "company_name": "Siantar Top Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SUGI",
+    "company_name": "Sugih Energy Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "SULI",
+    "company_name": "SLJ Global Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SUNI",
+    "company_name": "Sunindo Pratama Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SUPR",
+    "company_name": "Solusi Tunas Pratama Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "SURE",
+    "company_name": "Super Energy Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SURI",
+    "company_name": "Maja Agung Latexindo Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "SWAT",
+    "company_name": "Sriwahana Adityakarta Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "SWID",
+    "company_name": "Saraswanti Indoland Developmen",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TALF",
+    "company_name": "Tunas Alfin Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TAMA",
+    "company_name": "Lancartama Sejati Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "TAMU",
+    "company_name": "Pelayaran Tamarin Samudra Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "TAPG",
+    "company_name": "Triputra Agro Persada Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TARA",
+    "company_name": "Agung Semesta Sejahtera Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "TAXI",
+    "company_name": "Express Transindo Utama Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "TAYS",
+    "company_name": "Jaya Swarasa Agung Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TBIG",
+    "company_name": "Tower Bersama Infrastructure T",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TBLA",
+    "company_name": "Tunas Baru Lampung Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TBMS",
+    "company_name": "Tembaga Mulia Semanan Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TCID",
+    "company_name": "Mandom Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TCPI",
+    "company_name": "Transcoal Pacific Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TDPM",
+    "company_name": "Tianrong Chemicals Industry Tb",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "TEBE",
+    "company_name": "Dana Brata Luhur Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TECH",
+    "company_name": "Indosterling Technomedia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TELE",
+    "company_name": "Omni Inovasi Indonesia Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "TFAS",
+    "company_name": "Telefast Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TFCO",
+    "company_name": "Tifico Fiber Indonesia Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "TGKA",
+    "company_name": "Tigaraksa Satria Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TGRA",
+    "company_name": "Terregra Asia Energy Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "TGUK",
+    "company_name": "Platinum Wahab Nusantara Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TIFA",
+    "company_name": "KDB Tifa Finance Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "TINS",
+    "company_name": "Timah Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TIRA",
+    "company_name": "Tira Austenite Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TIRT",
+    "company_name": "Tirta Mahakam Resources Tbk",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "TKIM",
+    "company_name": "Pabrik Kertas Tjiwi Kimia Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TLDN",
+    "company_name": "Teladan Prima Agro Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TLKM",
+    "company_name": "Telkom Indonesia (Persero) Tbk",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TMAS",
+    "company_name": "Temas Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TMPO",
+    "company_name": "Tempo Intimedia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TNCA",
+    "company_name": "Trimuda Nuansa Citra Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TOBA",
+    "company_name": "TBS Energi Utama Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TOOL",
+    "company_name": "Rohartindo Nusantara Luas Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TOPS",
+    "company_name": "Totalindo Eka Persada Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "TOSK",
+    "company_name": "Topindo Solusi Komunika Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TOTL",
+    "company_name": "Total Bangun Persada Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TOTO",
+    "company_name": "Surya Toto Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TOWR",
+    "company_name": "Sarana Menara Nusantara Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TOYS",
+    "company_name": "Sunindo Adipersada Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "TPIA",
+    "company_name": "Chandra Asri Pacific Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TPMA",
+    "company_name": "Trans Power Marine Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TRAM",
+    "company_name": "Trada Alam Minera Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "TRGU",
+    "company_name": "Cerestar Indonesia Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TRIL",
+    "company_name": "Triwira Insanlestari Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "TRIM",
+    "company_name": "Trimegah Sekuritas Indonesia T",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TRIN",
+    "company_name": "Perintis Triniti Properti Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TRIO",
+    "company_name": "Trikomsel Oke Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "TRIS",
+    "company_name": "Trisula International Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TRJA",
+    "company_name": "Transkon Jaya Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TRON",
+    "company_name": "Teknologi Karya Digital Nusa T",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TRST",
+    "company_name": "Trias Sentosa Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TRUE",
+    "company_name": "Triniti Dinamik Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "TRUK",
+    "company_name": "Guna Timur Raya Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TRUS",
+    "company_name": "Trust Finance Indonesia Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TSPC",
+    "company_name": "Tempo Scan Pacific Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TUGU",
+    "company_name": "Asuransi Tugu Pratama Indonesi",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "TYRE",
+    "company_name": "King Tire Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "UANG",
+    "company_name": "Pakuan Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "UCID",
+    "company_name": "Uni-Charm Indonesia Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "UDNG",
+    "company_name": "Agro Bahari Nusantara Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "UFOE",
+    "company_name": "Damai Sejahtera Abadi Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ULTJ",
+    "company_name": "Ultrajaya Milk Industry & Trad",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "UNIC",
+    "company_name": "Unggul Indah Cahaya Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "UNIQ",
+    "company_name": "Ulima Nitra Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "UNIT",
+    "company_name": "Nusantara Inti Corpora Tbk",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "UNSP",
+    "company_name": "Bakrie Sumatera Plantations Tb",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "UNTD",
+    "company_name": "Terang Dunia Internusa Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "UNTR",
+    "company_name": "United Tractors Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "UNVR",
+    "company_name": "Unilever Indonesia Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "URBN",
+    "company_name": "Urban Jakarta Propertindo Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "UVCR",
+    "company_name": "Trimegah Karya Pratama Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "VAST",
+    "company_name": "Vastland Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "VERN",
+    "company_name": "Verona Indah Pictures Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "VICI",
+    "company_name": "Victoria Care Indonesia Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "VICO",
+    "company_name": "Victoria Investama Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "VINS",
+    "company_name": "Victoria Insurance Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "VISI",
+    "company_name": "Satu Visi Putra Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "VIVA",
+    "company_name": "Visi Media Asia Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "VKTR",
+    "company_name": "VKTR Teknologi Mobilitas Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "VOKS",
+    "company_name": "Voksel Electric Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "VRNA",
+    "company_name": "Mizuho Leasing Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "VTNY",
+    "company_name": "Venteny Fortuna International",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "WAPO",
+    "company_name": "Wahana Pronatural Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "WEGE",
+    "company_name": "Wijaya Karya Bangunan Gedung T",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "WEHA",
+    "company_name": "WEHA Transportasi Indonesia Tb",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "WGSH",
+    "company_name": "Wira Global Solusi Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "WICO",
+    "company_name": "Wicaksana Overseas Internation",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "WIDI",
+    "company_name": "Widiant Jaya Krenindo Tbk.",
+    "board": "Akselerasi",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "WIFI",
+    "company_name": "Solusi Sinergi Digital Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "WIIM",
+    "company_name": "Wismilak Inti Makmur Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "WIKA",
+    "company_name": "Wijaya Karya (Persero) Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "WINE",
+    "company_name": "Hatten Bali Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "WINR",
+    "company_name": "Winner Nusantara Jaya Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "WINS",
+    "company_name": "Wintermar Offshore Marine Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "WIRG",
+    "company_name": "WIR ASIA Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "WMPP",
+    "company_name": "Widodo Makmur Perkasa Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "WMUU",
+    "company_name": "Widodo Makmur Unggas Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "WOMF",
+    "company_name": "Wahana Ottomitra Multiartha Tb",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "WOOD",
+    "company_name": "Integra Indocabinet Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "WOWS",
+    "company_name": "Ginting Jaya Energi Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "WSBP",
+    "company_name": "Waskita Beton Precast Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "WSKT",
+    "company_name": "Waskita Karya (Persero) Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "WTON",
+    "company_name": "Wijaya Karya Beton Tbk.",
+    "board": "Utama",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "YELO",
+    "company_name": "Yelooo Integra Datanet Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "YOII",
+    "company_name": "Asuransi Digital Bersama Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "YPAS",
+    "company_name": "Yanaprima Hastapersada Tbk",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "YULE",
+    "company_name": "Yulie Sekuritas Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ZATA",
+    "company_name": "Bersama Zatta Jaya Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "ZBRA",
+    "company_name": "Dosni Roha Indonesia Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ZINC",
+    "company_name": "Kapuas Prima Coal Tbk.",
+    "board": "Pemantauan Khusus",
+    "listing_status": "special_monitoring",
+    "special_notation": "X",
+    "is_active": true
+  },
+  {
+    "symbol": "ZONE",
+    "company_name": "Mega Perintis Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  },
+  {
+    "symbol": "ZYRX",
+    "company_name": "Zyrexindo Mandiri Buana Tbk.",
+    "board": "Pengembangan",
+    "listing_status": "active",
+    "special_notation": "",
+    "is_active": true
+  }
+]

@@ -52,16 +52,18 @@ type DBConfig struct {
 
 // MarketDataConfig holds provider selection, credentials, and HTTP resiliency knobs.
 type MarketDataConfig struct {
-	Primary          string
-	Fallback         string
-	DataCedarBaseURL string
-	DataCedarAPIKey  string
-	APICoIDBaseURL   string
-	APICoIDAPIKey    string
-	RequestTimeout   time.Duration
-	MaxRetries       int
-	RateLimitRPS     float64
-	SyncBatchSize    int
+	Primary              string
+	Fallback             string
+	YahooBaseURL         string
+	YahooInstrumentsFile string
+	DataCedarBaseURL     string
+	DataCedarAPIKey      string
+	APICoIDBaseURL       string
+	APICoIDAPIKey        string
+	RequestTimeout       time.Duration
+	MaxRetries           int
+	RateLimitRPS         float64
+	SyncBatchSize        int
 }
 
 // Load reads configuration from the environment (and optionally an env file if present).
@@ -132,16 +134,18 @@ func Load() (*Config, error) {
 			ConnMaxLifetime: 5 * time.Minute,
 		},
 		MarketData: MarketDataConfig{
-			Primary:          strings.ToLower(envOr("MARKET_DATA_PRIMARY", "datacedar")),
-			Fallback:         strings.ToLower(envOr("MARKET_DATA_FALLBACK", "apicoid")),
-			DataCedarBaseURL: strings.TrimRight(envOr("DATACEDAR_BASE_URL", "https://api.datacedar.com/v3"), "/"),
-			DataCedarAPIKey:  os.Getenv("DATACEDAR_API_KEY"),
-			APICoIDBaseURL:   strings.TrimRight(envOr("APICOID_BASE_URL", "https://use.api.co.id"), "/"),
-			APICoIDAPIKey:    os.Getenv("APICOID_API_KEY"),
-			RequestTimeout:   time.Duration(reqTimeoutSec) * time.Second,
-			MaxRetries:       maxRetries,
-			RateLimitRPS:     rps,
-			SyncBatchSize:    batchSize,
+			Primary:              strings.ToLower(envOr("MARKET_DATA_PRIMARY", "datacedar")),
+			Fallback:             strings.ToLower(envOr("MARKET_DATA_FALLBACK", "apicoid")),
+			YahooBaseURL:         strings.TrimRight(envOr("YAHOO_BASE_URL", "https://query1.finance.yahoo.com"), "/"),
+			YahooInstrumentsFile: strings.TrimSpace(os.Getenv("YAHOO_INSTRUMENTS_FILE")),
+			DataCedarBaseURL:     strings.TrimRight(envOr("DATACEDAR_BASE_URL", "https://api.datacedar.com/v3"), "/"),
+			DataCedarAPIKey:      os.Getenv("DATACEDAR_API_KEY"),
+			APICoIDBaseURL:       strings.TrimRight(envOr("APICOID_BASE_URL", "https://use.api.co.id"), "/"),
+			APICoIDAPIKey:        os.Getenv("APICOID_API_KEY"),
+			RequestTimeout:       time.Duration(reqTimeoutSec) * time.Second,
+			MaxRetries:           maxRetries,
+			RateLimitRPS:         rps,
+			SyncBatchSize:        batchSize,
 		},
 		Telegram: TelegramConfig{
 			BotToken:   tgToken,

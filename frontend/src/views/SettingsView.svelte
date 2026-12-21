@@ -29,7 +29,7 @@
     <p class="eyebrow">CONFIGURATION &amp; SECURITY</p>
     <h2>Strategy Version, Integrations &amp; Notifications</h2>
   </div>
-  <button class="btn" onclick={load} disabled={loading}>Refresh</button>
+  <button type="button" class="btn" onclick={load} disabled={loading}>Refresh</button>
 </div>
 
 {#if err}<section class="panel alert-err"><p>{err}</p></section>{/if}
@@ -84,7 +84,7 @@
                 <td><code>{n.dedup_key}</code></td>
                 <td><span class={badgeClass(n.status)}>{n.status}</span></td>
                 <td>{formatTimestamp(n.sent_at)}</td>
-                <td class="err-text">{n.error_message || '—'}</td>
+                <td class="err-text">{n.error_message || '-'}</td>
               </tr>
             {/each}
           {/if}

@@ -9,14 +9,16 @@
     type IChartApi
   } from 'lightweight-charts';
   import type { ChartPoint } from '../lib/types';
+  import { getChartPalette, type ThemeMode } from '../lib/theme';
 
   interface Props {
     series: ChartPoint[];
     support20?: number | null;
     resistance20?: number | null;
+    theme?: ThemeMode;
   }
 
-  let { series, support20 = null, resistance20 = null }: Props = $props();
+  let { series, support20 = null, resistance20 = null, theme = 'dark' }: Props = $props();
 
   let priceEl: HTMLDivElement | undefined = $state();
   let rsiEl: HTMLDivElement | undefined = $state();
@@ -28,17 +30,18 @@
     cleanup();
     if (!priceEl || !rsiEl || series.length === 0) return;
 
+    const pal = getChartPalette(theme);
     const baseOpts = {
       layout: {
-        background: { type: ColorType.Solid, color: '#0e1726' },
-        textColor: '#94a3b8'
+        background: { type: ColorType.Solid, color: pal.bg },
+        textColor: pal.text
       },
       grid: {
-        vertLines: { color: '#1b2940' },
-        horzLines: { color: '#1b2940' }
+        vertLines: { color: pal.grid },
+        horzLines: { color: pal.grid }
       },
-      rightPriceScale: { borderColor: '#263449' },
-      timeScale: { borderColor: '#263449', timeVisible: false }
+      rightPriceScale: { borderColor: pal.border },
+      timeScale: { borderColor: pal.border, timeVisible: false }
     };
 
     priceChart = createChart(priceEl, {
@@ -48,11 +51,11 @@
     });
 
     const candles = priceChart.addSeries(CandlestickSeries, {
-      upColor: '#10b981',
-      downColor: '#ef4444',
+      upColor: pal.up,
+      downColor: pal.down,
       borderVisible: false,
-      wickUpColor: '#10b981',
-      wickDownColor: '#ef4444'
+      wickUpColor: pal.up,
+      wickDownColor: pal.down
     });
     candles.setData(
       series.map((p) => ({
@@ -67,7 +70,7 @@
     if (resistance20) {
       candles.createPriceLine({
         price: resistance20,
-        color: '#f59e0b',
+        color: pal.res,
         lineWidth: 1,
         lineStyle: 2,
         axisLabelVisible: true,
@@ -77,7 +80,7 @@
     if (support20) {
       candles.createPriceLine({
         price: support20,
-        color: '#38bdf8',
+        color: pal.sup,
         lineWidth: 1,
         lineStyle: 2,
         axisLabelVisible: true,
@@ -96,17 +99,17 @@
       series.map((p) => ({
         time: p.date,
         value: p.volume,
-        color: p.close >= p.open ? 'rgba(16, 185, 129, 0.32)' : 'rgba(239, 68, 68, 0.32)'
+        color: p.close >= p.open ? pal.volUp : pal.volDown
       }))
     );
 
-    const ma5 = priceChart.addSeries(LineSeries, { color: '#60a5fa', lineWidth: 1, title: 'MA5' });
+    const ma5 = priceChart.addSeries(LineSeries, { color: pal.ma5, lineWidth: 1, title: 'MA5' });
     ma5.setData(series.filter((p) => p.ma5 != null).map((p) => ({ time: p.date, value: p.ma5! })));
 
-    const ma20 = priceChart.addSeries(LineSeries, { color: '#fbbf24', lineWidth: 2, title: 'MA20' });
+    const ma20 = priceChart.addSeries(LineSeries, { color: pal.ma20, lineWidth: 2, title: 'MA20' });
     ma20.setData(series.filter((p) => p.ma20 != null).map((p) => ({ time: p.date, value: p.ma20! })));
 
-    const ma50 = priceChart.addSeries(LineSeries, { color: '#c084fc', lineWidth: 2, title: 'MA50' });
+    const ma50 = priceChart.addSeries(LineSeries, { color: pal.ma50, lineWidth: 2, title: 'MA50' });
     ma50.setData(series.filter((p) => p.ma50 != null).map((p) => ({ time: p.date, value: p.ma50! })));
 
     priceChart.timeScale().fitContent();
@@ -116,11 +119,11 @@
       width: rsiEl.clientWidth || 640,
       height: 140
     });
-    const rsiLine = rsiChart.addSeries(LineSeries, { color: '#38bdf8', lineWidth: 2, title: 'RSI(14)' });
+    const rsiLine = rsiChart.addSeries(LineSeries, { color: pal.rsi, lineWidth: 2, title: 'RSI(14)' });
     rsiLine.setData(series.filter((p) => p.rsi14 != null).map((p) => ({ time: p.date, value: p.rsi14! })));
-    rsiLine.createPriceLine({ price: 60, color: '#10b981', lineWidth: 1, lineStyle: 2, title: '60' });
-    rsiLine.createPriceLine({ price: 45, color: '#10b981', lineWidth: 1, lineStyle: 2, title: '45' });
-    rsiLine.createPriceLine({ price: 70, color: '#ef4444', lineWidth: 1, lineStyle: 2, title: '70' });
+    rsiLine.createPriceLine({ price: 60, color: pal.up, lineWidth: 1, lineStyle: 2, title: '60' });
+    rsiLine.createPriceLine({ price: 45, color: pal.up, lineWidth: 1, lineStyle: 2, title: '45' });
+    rsiLine.createPriceLine({ price: 70, color: pal.down, lineWidth: 1, lineStyle: 2, title: '70' });
     rsiChart.timeScale().fitContent();
 
     ro = new ResizeObserver(() => {
@@ -141,10 +144,11 @@
 
   onMount(renderCharts);
   $effect(() => {
-    // Re-render when series or S/R levels change
+    // Re-render when series, S/R levels, or theme change
     void series;
     void support20;
     void resistance20;
+    void theme;
     renderCharts();
   });
   onDestroy(cleanup);
@@ -154,10 +158,10 @@
   <p class="muted">No persisted daily OHLCV bars available for charting.</p>
 {:else}
   <div class="chart-legend">
-    <span><i class="dot" style="background:#60a5fa"></i>MA5</span>
-    <span><i class="dot" style="background:#fbbf24"></i>MA20</span>
-    <span><i class="dot" style="background:#c084fc"></i>MA50</span>
-    <span><i class="dot" style="background:#38bdf8"></i>RSI(14) · Ideal Zone 45–60</span>
+    <span><i class="dot" style="background:{getChartPalette(theme).ma5}"></i>MA5</span>
+    <span><i class="dot" style="background:{getChartPalette(theme).ma20}"></i>MA20</span>
+    <span><i class="dot" style="background:{getChartPalette(theme).ma50}"></i>MA50</span>
+    <span><i class="dot" style="background:{getChartPalette(theme).rsi}"></i>RSI(14) · Ideal Zone 45-60</span>
   </div>
   <div class="chart-box" bind:this={priceEl}></div>
   <div class="chart-box rsi-box" bind:this={rsiEl}></div>

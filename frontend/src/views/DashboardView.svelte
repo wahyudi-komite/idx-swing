@@ -39,7 +39,7 @@
     <p class="eyebrow">OVERVIEW</p>
     <h2>Market &amp; Scanner Dashboard</h2>
   </div>
-  <button class="btn" onclick={load} disabled={loading}>{loading ? 'Loading…' : 'Refresh'}</button>
+  <button type="button" class="btn" onclick={load} disabled={loading}>{loading ? 'Loading…' : 'Refresh'}</button>
 </div>
 
 {#if err}
@@ -56,7 +56,7 @@
           <li>{reason}</li>
         {/each}
       </ul>
-      <button class="btn-secondary" onclick={() => onNavigate('data-health')}>Inspect Data Health →</button>
+      <button type="button" class="btn-secondary" onclick={() => onNavigate('data-health')}>Inspect Data Health</button>
     </section>
   {/if}
 
@@ -78,7 +78,7 @@
     </article>
     <article class="panel stat-card">
       <span class="label">Latest Stored OHLCV</span>
-      <strong class="metric-val">{data.data_health.ohlcv.latest_trading_date ?? '—'}</strong>
+      <strong class="metric-val">{data.data_health.ohlcv.latest_trading_date ?? '-'}</strong>
       <span class={badgeClass(data.data_health.data_stale ? 'warning' : 'ok')}>
         {data.data_health.data_stale ? 'stale' : 'fresh'}
       </span>
@@ -92,14 +92,14 @@
           <p class="eyebrow">TODAY'S RANKED LIST</p>
           <h3>Top Qualifying Candidates</h3>
         </div>
-        <button class="link-btn" onclick={() => onNavigate('scanner')}>Open Daily Scanner →</button>
+        <button type="button" class="link-btn" onclick={() => onNavigate('scanner')}>Open Daily Scanner</button>
       </div>
       {#if data.top_candidates.length === 0}
         <p class="muted">No qualifying candidates yet. Run sync and daily scan once provider data is verified.</p>
       {:else}
         <div class="cand-list">
           {#each data.top_candidates as c}
-            <button class="cand-row" onclick={() => onSelectSymbol(c.symbol)}>
+            <button type="button" class="cand-row" onclick={() => onSelectSymbol(c.symbol)}>
               <div>
                 <strong>#{c.rank_position} {c.symbol}</strong>
                 <span class="sub"> · {c.company_name}</span>

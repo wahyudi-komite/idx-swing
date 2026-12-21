@@ -3,6 +3,13 @@
   import EquityChart from '../components/EquityChart.svelte';
   import type { BacktestRun } from '../lib/types';
   import { badgeClass, formatNumber, formatPct, formatTimestamp } from '../lib/format';
+  import type { ThemeMode } from '../lib/theme';
+
+  interface Props {
+    theme?: ThemeMode;
+  }
+
+  let { theme = 'dark' }: Props = $props();
 
   let runs: BacktestRun[] = $state([]);
   let selected: BacktestRun | null = $state(null);
@@ -85,7 +92,7 @@
     <p class="eyebrow">PHASE 4 · RESEARCH VALIDATION</p>
     <h2>Backtesting &amp; Walk-Forward Evaluation</h2>
   </div>
-  <button class="btn" onclick={loadRuns} disabled={loading}>Refresh</button>
+  <button type="button" class="btn" onclick={loadRuns} disabled={loading}>Refresh</button>
 </div>
 
 {#if err}<section class="panel alert-err"><p>{err}</p></section>{/if}
@@ -94,11 +101,23 @@
 <section class="panel">
   <p class="eyebrow">RUN NEW BACKTEST (BACKGROUND JOB)</p>
   <form class="bt-form" onsubmit={triggerRun}>
-    <input placeholder="Run Name" bind:value={btName} required />
-    <input type="date" bind:value={startDate} required />
-    <input type="date" bind:value={endDate} required />
+    <div class="field-group">
+      <label for="bt-name">Run Name</label>
+      <input id="bt-name" placeholder="Run Name" bind:value={btName} required />
+    </div>
+    <div class="field-group">
+      <label for="bt-start">Start Date</label>
+      <input id="bt-start" type="date" bind:value={startDate} required />
+    </div>
+    <div class="field-group">
+      <label for="bt-end">End Date</label>
+      <input id="bt-end" type="date" bind:value={endDate} required />
+    </div>
     <label class="inline-check"><input type="checkbox" bind:checked={walkForward} /> Walk-Forward</label>
-    <input type="password" placeholder="Admin Token (if configured)" bind:value={adminToken} />
+    <div class="field-group">
+      <label for="bt-admin-token">Admin Token</label>
+      <input id="bt-admin-token" type="password" placeholder="Admin Token" bind:value={adminToken} />
+    </div>
     <button class="btn" type="submit" disabled={triggering}>{triggering ? 'Queuing…' : 'Run Backtest'}</button>
   </form>
 </section>
@@ -125,7 +144,7 @@
               <td>{formatPct(r.summary?.avg_net_return_pct, true)}</td>
               <td>{formatPct(r.summary?.max_drawdown_pct)}</td>
               <td class="action-cell">
-                <button class="btn-secondary" onclick={() => loadDetail(r.id)}>Inspect</button>
+                <button type="button" class="btn-secondary" onclick={() => loadDetail(r.id)}>Inspect</button>
                 <a class="link-btn" href={`/api/v1/backtests/${r.id}/export.csv`} download>CSV</a>
               </td>
             </tr>
@@ -169,7 +188,7 @@
 
     {#if selected.equity_curve && selected.equity_curve.length > 0}
       <h4 style="margin:18px 0 8px">Simulated Portfolio Equity Curve</h4>
-      <EquityChart points={selected.equity_curve} />
+      <EquityChart points={selected.equity_curve} {theme} />
     {/if}
 
     {#if selected.walk_forward && selected.walk_forward.folds.length > 0}

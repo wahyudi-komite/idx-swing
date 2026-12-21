@@ -197,9 +197,9 @@ INSERT INTO idx_signals (
 
 		if item.Qualified {
 			resID, _ := execRes.LastInsertId()
-			sl := item.ClosePrice.Mul(slFactor)
-			tp1 := item.ClosePrice.Mul(tp1Factor)
-			tp2 := item.ClosePrice.Mul(tp2Factor)
+			sl := decimal.RoundDownToIDXTick(item.ClosePrice.Mul(slFactor))
+			tp1 := decimal.RoundUpToIDXTick(item.ClosePrice.Mul(tp1Factor))
+			tp2 := decimal.RoundUpToIDXTick(item.ClosePrice.Mul(tp2Factor))
 			if _, err := sigStmt.ExecContext(ctx,
 				resID, item.InstrumentID, item.Symbol, item.TradingDate, item.ClosePrice.String(),
 				item.TotalScore, item.ScoreBand, SignalEntryPending,

@@ -8,6 +8,7 @@
   import SettingsView from './views/SettingsView.svelte';
   import type { SystemHealth } from './lib/types';
   import { badgeClass } from './lib/format';
+  import { applyTheme, getInitialTheme, type ThemeMode } from './lib/theme';
 
   type TabId = 'dashboard' | 'scanner' | 'candidate' | 'backtest' | 'data-health' | 'settings';
 
@@ -23,6 +24,12 @@
   let activeTab: TabId = $state('dashboard');
   let selectedSymbol = $state('');
   let sysHealth: SystemHealth | null = $state(null);
+  let theme: ThemeMode = $state(getInitialTheme());
+
+  function toggleTheme() {
+    theme = theme === 'dark' ? 'light' : 'dark';
+    applyTheme(theme);
+  }
 
   function openSymbol(sym: string) {
     selectedSymbol = sym;
@@ -65,14 +72,25 @@
         DB: {sysHealth?.database ?? 'offline'}
       </span>
       <span class="pill">v{sysHealth?.version ?? '1.0.0'}</span>
+      <button
+        type="button"
+        class="theme-toggle"
+        onclick={toggleTheme}
+        aria-pressed={theme === 'light'}
+        aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
+      >
+        {theme === 'dark' ? 'Light Mode' : 'Dark Mode'}
+      </button>
     </div>
   </header>
 
   <nav class="tabs" aria-label="Main navigation">
     {#each navItems as item}
       <button
+        type="button"
         class="tab-btn"
         class:active={activeTab === item.id}
+        aria-current={activeTab === item.id ? 'page' : undefined}
         onclick={() => (activeTab = item.id)}
       >
         {item.label}
@@ -86,9 +104,9 @@
     {:else if activeTab === 'scanner'}
       <ScannerView onSelectSymbol={openSymbol} />
     {:else if activeTab === 'candidate'}
-      <CandidateView symbol={selectedSymbol} />
+      <CandidateView symbol={selectedSymbol} {theme} />
     {:else if activeTab === 'backtest'}
-      <BacktestView />
+      <BacktestView {theme} />
     {:else if activeTab === 'data-health'}
       <DataHealthView />
     {:else if activeTab === 'settings'}
@@ -97,7 +115,7 @@
   </main>
 
   <footer class="foot">
-    <span>Research &amp; decision-support tool for IDX Rp50–250 equities — not automated trading, investment advice, or a return guarantee.</span>
+    <span>Research and decision-support tool for IDX Rp50-250 equities. Not automated trading, investment advice, or a return guarantee.</span>
     <span>Timezone: Asia/Jakarta</span>
   </footer>
 </div>

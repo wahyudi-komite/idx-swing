@@ -73,11 +73,14 @@
   </div>
   <div class="controls">
     {#if runs.length > 0}
-      <select bind:value={selectedRunId} onchange={loadResults}>
-        {#each runs as r}
-          <option value={r.id}>#{r.id} · {r.scan_date} ({r.qualified_count} qual)</option>
-        {/each}
-      </select>
+      <div class="field-group">
+        <label for="scan-run-select">Scan Run</label>
+        <select id="scan-run-select" bind:value={selectedRunId} onchange={loadResults}>
+          {#each runs as r}
+            <option value={r.id}>#{r.id} · {r.scan_date} ({r.qualified_count} qual)</option>
+          {/each}
+        </select>
+      </div>
     {/if}
     <label class="inline-field">
       Min Score
@@ -87,7 +90,7 @@
       <input type="checkbox" bind:checked={includeRejected} onchange={loadResults} />
       Show Rejected
     </label>
-    <button class="btn" onclick={loadResults} disabled={loading}>Refresh</button>
+    <button type="button" class="btn" onclick={loadResults} disabled={loading}>Refresh</button>
   </div>
 </div>
 
@@ -118,7 +121,7 @@
               {#if item.rank_position}
                 <span class="rank-chip">#{item.rank_position}</span>
               {/if}
-              <button class="sym-link" onclick={() => onSelectSymbol(item.symbol)}>{item.symbol}</button>
+              <button type="button" class="sym-link" onclick={() => onSelectSymbol(item.symbol)}>{item.symbol}</button>
               <span class="muted">{item.company_name}</span>
               <span class={badgeClass(item.score_band)}>{item.score_band}</span>
             </div>
@@ -129,7 +132,7 @@
           </div>
           <div class="right">
             <div class="big-score">{item.total_score.toFixed(1)}<span class="sub">/100</span></div>
-            <button class="btn-secondary" onclick={() => onSelectSymbol(item.symbol)}>Inspect Chart →</button>
+            <button type="button" class="btn-secondary" onclick={() => onSelectSymbol(item.symbol)}>Inspect Chart</button>
           </div>
         </div>
 
@@ -138,7 +141,7 @@
             <strong>Hard Filter Rejections:</strong>
             <ul>
               {#each item.rejection_reasons as rej}
-                <li><code>{rej.code}</code> — {rej.message}</li>
+                <li><code>{rej.code}</code>: {rej.message}</li>
               {/each}
             </ul>
           </div>
@@ -162,7 +165,7 @@
           {#if item.risk_warnings.length > 0}
             <ul class="warn-list">
               {#each item.risk_warnings as w}
-                <li>⚠ {w}</li>
+                <li><strong>Warning:</strong> {w}</li>
               {/each}
             </ul>
           {/if}

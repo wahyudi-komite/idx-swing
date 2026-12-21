@@ -2,12 +2,14 @@
   import { onDestroy, onMount } from 'svelte';
   import { AreaSeries, ColorType, createChart, type IChartApi } from 'lightweight-charts';
   import type { EquityPoint } from '../lib/types';
+  import { getChartPalette, type ThemeMode } from '../lib/theme';
 
   interface Props {
     points: EquityPoint[];
+    theme?: ThemeMode;
   }
 
-  let { points }: Props = $props();
+  let { points, theme = 'dark' }: Props = $props();
   let container: HTMLDivElement | undefined = $state();
   let chart: IChartApi | null = null;
   let ro: ResizeObserver | null = null;
@@ -16,19 +18,20 @@
     cleanup();
     if (!container || points.length === 0) return;
 
+    const pal = getChartPalette(theme);
     chart = createChart(container, {
       width: container.clientWidth || 640,
       height: 240,
       layout: {
-        background: { type: ColorType.Solid, color: '#0e1726' },
-        textColor: '#94a3b8'
+        background: { type: ColorType.Solid, color: pal.bg },
+        textColor: pal.text
       },
       grid: {
-        vertLines: { color: '#1b2940' },
-        horzLines: { color: '#1b2940' }
+        vertLines: { color: pal.grid },
+        horzLines: { color: pal.grid }
       },
-      rightPriceScale: { borderColor: '#263449' },
-      timeScale: { borderColor: '#263449' }
+      rightPriceScale: { borderColor: pal.border },
+      timeScale: { borderColor: pal.border }
     });
 
     // Deduplicate same exit date keeping latest equity point for Lightweight Charts monotonicity
@@ -41,9 +44,9 @@
       .map(([time, value]) => ({ time, value }));
 
     const area = chart.addSeries(AreaSeries, {
-      lineColor: '#38bdf8',
-      topColor: 'rgba(56, 189, 248, 0.32)',
-      bottomColor: 'rgba(56, 189, 248, 0.02)',
+      lineColor: pal.areaLine,
+      topColor: pal.areaTop,
+      bottomColor: pal.areaBottom,
       lineWidth: 2
     });
     area.setData(cleanData);
@@ -65,6 +68,7 @@
   onMount(render);
   $effect(() => {
     void points;
+    void theme;
     render();
   });
   onDestroy(cleanup);

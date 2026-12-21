@@ -269,7 +269,7 @@ func (s *Server) handleCandidateDetail(w http.ResponseWriter, r *http.Request) {
 		adj = marketdata.AdjustmentRaw
 	}
 
-	insts, _, err := s.instruments.List(r.Context(), instruments.ListFilter{Query: sym, Limit: 10})
+	insts, _, err := s.instruments.List(r.Context(), instruments.ListFilter{ExactSymbol: sym, Limit: 1})
 	if err != nil {
 		writeJSON(w, http.StatusServiceUnavailable, map[string]string{"error": "unable to query instrument"})
 		return

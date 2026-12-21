@@ -34,7 +34,7 @@
     <p class="eyebrow">DATA FOUNDATION &amp; INTEGRITY</p>
     <h2>Data Health, Providers &amp; Sync Audit</h2>
   </div>
-  <button class="btn" onclick={refresh} disabled={loading}>{loading ? 'Refreshing…' : 'Refresh'}</button>
+  <button type="button" class="btn" onclick={refresh} disabled={loading}>{loading ? 'Refreshing…' : 'Refresh'}</button>
 </div>
 
 {#if apiError}
@@ -58,7 +58,7 @@
   </div>
   <div class="status-item">
     <span class="label">Expected Session</span>
-    <strong>{dataHealth?.expected_trading_date ?? '—'}</strong>
+    <strong>{dataHealth?.expected_trading_date ?? '-'}</strong>
   </div>
   <div class="status-item">
     <span class="label">Timezone</span>
@@ -95,7 +95,7 @@
     <div class="metrics">
       <div><span class="metric-val">{formatNumber(dataHealth?.ohlcv.total_bars)}</span><span class="label">Total Bars</span></div>
       <div><span class="metric-val">{formatNumber(dataHealth?.ohlcv.instruments_with_bars)}</span><span class="label">Tickers</span></div>
-      <div><span class="metric-val">{dataHealth?.ohlcv.latest_trading_date ?? '—'}</span><span class="label">Latest Date</span></div>
+      <div><span class="metric-val">{dataHealth?.ohlcv.latest_trading_date ?? '-'}</span><span class="label">Latest Date</span></div>
     </div>
     <p class="sub">Status: <span class={badgeClass(dataHealth?.data_stale ? 'warning' : 'ok')}>{dataHealth?.data_stale ? 'stale' : 'fresh'}</span></p>
   </article>
@@ -145,7 +145,7 @@
               <td><span class="badge badge-neutral">{s.adjustment_type}</span></td>
               <td>{formatNumber(s.bar_count)}</td>
               <td>{formatNumber(s.instrument_count)}</td>
-              <td>{s.latest_date ?? '—'}</td>
+              <td>{s.latest_date ?? '-'}</td>
             </tr>
           {/each}
         {:else}
@@ -172,7 +172,7 @@
               <td><span class={badgeClass(run.status)}>{run.status}</span></td>
               <td>{formatNumber(run.records_read)} / {formatNumber(run.records_inserted)} / {formatNumber(run.records_updated)}</td>
               <td>{formatTimestamp(run.started_at)}</td>
-              <td class="err-text">{run.error_message || '—'}</td>
+              <td class="err-text">{run.error_message || '-'}</td>
             </tr>
           {/each}
         {:else}

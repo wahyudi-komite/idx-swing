@@ -300,3 +300,36 @@ func IsValidIDXTick(price Fixed) bool {
 	tick := IDXTickSize(price)
 	return int64(price)%int64(tick) == 0
 }
+
+// RoundDownToIDXTick floors price down to the nearest valid IDX tick size (e.g. for Stop Loss).
+func RoundDownToIDXTick(price Fixed) Fixed {
+	if price <= 0 {
+		return 0
+	}
+	tick := IDXTickSize(price)
+	rem := int64(price) % int64(tick)
+	rounded := Fixed(int64(price) - rem)
+	if rounded <= 0 {
+		return tick
+	}
+	return rounded
+}
+
+// RoundUpToIDXTick ceils price up to the nearest valid IDX tick size (e.g. for Take Profit).
+func RoundUpToIDXTick(price Fixed) Fixed {
+	if price <= 0 {
+		return 0
+	}
+	tick := IDXTickSize(price)
+	rem := int64(price) % int64(tick)
+	if rem == 0 {
+		return price
+	}
+	rounded := Fixed(int64(price) + (int64(tick) - rem))
+	// Re-check if rounding crossed into a higher tick bracket (e.g. 199.5 -> 200, 499 -> 500).
+	if nextTick := IDXTickSize(rounded); int64(rounded)%int64(nextTick) != 0 {
+		nextRem := int64(rounded) % int64(nextTick)
+		rounded = Fixed(int64(rounded) + (int64(nextTick) - nextRem))
+	}
+	return rounded
+}

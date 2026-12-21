@@ -20,7 +20,7 @@ export function formatNumber(n: number | null | undefined): string {
 }
 
 export function formatIDR(raw: string | number | null | undefined): string {
-  if (raw === null || raw === undefined || raw === '') return '—';
+  if (raw === null || raw === undefined || raw === '') return '-';
   const num = typeof raw === 'number' ? raw : Number(raw);
   if (Number.isNaN(num)) return String(raw);
   if (Math.abs(num) >= 1_000_000_000) {
@@ -33,7 +33,7 @@ export function formatIDR(raw: string | number | null | undefined): string {
 }
 
 export function formatPct(n: number | null | undefined, signed = false): string {
-  if (n === null || n === undefined || Number.isNaN(n)) return '—';
+  if (n === null || n === undefined || Number.isNaN(n)) return '-';
   const prefix = signed && n > 0 ? '+' : '';
   return `${prefix}${n.toFixed(2)}%`;
 }

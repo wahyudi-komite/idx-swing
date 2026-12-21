@@ -23,6 +23,7 @@ import (
 	"github.com/wahyudi-komite/idx-swing/backend/internal/marketdata"
 	"github.com/wahyudi-komite/idx-swing/backend/internal/marketdata/providers/apicoid"
 	"github.com/wahyudi-komite/idx-swing/backend/internal/marketdata/providers/datacedar"
+	"github.com/wahyudi-komite/idx-swing/backend/internal/marketdata/providers/yahoo"
 	"github.com/wahyudi-komite/idx-swing/backend/internal/notify"
 	"github.com/wahyudi-komite/idx-swing/backend/internal/ohlcv"
 	"github.com/wahyudi-komite/idx-swing/backend/internal/scanner"
@@ -97,11 +98,13 @@ func buildProviders(cfg *config.Config) ([]marketdata.Provider, map[string]marke
 		Secrets:      cfg.Secrets(),
 	})
 
+	yh := yahoo.New(cfg.MarketData.YahooBaseURL, cfg.MarketData.YahooInstrumentsFile, httpClient)
 	dc := datacedar.New(cfg.MarketData.DataCedarBaseURL, cfg.MarketData.DataCedarAPIKey, httpClient)
 	ac := apicoid.New(cfg.MarketData.APICoIDBaseURL, cfg.MarketData.APICoIDAPIKey, httpClient)
 
-	list := []marketdata.Provider{dc, ac}
+	list := []marketdata.Provider{yh, dc, ac}
 	byName := map[string]marketdata.Provider{
+		yh.Name(): yh,
 		dc.Name(): dc,
 		ac.Name(): ac,
 	}
@@ -219,7 +222,7 @@ func runMigrate(cfg *config.Config, logger *slog.Logger) error {
 func runSync(cfg *config.Config, logger *slog.Logger, args []string) error {
 	fs := flag.NewFlagSet("sync", flag.ContinueOnError)
 	syncType := fs.String("type", "all", "sync type: all, instruments, or ohlcv")
-	providerName := fs.String("provider", cfg.MarketData.Primary, "provider name: datacedar or apicoid")
+	providerName := fs.String("provider", cfg.MarketData.Primary, "provider name: yahoo, datacedar, or apicoid")
 	adjType := fs.String("adjustment", marketdata.AdjustmentRaw, "OHLCV adjustment type: raw, split, dividend, all")
 	fromStr := fs.String("from", "", "start date YYYY-MM-DD (default: 30 days ago)")
 	toStr := fs.String("to", "", "end date YYYY-MM-DD (default: today Asia/Jakarta)")

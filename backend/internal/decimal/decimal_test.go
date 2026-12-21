@@ -76,3 +76,27 @@ func TestIDXTickSize(t *testing.T) {
 		}
 	}
 }
+
+func TestRoundToIDXTick(t *testing.T) {
+	slRaw, _ := Parse("139.6500")
+	if got := RoundDownToIDXTick(slRaw); got != FromInt(139) {
+		t.Fatalf("RoundDownToIDXTick(139.65) = %s, want 139", got.String())
+	}
+	tp1Raw, _ := Parse("161.7000")
+	if got := RoundUpToIDXTick(tp1Raw); got != FromInt(162) {
+		t.Fatalf("RoundUpToIDXTick(161.70) = %s, want 162", got.String())
+	}
+	tp2Raw, _ := Parse("169.0500")
+	if got := RoundUpToIDXTick(tp2Raw); got != FromInt(170) {
+		t.Fatalf("RoundUpToIDXTick(169.05) = %s, want 170", got.String())
+	}
+	// Bracket Rp200-Rp500 uses tick Rp2
+	midDown, _ := Parse("203.9000")
+	if got := RoundDownToIDXTick(midDown); got != FromInt(202) {
+		t.Fatalf("RoundDownToIDXTick(203.90) = %s, want 202", got.String())
+	}
+	midUp, _ := Parse("202.1000")
+	if got := RoundUpToIDXTick(midUp); got != FromInt(204) {
+		t.Fatalf("RoundUpToIDXTick(202.10) = %s, want 204", got.String())
+	}
+}

@@ -41,10 +41,11 @@ type UpsertResult struct {
 
 // ListFilter configures paginated instrument queries.
 type ListFilter struct {
-	Query      string
-	ActiveOnly bool
-	Limit      int
-	Offset     int
+	ExactSymbol string
+	Query       string
+	ActiveOnly  bool
+	Limit       int
+	Offset      int
 }
 
 // Repository defines persistence operations for idx_instruments.
@@ -193,6 +194,10 @@ func (r *MySQLRepository) List(ctx context.Context, filter ListFilter) ([]Record
 	var args []any
 	if filter.ActiveOnly {
 		where = append(where, "is_active = TRUE")
+	}
+	if sym := strings.ToUpper(strings.TrimSpace(filter.ExactSymbol)); sym != "" {
+		where = append(where, "symbol = ?")
+		args = append(args, sym)
 	}
 	if q := strings.TrimSpace(filter.Query); q != "" {
 		like := "%" + q + "%"
