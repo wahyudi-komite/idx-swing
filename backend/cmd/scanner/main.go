@@ -387,10 +387,18 @@ func runScan(cfg *config.Config, logger *slog.Logger, args []string) error {
 		"qualified", run.QualifiedCount,
 	)
 
+	lifeEvents, lifeUpdated, lifeErr := scanner.TrackOpenSignals(ctx, scannerRepo, ohlcv.NewMySQLRepository(db), *providerName, *adjType, scanDate)
+	if lifeErr != nil {
+		logger.Error("signal lifecycle tracking failed", "error", cfg.Redact(lifeErr.Error()))
+	} else {
+		logger.Info("signal lifecycle check complete", "updated", lifeUpdated, "events", len(lifeEvents))
+	}
+
 	if *sendNotif {
 		notifSvc := notify.NewTelegramService(cfg.Telegram, notify.NewMySQLRepository(db), cfg.Redact)
 		sent := notifSvc.NotifyScanResult(ctx, run, qualified, stratCfg)
-		logger.Info("telegram notification dispatch complete", "messages_sent", sent)
+		lifeSent := notifSvc.NotifySignalEvents(ctx, lifeEvents)
+		logger.Info("telegram notification dispatch complete", "scan_messages_sent", sent, "lifecycle_messages_sent", lifeSent)
 	}
 	return nil
 }

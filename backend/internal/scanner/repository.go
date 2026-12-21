@@ -350,7 +350,10 @@ LIMIT ?
 		return nil, err
 	}
 	defer rows.Close()
+	return scanSignalRows(rows)
+}
 
+func scanSignalRows(rows *sql.Rows) ([]SignalRecord, error) {
 	out := make([]SignalRecord, 0)
 	for rows.Next() {
 		var s SignalRecord

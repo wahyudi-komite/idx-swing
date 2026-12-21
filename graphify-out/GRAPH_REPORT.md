@@ -1,50 +1,59 @@
 # Graph Report - idx-swing  (2026-12-21)
 
 ## Corpus Check
-- 88 files · ~69,432 words
+- 87 files · ~69,432 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 9 file(s) not represented in the graph (top: .service 3, .timer 2, .example 1)
+- Unclassified: 9 file(s) not represented in the graph (top: .service 3, (none) 2, .timer 2)
 
 ## Summary
-- 780 nodes · 2524 edges · 34 communities (30 shown, 4 thin omitted)
-- Extraction: 88% EXTRACTED · 12% INFERRED · 0% AMBIGUOUS · INFERRED: 307 edges (avg confidence: 0.8)
+- 879 nodes · 2636 edges · 38 communities (31 shown, 7 thin omitted)
+- Extraction: 88% EXTRACTED · 12% INFERRED · 0% AMBIGUOUS · INFERRED: 323 edges (avg confidence: 0.81)
 - Token cost: 0 input · 0 output
 
+## Graph Freshness
+- Built from commit: `bf918bef`
+- Run `git rev-parse HEAD` and compare to check if the graph is stale.
+- Run `graphify update .` after code changes (no API cost).
+
 ## Community Hubs (Navigation)
-- Community 0
-- Community 1
-- Community 2
-- Community 3
-- Community 4
-- Community 5
-- Community 6
-- Community 7
-- Community 8
-- Community 9
-- Community 10
-- Community 11
-- Community 12
-- Community 13
-- Community 14
-- Community 15
-- Community 16
-- Community 17
-- Community 18
-- Community 19
-- Community 20
-- Community 21
-- Community 22
-- Community 23
-- Community 24
-- Community 25
-- Community 26
-- Community 27
-- Community 28
-- Community 29
-- Community 30
-- Community 31
-- Community 32
-- Community 33
+- main.go
+- Server
+- .SyncDailyBars
+- runBacktest
+- with
+- StrategyConfig
+- context.Context
+- DashboardView.svelte
+- RunRecord
+- notify/repository.go
+- testing.T
+- package.json
+- Calendar
+- fakeSyncRepo
+- CandleChart.svelte
+- IDX Penny Stock Swing Scanner
+- ResilientClient
+- BacktestView.svelte
+- indicators.go
+- compilerOptions
+- .List
+- App.svelte
+- types.ts
+- CandidateView.svelte
+- ScannerView.svelte
+- 2. Completed Milestones
+- README.md
+- Stats
+- VPS Deployment & Operations Runbook
+- Strategy Indicators, Scoring & Backtest Specification
+- backup-db.sh
+- restore-db.sh
+- run-scheduled.sh
+- github.com/wahyudi-komite/idx-swing/backend
+- IDX Penny Stock Swing Scanner
+- Security Review & Hardening Checklist (Phase 5)
+- Anti-Slop Audit #001 (2026-12-19)
+- marketdata/README.md
 
 ## God Nodes (most connected - your core abstractions)
 1. `Fixed` - 32 edges
@@ -56,164 +65,168 @@
 7. `Compute()` - 20 edges
 8. `runServe()` - 19 edges
 9. `Calendar` - 19 edges
-10. `StrategyConfig` - 19 edges
+10. `ResilientClient` - 19 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `TestSettingsNeverLeaksSecretsAndAdminAuthEnforcesToken()` --calls--> `NewServer()`  [INFERRED]
-  backend/internal/api/server_test.go → backend/internal/api/server.go
-- `TestRunBacktestWalkForwardAndCSVExport()` --calls--> `WriteTradesCSV()`  [INFERRED]
-  backend/internal/backtest/engine_test.go → backend/internal/backtest/csv.go
-- `TestSimulateTradeConservativeExecutionRules()` --calls--> `SimulateTrade()`  [INFERRED]
-  backend/internal/backtest/engine_test.go → backend/internal/backtest/engine.go
-- `Run()` --calls--> `DefaultCostConfig()`  [INFERRED]
-  backend/internal/backtest/engine.go → backend/internal/backtest/types.go
-- `TestRunBacktestWalkForwardAndCSVExport()` --calls--> `Run()`  [INFERRED]
-  backend/internal/backtest/engine_test.go → backend/internal/backtest/engine.go
+- `Phase 5 — Production Hardening` --references--> `AdminAuth()`  [INFERRED]
+  docs/IMPLEMENTATION_STATUS.md → backend/internal/api/middleware.go
+- `3. Exact Verification Commands & Actual Results` --references--> `TestMySQLMigrationsAndIdempotency()`  [INFERRED]
+  docs/IMPLEMENTATION_STATUS.md → backend/internal/database/mysql_integration_test.go
+- `1. Decimal Precision & IDX Tick-Size Schedule (`internal/decimal`)` --references--> `IDXTickSize()`  [INFERRED]
+  docs/STRATEGY_INDICATORS.md → backend/internal/decimal/decimal.go
+- `Phase 1 — Data Foundation` --references--> `ResilientClient`  [INFERRED]
+  docs/IMPLEMENTATION_STATUS.md → backend/internal/marketdata/httpclient.go
+- `Phase 1 Acceptance Criteria` --references--> `ResilientClient`  [INFERRED]
+  docs/PHASE1_ACCEPTANCE.md → backend/internal/marketdata/httpclient.go
 
 ## Import Cycles
 - None detected.
 
-## Communities (34 total, 4 thin omitted)
+## Communities (38 total, 7 thin omitted)
 
-### Community 0 - "Community 0"
+### Community 0 - "main.go"
 Cohesion: 0.13
-Nodes (11): splitSQLStatements(), TestEmbeddedMigrationsAreParseable(), TestSplitSQLStatements(), clamp01(), round2(), ScoreCandidate(), ComponentScores, EvidenceItem (+3 more)
+Nodes (8): splitSQLStatements(), TestEmbeddedMigrationsAreParseable(), TestSplitSQLStatements(), ComponentScores, EvidenceItem, ScoreOutcome, chartResponse, instrumentSeed
 
-### Community 1 - "Community 1"
-Cohesion: 0.08
-Nodes (17): ipWindow, RateLimiter, Server, AdminAuth(), clientIP(), MaxBodyBytes(), NewRateLimiter(), SecurityHeaders() (+9 more)
-
-### Community 2 - "Community 2"
+### Community 1 - "Server"
 Cohesion: 0.07
-Nodes (26): Client, TestGuardedProvidersRefuseUnverifiedLiveCalls(), TestYahooListIDXInstruments(), NormalizeSymbol(), TestNormalizeSymbol(), ValidateAdjustmentType(), ValidateBar(), ValidateInstrument() (+18 more)
+Nodes (34): Dependencies, ipWindow, RateLimiter, Server, AdminAuth(), clientIP(), MaxBodyBytes(), NewRateLimiter() (+26 more)
 
-### Community 3 - "Community 3"
-Cohesion: 0.11
-Nodes (35): Dependencies, buildProviders(), main(), runBacktest(), runMigrate(), runScan(), runServe(), runSync() (+27 more)
+### Community 2 - ".SyncDailyBars"
+Cohesion: 0.06
+Nodes (38): Client, buildProviders(), TestGuardedProvidersRefuseUnverifiedLiveCalls(), New(), TestYahooDailyBarsHandles404AsEmpty(), TestYahooListIDXInstruments(), NormalizeSymbol(), TestNormalizeSymbol() (+30 more)
 
-### Community 4 - "Community 4"
+### Community 3 - "runBacktest"
+Cohesion: 0.09
+Nodes (35): main(), runBacktest(), runMigrate(), runScan(), runServe(), runSync(), NewMySQLRepository(), LoadFromDB() (+27 more)
+
+### Community 4 - "with"
 Cohesion: 0.06
 Nodes (43): defaults, name, runs-on, steps, run, MYSQL_DATABASE, MYSQL_PASSWORD, MYSQL_ROOT_PASSWORD (+35 more)
 
-### Community 5 - "Community 5"
-Cohesion: 0.09
-Nodes (22): triggerBacktestRequest, avgFloat(), BuildWalkForwardReport(), ComputeMetrics(), computeSliceMetrics(), medianFloat(), round2(), round4() (+14 more)
+### Community 5 - "StrategyConfig"
+Cohesion: 0.16
+Nodes (5): scanResultRows(), MySQLRepository, Repository, RunOptions, StrategyConfig
 
-### Community 6 - "Community 6"
-Cohesion: 0.13
-Nodes (4): scanIndicatorBars(), Bar, MySQLRepository, MySQLRepository
+### Community 6 - "context.Context"
+Cohesion: 0.15
+Nodes (3): scanIndicatorBars(), Bar, MySQLRepository
 
-### Community 7 - "Community 7"
+### Community 7 - "DashboardView.svelte"
 Cohesion: 0.10
 Nodes (21): badgeClass(), formatIDR(), formatNumber(), formatPct(), formatTimestamp(), DashboardPayload, DataHealth, SettingsPayload (+13 more)
 
-### Community 8 - "Community 8"
-Cohesion: 0.19
-Nodes (8): stubBTRepo, scanRunRow(), CoverageDisclosure, EquityPoint, MySQLRepository, Repository, RunRecord, SimulatedTrade
+### Community 8 - "RunRecord"
+Cohesion: 0.08
+Nodes (21): stubBTRepo, triggerBacktestRequest, avgFloat(), BuildWalkForwardReport(), ComputeMetrics(), computeSliceMetrics(), medianFloat(), round2() (+13 more)
 
-### Community 9 - "Community 9"
-Cohesion: 0.14
-Nodes (10): truncate(), NewTelegramService(), newFakeNotifRepo(), TestTelegramRedactsBotTokenOnFailure(), TelegramConfig, fakeNotifRepo, MySQLRepository, NotificationLog (+2 more)
+### Community 9 - "notify/repository.go"
+Cohesion: 0.26
+Nodes (5): truncate(), fakeNotifRepo, MySQLRepository, NotificationLog, Repository
 
-### Community 10 - "Community 10"
-Cohesion: 0.10
-Nodes (9): nullFixedVal(), parseNullFixed(), Parse(), TestArithmetic(), TestParseAndFormat(), nullableString(), parseNullFixed(), Fixed (+1 more)
+### Community 10 - "testing.T"
+Cohesion: 0.05
+Nodes (43): fixedPtr(), strPtr(), WriteTradesCSV(), TestRunBacktestWalkForwardAndCSVExport(), TestSimulateTradeConservativeExecutionRules(), nullFixedVal(), parseNullFixed(), TestCalendarHolidaysAndSessions() (+35 more)
 
-### Community 11 - "Community 11"
+### Community 11 - "package.json"
 Cohesion: 0.11
 Nodes (22): dependencies, lightweight-charts@^5.4.0, devDependencies, svelte@^5.0.0, svelte-check@^4.0.0, @sveltejs/vite-plugin-svelte@^5.0.0, typescript@^5.7.0, vite@^6.0.0 (+14 more)
 
-### Community 12 - "Community 12"
-Cohesion: 0.15
-Nodes (10): Run(), NormalizeDate(), EvaluateUniverse(), EvaluateHardFilters(), TickerSeries, Calendar, FilterOutcome, RejectionReason (+2 more)
+### Community 12 - "Calendar"
+Cohesion: 0.18
+Nodes (9): Run(), NormalizeDate(), EvaluateUniverse(), EvaluateHardFilters(), TickerSeries, Calendar, FilterOutcome, RejectionReason (+1 more)
 
-### Community 13 - "Community 13"
-Cohesion: 0.19
-Nodes (8): TestLatestCompletedIDXWeekday(), latestCompletedIDXWeekday(), DataHealthResponse, ProviderSummary, stubSyncRepo, fakeSyncRepo, ProviderHealth, SyncLog
+### Community 13 - "fakeSyncRepo"
+Cohesion: 0.27
+Nodes (4): stubSyncRepo, fakeSyncRepo, ProviderHealth, SyncLog
 
-### Community 14 - "Community 14"
+### Community 14 - "CandleChart.svelte"
 Cohesion: 0.18
 Nodes (15): cleanup(), priceEl, Props, renderCharts(), rsiEl, { series, support20 = null, resistance20 = null, theme = 'dark' }, cleanup(), container (+7 more)
 
-### Community 15 - "Community 15"
+### Community 15 - "IDX Penny Stock Swing Scanner"
+Cohesion: 0.05
+Nodes (41): 10. Non-functional requirements, 11. Deployment, 12. Milestones and definition of done, 13. Complete product acceptance criteria, 14. Instructions for Antigravity / AI coding agent, 1. Product vision, 2. Users and use cases, 3. Scope (+33 more)
+
+### Community 16 - "ResilientClient"
 Cohesion: 0.22
-Nodes (16): TestRunBacktestWalkForwardAndCSVExport(), TestSimulateTradeConservativeExecutionRules(), TestCalendarHolidaysAndSessions(), FromInt(), almostEqual(), TestHandCalculatedSMAAndWilderRSI(), TestPersistentDowntrendAndMissingLiquidity(), TestRejectsUnsortedBars() (+8 more)
+Nodes (9): NewResilientClient(), parseRetryAfter(), sleepWithContext(), TestResilientClientDoesNotRetry401(), TestResilientClientRedactsSecretsInErrors(), TestResilientClientRetries429And5xxOnly(), MarketDataConfig, HTTPClientOptions (+1 more)
 
-### Community 16 - "Community 16"
-Cohesion: 0.20
-Nodes (11): NewResilientClient(), parseRetryAfter(), sleepWithContext(), TestResilientClientDoesNotRetry401(), TestResilientClientRedactsSecretsInErrors(), TestResilientClientRetries429And5xxOnly(), New(), TestYahooDailyBarsHandles404AsEmpty() (+3 more)
-
-### Community 17 - "Community 17"
+### Community 17 - "BacktestView.svelte"
 Cohesion: 0.12
 Nodes (17): BacktestRun, adminToken, btName, endDate, err, loadDetail(), loading, loadRuns() (+9 more)
 
-### Community 18 - "Community 18"
-Cohesion: 0.30
-Nodes (16): Compute(), ComputeSeries(), maxSlice(), mean(), medianFixed(), medianFloat(), minSlice(), ptr() (+8 more)
+### Community 18 - "indicators.go"
+Cohesion: 0.16
+Nodes (21): Compute(), ComputeSeries(), maxSlice(), mean(), medianFixed(), medianFloat(), minSlice(), ptr() (+13 more)
 
-### Community 19 - "Community 19"
+### Community 19 - "compilerOptions"
 Cohesion: 0.12
 Nodes (15): compilerOptions, allowImportingTsExtensions, isolatedModules, lib, module, moduleDetection, moduleResolution, noEmit (+7 more)
 
-### Community 20 - "Community 20"
-Cohesion: 0.23
+### Community 20 - ".List"
+Cohesion: 0.31
 Nodes (5): stubInstRepo, ListFilter, Record, Stats, fakeInstrumentRepo
 
-### Community 21 - "Community 21"
+### Community 21 - "App.svelte"
 Cohesion: 0.15
 Nodes (10): activeTab, navItems, selectedSymbol, sysHealth, TabId, theme, toggleTheme(), applyTheme() (+2 more)
 
-### Community 22 - "Community 22"
+### Community 22 - "types.ts"
 Cohesion: 0.13
 Nodes (14): BacktestMetrics, ComponentScores, EvidenceItem, IndicatorSnapshot, InstrumentStats, OHLCVStats, ProviderSummary, RejectionReason (+6 more)
 
-### Community 23 - "Community 23"
+### Community 23 - "CandidateView.svelte"
 Cohesion: 0.18
 Nodes (12): CandidateDetail, buildPlanMetrics(), detail, entryArea(), err, idxTick(), loading, Props (+4 more)
 
-### Community 24 - "Community 24"
+### Community 24 - "ScannerView.svelte"
 Cohesion: 0.14
 Nodes (14): ScanResult, ScanRun, activeRun, err, includeRejected, loading, loadResults(), loadRuns() (+6 more)
 
-### Community 25 - "Community 25"
-Cohesion: 0.31
-Nodes (11): NewService(), NewService(), DBPinger, Service, ServiceParams, Repository, Repository, Service (+3 more)
+### Community 25 - "2. Completed Milestones"
+Cohesion: 0.17
+Nodes (11): 1. Baseline Repository Audit (Before Changes), 2. Completed Milestones, 3. Exact Verification Commands & Actual Results, 4. Remaining External Blockers (Evidence-Based — Cannot Fabricate), 5. Next Concrete Action, Implementation Status, Phase 1 — Data Foundation, Phase 2 — Scanner Engine (+3 more)
 
-### Community 26 - "Community 26"
-Cohesion: 0.36
-Nodes (7): TestSettingsNeverLeaksSecretsAndAdminAuthEnforcesToken(), NewHandler(), TestDataHealthBlocksScanWhenUnverifiedOrEmpty(), TestSystemHealthOKAndDegraded(), NewService(), New(), New()
+### Community 27 - "Stats"
+Cohesion: 0.33
+Nodes (5): DataHealthResponse, ProviderSummary, stubOHLCVRepo, SeriesStat, Stats
 
-### Community 27 - "Community 27"
-Cohesion: 0.48
-Nodes (3): stubOHLCVRepo, SeriesStat, Stats
+### Community 28 - "VPS Deployment & Operations Runbook"
+Cohesion: 0.25
+Nodes (8): 1. Standard Production Paths, 2. Database Provisioning (MySQL 8), 3. Build Production Artifacts, 4. Deploy & Migrate, 5. Production Smoke Test, 6. Controlled Manual Sync & Scan (Only After Provider Verification), 7. Backup, Restore & Rollback, VPS Deployment & Operations Runbook
 
-### Community 28 - "Community 28"
-Cohesion: 0.47
-Nodes (6): IDXTickSize(), IsValidIDXTick(), RoundDownToIDXTick(), RoundUpToIDXTick(), TestIDXTickSize(), TestRoundToIDXTick()
+### Community 29 - "Strategy Indicators, Scoring & Backtest Specification"
+Cohesion: 0.29
+Nodes (7): 1. Decimal Precision & IDX Tick-Size Schedule (`internal/decimal`), 2. Point-in-Time Guarantee & No-Trade Handling, 3. Technical Indicators (`internal/indicators`), 4. Hard Eligibility & Risk Filters (`internal/scanner/filters.go`), 5. Deterministic Weighted Scoring (`internal/scanner/score.go`), 6. Conservative Backtest Conventions (`internal/backtest`), Strategy Indicators, Scoring & Backtest Specification
 
-### Community 29 - "Community 29"
+### Community 34 - "IDX Penny Stock Swing Scanner"
+Cohesion: 0.33
+Nodes (6): Approved stack, CLI commands, IDX Penny Stock Swing Scanner, Implemented Phases, Local development & verification, Project documentation
+
+### Community 35 - "Security Review & Hardening Checklist (Phase 5)"
 Cohesion: 0.40
-Nodes (3): fixedPtr(), strPtr(), WriteTradesCSV()
+Nodes (4): 1. Secret Management, 2. Database & SQL Safety, 4. Residual Operational Responsibilities (Before Going Live), Security Review & Hardening Checklist (Phase 5)
 
 ## Knowledge Gaps
 - **3 isolated node(s):** `github.com/wahyudi-komite/idx-swing/backend`, `MYSQL_PWD`, `MYSQL_PWD`
-  These have ≤1 connection - possible missing edges. (Counts symbols only; 160 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **4 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 225 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **7 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Fixed` connect `Community 10` to `Community 0`, `Community 2`, `Community 5`, `Community 6`, `Community 8`, `Community 15`, `Community 18`, `Community 28`, `Community 29`?**
-  _High betweenness centrality (0.027) - this node is a cross-community bridge._
+- **Why does `ResilientClient` connect `ResilientClient` to `main.go`, `Server`, `.SyncDailyBars`, `runBacktest`, `context.Context`, `2. Completed Milestones`, `README.md`, `Security Review & Hardening Checklist (Phase 5)`?**
+  _High betweenness centrality (0.074) - this node is a cross-community bridge._
 - **What connects `github.com/wahyudi-komite/idx-swing/backend`, `MYSQL_PWD`, `MYSQL_PWD` to the rest of the system?**
-  _3 weakly-connected nodes found - possible missing edges._
-- **Should `Community 0` be split into smaller, more focused modules?**
-  _Cohesion score 0.12759051186017478 - nodes in this community are weakly interconnected._
-- **Why does `Server` connect `Community 1` to `Community 0`, `Community 3`, `Community 8`, `Community 9`, `Community 12`, `Community 25`?**
-  _High betweenness centrality (0.015) - this node is a cross-community bridge._
-- **Should `Community 1` be split into smaller, more focused modules?**
-  _Cohesion score 0.08184143222506395 - nodes in this community are weakly interconnected._
-- **Why does `Run()` connect `Community 12` to `Community 0`, `Community 1`, `Community 3`, `Community 5`, `Community 8`, `Community 15`?**
-  _High betweenness centrality (0.013) - this node is a cross-community bridge._
-- **Should `Community 2` be split into smaller, more focused modules?**
-  _Cohesion score 0.07213114754098361 - nodes in this community are weakly interconnected._
+  _3 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Should `main.go` be split into smaller, more focused modules?**
+  _Cohesion score 0.13499064421277734 - nodes in this community are weakly interconnected._
+- **Why does `IDX Penny Stock Swing Scanner` connect `IDX Penny Stock Swing Scanner` to `README.md`?**
+  _High betweenness centrality (0.066) - this node is a cross-community bridge._
+- **Should `Server` be split into smaller, more focused modules?**
+  _Cohesion score 0.07326007326007326 - nodes in this community are weakly interconnected._
+- **Why does `Phase 1 Acceptance Criteria` connect `README.md` to `ResilientClient`?**
+  _High betweenness centrality (0.057) - this node is a cross-community bridge._
+- **Should `.SyncDailyBars` be split into smaller, more focused modules?**
+  _Cohesion score 0.058496853017400964 - nodes in this community are weakly interconnected._

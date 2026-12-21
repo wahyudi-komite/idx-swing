@@ -15,9 +15,10 @@ import (
 )
 
 const (
-	TypeScanSummary = "scan_summary"
-	TypeCandidate   = "candidate"
-	TypeOpsAlert    = "ops_alert"
+	TypeScanSummary     = "scan_summary"
+	TypeCandidate       = "candidate"
+	TypeSignalLifecycle = "signal_lifecycle"
+	TypeOpsAlert        = "ops_alert"
 )
 
 // TelegramService sends deduplicated server-side Telegram Bot API notifications.
@@ -80,6 +81,70 @@ func (s *TelegramService) NotifyOperationalAlert(ctx context.Context, dedupKey, 
 	}
 	msg := fmt.Sprintf("[OPS ALERT] %s\n\n%s\n\nIDX Swing Scanner", title, s.redact(detail))
 	return s.sendDeduplicated(ctx, TypeOpsAlert, dedupKey, msg)
+}
+
+// NotifySignalEvents sends deduplicated Telegram alerts for tracked signal lifecycle transitions
+// (entry filled, TP1 hit, TP2 hit, stop loss hit, or 15-session max-hold expiry).
+func (s *TelegramService) NotifySignalEvents(ctx context.Context, events []scanner.LifecycleEvent) int {
+	if !s.cfg.Enabled || len(events) == 0 {
+		return 0
+	}
+	sent := 0
+	for _, ev := range events {
+		dedupKey := fmt.Sprintf("signal:%d:%s", ev.SignalID, ev.EventType)
+		msg := formatLifecycleEvent(ev)
+		if s.sendDeduplicated(ctx, TypeSignalLifecycle, dedupKey, msg) {
+			sent++
+		}
+	}
+	return sent
+}
+
+func formatLifecycleEvent(ev scanner.LifecycleEvent) string {
+	var title string
+	switch ev.EventType {
+	case scanner.EventEntryFilled:
+		title = "ENTRY TERISI"
+	case scanner.EventTP1Reached:
+		title = "TARGET TP1 TERCAPAI"
+	case scanner.EventTP2Reached:
+		title = "TARGET TP2 TERCAPAI"
+	case scanner.EventStopLossReached:
+		title = "STOP LOSS TERSENTUH"
+	case scanner.EventExpired:
+		title = "EXPIRED (MAX HOLD)"
+	default:
+		title = strings.ToUpper(ev.EventType)
+	}
+
+	var b strings.Builder
+	fmt.Fprintf(&b, "[%s] %s\n", title, ev.Symbol)
+	fmt.Fprintf(&b, "Tanggal Event: %s (Signal: %s)\n", ev.EventDate, ev.SignalDate)
+	if ev.EntryPrice != nil {
+		fmt.Fprintf(&b, "Entry: Rp%s\n", ev.EntryPrice.String2())
+	}
+	if ev.ExitPrice != nil {
+		fmt.Fprintf(&b, "Harga Event/Exit: Rp%s\n", ev.ExitPrice.String2())
+	}
+	if ev.StopLossPrice != nil {
+		fmt.Fprintf(&b, "SL: Rp%s\n", ev.StopLossPrice.String2())
+	}
+	if ev.TP1Price != nil || ev.TP2Price != nil {
+		parts := []string{}
+		if ev.TP1Price != nil {
+			parts = append(parts, "TP1 Rp"+ev.TP1Price.String2())
+		}
+		if ev.TP2Price != nil {
+			parts = append(parts, "TP2 Rp"+ev.TP2Price.String2())
+		}
+		fmt.Fprintf(&b, "Target: %s\n", strings.Join(parts, " | "))
+	}
+	fmt.Fprintf(&b, "Hold: %d / %d hari bursa\n", ev.HoldingSessions, ev.MaxHoldSessions)
+	if ev.NetReturnPct != nil {
+		fmt.Fprintf(&b, "Return (sebelum fee): %+.2f%%\n", *ev.NetReturnPct)
+	}
+	fmt.Fprintf(&b, "\n%s\n\nIDX Swing Scanner", ev.Detail)
+	return b.String()
 }
 
 func (s *TelegramService) sendDeduplicated(ctx context.Context, notifType, dedupKey, text string) bool {
