@@ -6,9 +6,11 @@ import (
 	"errors"
 	"net/http"
 	"net/http/httptest"
+	"strings"
 	"testing"
 	"time"
 
+	"github.com/wahyudi-komite/idx-swing/backend/internal/calendar"
 	"github.com/wahyudi-komite/idx-swing/backend/internal/indicators"
 	"github.com/wahyudi-komite/idx-swing/backend/internal/instruments"
 	"github.com/wahyudi-komite/idx-swing/backend/internal/marketdata"
@@ -174,5 +176,66 @@ func TestLatestCompletedIDXWeekday(t *testing.T) {
 		if got != tc.want {
 			t.Fatalf("latestCompletedIDXWeekday(%s) = %s, want %s", tc.now.Format(time.RFC3339), got, tc.want)
 		}
+	}
+}
+
+type stubVerifiedProvider struct{ name string }
+
+func (p stubVerifiedProvider) Name() string           { return p.name }
+func (p stubVerifiedProvider) ContractVerified() bool { return true }
+func (p stubVerifiedProvider) Status() marketdata.ProviderStatus {
+	return marketdata.ProviderStatus{
+		Name:             p.name,
+		Configured:       true,
+		ContractVerified: true,
+	}
+}
+func (p stubVerifiedProvider) ListIDXInstruments(context.Context) ([]marketdata.Instrument, error) {
+	return nil, nil
+}
+func (p stubVerifiedProvider) DailyBars(context.Context, string, time.Time, time.Time, string) ([]marketdata.DailyBar, error) {
+	return nil, nil
+}
+
+func TestDataHealthUsesCalendarHolidays(t *testing.T) {
+	jkt, _ := time.LoadLocation("Asia/Jakarta")
+	latest := "2026-12-23"
+	cal := calendar.New(map[string]string{
+		"2026-12-24": "Cuti Bersama Natal",
+		"2026-12-25": "Hari Raya Natal",
+	}, jkt)
+
+	svc := NewService(ServiceParams{
+		PingDB:           func(context.Context) error { return nil },
+		Instruments:      stubInstRepo{stats: instruments.Stats{Total: 100, Active: 100}},
+		OHLCV:            stubOHLCVRepo{stats: ohlcv.Stats{TotalBars: 1000, LatestTradingDate: &latest, Series: []ohlcv.SeriesStat{}}},
+		SyncRepo:         stubSyncRepo{},
+		Providers:        []marketdata.Provider{stubVerifiedProvider{name: "yahoo"}},
+		Calendar:         cal,
+		PrimaryProvider:  "yahoo",
+		FallbackProvider: "apicoid",
+		Timezone:         "Asia/Jakarta",
+		Location:         jkt,
+		Version:          "0.1.0-test",
+	})
+	svc.now = func() time.Time { return time.Date(2026, 12, 28, 2, 21, 0, 0, jkt) }
+
+	resp, ok := svc.DataHealth(context.Background())
+	if !ok {
+		t.Fatal("expected DataHealth ok=true")
+	}
+	if resp.ExpectedTradingDate != "2026-12-23" {
+		t.Fatalf("expected trading date 2026-12-23, got %s", resp.ExpectedTradingDate)
+	}
+	if resp.DataStale {
+		t.Fatalf("expected DataStale=false, got true (reasons: %v)", resp.BlockingReasons)
+	}
+	for _, reason := range resp.BlockingReasons {
+		if strings.Contains(strings.ToLower(reason), "stale") {
+			t.Fatalf("unexpected stale blocking reason: %s", reason)
+		}
+	}
+	if !resp.ScanReady {
+		t.Fatalf("expected ScanReady=true, got false (reasons: %v)", resp.BlockingReasons)
 	}
 }

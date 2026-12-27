@@ -141,6 +141,7 @@ func runServe(cfg *config.Config, logger *slog.Logger) error {
 		OHLCV:            ohlcvRepo,
 		SyncRepo:         syncRepo,
 		Providers:        providers,
+		Calendar:         cal,
 		PrimaryProvider:  cfg.MarketData.Primary,
 		FallbackProvider: cfg.MarketData.Fallback,
 		Timezone:         cfg.Timezone,

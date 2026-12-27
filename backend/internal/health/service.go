@@ -5,6 +5,7 @@ import (
 	"fmt"
 	"time"
 
+	"github.com/wahyudi-komite/idx-swing/backend/internal/calendar"
 	"github.com/wahyudi-komite/idx-swing/backend/internal/instruments"
 	"github.com/wahyudi-komite/idx-swing/backend/internal/marketdata"
 	"github.com/wahyudi-komite/idx-swing/backend/internal/ohlcv"
@@ -64,6 +65,7 @@ type Service struct {
 	ohlcv            ohlcv.Repository
 	syncRepo         sync.Repository
 	providers        []marketdata.Provider
+	calendar         *calendar.Calendar
 	primaryProvider  string
 	fallbackProvider string
 	timezone         string
@@ -79,6 +81,7 @@ type ServiceParams struct {
 	OHLCV            ohlcv.Repository
 	SyncRepo         sync.Repository
 	Providers        []marketdata.Provider
+	Calendar         *calendar.Calendar
 	PrimaryProvider  string
 	FallbackProvider string
 	Timezone         string
@@ -97,6 +100,7 @@ func NewService(p ServiceParams) *Service {
 		ohlcv:            p.OHLCV,
 		syncRepo:         p.SyncRepo,
 		providers:        p.Providers,
+		calendar:         p.Calendar,
 		primaryProvider:  p.PrimaryProvider,
 		fallbackProvider: p.FallbackProvider,
 		timezone:         p.Timezone,
@@ -137,7 +141,11 @@ func (s *Service) SystemHealth(ctx context.Context) (SystemHealthResponse, bool)
 // It returns ok=false when MySQL is unavailable so the HTTP handler can respond 503.
 func (s *Service) DataHealth(ctx context.Context) (DataHealthResponse, bool) {
 	nowLocal := s.now().In(s.location)
-	expectedDate := latestCompletedIDXWeekday(nowLocal).Format("2006-01-02")
+	expectedTime := latestCompletedIDXWeekday(nowLocal)
+	if s.calendar != nil {
+		expectedTime = s.calendar.LatestCompletedSession(nowLocal)
+	}
+	expectedDate := expectedTime.Format("2006-01-02")
 
 	resp := DataHealthResponse{
 		Status:              "ok",
@@ -255,7 +263,7 @@ func (s *Service) mergeProviders(persisted []sync.ProviderHealth) []ProviderSumm
 
 // latestCompletedIDXWeekday estimates the most recent completed IDX trading weekday
 // in Asia/Jakarta time (IDX regular market closes at 16:00 WIB; allow 30m post-close buffer).
-// Exchange holidays are refined via idx_trading_calendar once populated.
+// It is used only as a fallback when no calendar.Calendar is wired into Service.
 func latestCompletedIDXWeekday(nowLocal time.Time) time.Time {
 	d := time.Date(nowLocal.Year(), nowLocal.Month(), nowLocal.Day(), 0, 0, 0, 0, nowLocal.Location())
 
