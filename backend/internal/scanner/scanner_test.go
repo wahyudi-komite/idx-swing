@@ -72,6 +72,7 @@ func TestHardFiltersRejectAllInvalidConditions(t *testing.T) {
 	jkt, _ := time.LoadLocation("Asia/Jakarta")
 	cal := calendar.New(nil, jkt)
 	cfg := DefaultConfig()
+	cfg.MaxDailyPick = 4
 	scanDate := time.Date(2026, 12, 16, 0, 0, 0, 0, time.UTC)
 
 	goodBars := buildIdealAccumulationBars(cal, scanDate, 60, 110, 3_000_000_000)
@@ -163,6 +164,7 @@ func TestEvaluateUniverseCapsAtFourAndIsDeterministic(t *testing.T) {
 	jkt, _ := time.LoadLocation("Asia/Jakarta")
 	cal := calendar.New(nil, jkt)
 	cfg := DefaultConfig()
+	cfg.MaxDailyPick = 4
 	scanDate := time.Date(2026, 12, 16, 0, 0, 0, 0, time.UTC)
 
 	// Create 6 strong candidates + 2 rejected tickers -> must return at most 4 qualified!

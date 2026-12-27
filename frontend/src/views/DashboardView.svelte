@@ -110,7 +110,7 @@
     </article>
     <article class="panel stat-card">
       <span class="label">Qualified Candidates</span>
-      <strong class="metric-val">{formatNumber(data.latest_scan?.qualified_count ?? 0)} / 4</strong>
+      <strong class="metric-val">{formatNumber(data.latest_scan?.qualified_count ?? 0)} / 15</strong>
       <span class="sub">Min score 75 · Strong ≥ 85</span>
     </article>
     <article class="panel stat-card">
@@ -275,6 +275,13 @@
                     <div>
                       <strong>{formatIDR(s.exit_price)}</strong>
                       <div class="sub">{s.exit_date} · {formatPct(s.net_return_pct, true)}</div>
+                    </div>
+                  {:else if s.last_price}
+                    <div>
+                      <strong>Last {formatIDR(s.last_price)}</strong>
+                      <div class="sub">
+                        {s.last_price_date ?? 'Open'}{s.unrealized_return_pct !== undefined && s.unrealized_return_pct !== null ? ` · ${formatPct(s.unrealized_return_pct, true)}` : ''}
+                      </div>
                     </div>
                   {:else}
                     <span class="muted">Open</span>

@@ -350,7 +350,45 @@ LIMIT ?
 		return nil, err
 	}
 	defer rows.Close()
-	return scanSignalRows(rows)
+	signals, err := scanSignalRows(rows)
+	if err != nil || len(signals) == 0 {
+		return signals, err
+	}
+	// Populate latest close price for open signals so the dashboard shows live mark-to-market status.
+	for i := range signals {
+		s := &signals[i]
+		if s.Status != SignalEntryPending && s.Status != SignalActiveEvaluation {
+			continue
+		}
+		var closeStr sql.NullString
+		var dt sql.NullTime
+		qErr := r.db.QueryRowContext(ctx, `
+SELECT close_price, trading_date
+FROM idx_ohlcv_daily
+WHERE instrument_id = ?
+ORDER BY trading_date DESC
+LIMIT 1
+`, s.InstrumentID).Scan(&closeStr, &dt)
+		if qErr != nil {
+			continue
+		}
+		if lp := parseNullFixed(closeStr); lp != nil {
+			s.LastPrice = lp
+			if dt.Valid {
+				d := dt.Time.Format("2006-01-02")
+				s.LastPriceDate = &d
+			}
+			ref := s.SignalClose
+			if s.EntryPrice != nil && *s.EntryPrice > 0 {
+				ref = *s.EntryPrice
+			}
+			if ref > 0 {
+				pct := round2Pct((lp.Float64() - ref.Float64()) / ref.Float64() * 100.0)
+				s.UnrealizedReturnPct = &pct
+			}
+		}
+	}
+	return signals, nil
 }
 
 func scanSignalRows(rows *sql.Rows) ([]SignalRecord, error) {

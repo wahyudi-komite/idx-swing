@@ -8,7 +8,13 @@
   import SettingsView from './views/SettingsView.svelte';
   import type { SystemHealth } from './lib/types';
   import { badgeClass } from './lib/format';
-  import { applyTheme, getInitialTheme, type ThemeMode } from './lib/theme';
+  import {
+    applyThemePreference,
+    getInitialTheme,
+    getThemePreference,
+    type ThemeMode,
+    type ThemePreference
+  } from './lib/theme';
 
   type TabId = 'dashboard' | 'scanner' | 'candidate' | 'backtest' | 'data-health' | 'settings';
 
@@ -24,18 +30,21 @@
   let activeTab: TabId = $state('dashboard');
   let selectedSymbol = $state('');
   let sysHealth: SystemHealth | null = $state(null);
+  let themePref: ThemePreference = $state(getThemePreference());
   let theme: ThemeMode = $state(getInitialTheme());
 
-  function syncThemeColorMeta(mode: ThemeMode) {
-    if (typeof document === 'undefined') return;
-    const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', mode === 'light' ? '#f4f6fa' : '#0b1220');
-  }
+  const themeOrder: ThemePreference[] = ['auto', 'light', 'dark'];
 
   function toggleTheme() {
-    theme = theme === 'dark' ? 'light' : 'dark';
-    applyTheme(theme);
-    syncThemeColorMeta(theme);
+    const nextIdx = (themeOrder.indexOf(themePref) + 1) % themeOrder.length;
+    themePref = themeOrder[nextIdx];
+    theme = applyThemePreference(themePref);
+  }
+
+  function themeLabel(pref: ThemePreference): string {
+    if (pref === 'auto') return 'Theme: Auto (system). Click for Light';
+    if (pref === 'light') return 'Theme: Light. Click for Dark';
+    return 'Theme: Dark. Click for Auto';
   }
 
   function openSymbol(sym: string) {
@@ -51,16 +60,31 @@
     }
   }
 
-  onMount(async () => {
-    syncThemeColorMeta(theme);
-    try {
-      const res = await fetch('/api/health');
-      if ((res.headers.get('content-type') || '').includes('application/json')) {
-        sysHealth = await res.json();
+  onMount(() => {
+    theme = applyThemePreference(themePref);
+
+    const mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: light)') : null;
+    const onSchemeChange = () => {
+      if (themePref === 'auto') {
+        theme = applyThemePreference('auto');
       }
-    } catch {
-      sysHealth = null;
-    }
+    };
+    mq?.addEventListener?.('change', onSchemeChange);
+
+    (async () => {
+      try {
+        const res = await fetch('/api/health');
+        if ((res.headers.get('content-type') || '').includes('application/json')) {
+          sysHealth = await res.json();
+        }
+      } catch {
+        sysHealth = null;
+      }
+    })();
+
+    return () => {
+      mq?.removeEventListener?.('change', onSchemeChange);
+    };
   });
 </script>
 
@@ -86,10 +110,24 @@
         type="button"
         class="theme-toggle"
         onclick={toggleTheme}
-        aria-pressed={theme === 'light'}
-        aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
+        aria-label={themeLabel(themePref)}
+        title={themeLabel(themePref)}
       >
-        {theme === 'dark' ? 'Light' : 'Dark'}
+        {#if themePref === 'auto'}
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+            <path d="M8 21h8M12 17v4" />
+          </svg>
+        {:else if themePref === 'light'}
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+          </svg>
+        {:else}
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        {/if}
       </button>
     </div>
   </header>

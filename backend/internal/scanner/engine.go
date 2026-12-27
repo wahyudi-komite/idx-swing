@@ -69,28 +69,31 @@ type ScanRun struct {
 
 // SignalRecord tracks the lifecycle of a qualifying candidate.
 type SignalRecord struct {
-	ID              uint64         `json:"id"`
-	ScanResultID    uint64         `json:"scan_result_id"`
-	InstrumentID    uint64         `json:"instrument_id"`
-	Symbol          string         `json:"symbol"`
-	SignalDate      string         `json:"signal_date"`
-	SignalClose     decimal.Fixed  `json:"signal_close"`
-	TotalScore      float64        `json:"total_score"`
-	ScoreBand       string         `json:"score_band"`
-	Status          string         `json:"status"`
-	EntryDate       *string        `json:"entry_date"`
-	EntryPrice      *decimal.Fixed `json:"entry_price"`
-	StopLossPrice   *decimal.Fixed `json:"stop_loss_price"`
-	TP1Price        *decimal.Fixed `json:"tp1_price"`
-	TP2Price        *decimal.Fixed `json:"tp2_price"`
-	MaxHoldSessions int            `json:"max_hold_sessions"`
-	ExitDate        *string        `json:"exit_date"`
-	ExitPrice       *decimal.Fixed `json:"exit_price"`
-	HoldingSessions int            `json:"holding_sessions"`
-	NetReturnPct    *float64       `json:"net_return_pct"`
-	MAEPct          *float64       `json:"mae_pct"`
-	MFEPct          *float64       `json:"mfe_pct"`
-	Notes           string         `json:"notes,omitempty"`
+	ID                  uint64         `json:"id"`
+	ScanResultID        uint64         `json:"scan_result_id"`
+	InstrumentID        uint64         `json:"instrument_id"`
+	Symbol              string         `json:"symbol"`
+	SignalDate          string         `json:"signal_date"`
+	SignalClose         decimal.Fixed  `json:"signal_close"`
+	TotalScore          float64        `json:"total_score"`
+	ScoreBand           string         `json:"score_band"`
+	Status              string         `json:"status"`
+	EntryDate           *string        `json:"entry_date"`
+	EntryPrice          *decimal.Fixed `json:"entry_price"`
+	StopLossPrice       *decimal.Fixed `json:"stop_loss_price"`
+	TP1Price            *decimal.Fixed `json:"tp1_price"`
+	TP2Price            *decimal.Fixed `json:"tp2_price"`
+	MaxHoldSessions     int            `json:"max_hold_sessions"`
+	ExitDate            *string        `json:"exit_date"`
+	ExitPrice           *decimal.Fixed `json:"exit_price"`
+	HoldingSessions     int            `json:"holding_sessions"`
+	NetReturnPct        *float64       `json:"net_return_pct"`
+	MAEPct              *float64       `json:"mae_pct"`
+	MFEPct              *float64       `json:"mfe_pct"`
+	LastPrice           *decimal.Fixed `json:"last_price,omitempty"`
+	LastPriceDate       *string        `json:"last_price_date,omitempty"`
+	UnrealizedReturnPct *float64       `json:"unrealized_return_pct,omitempty"`
+	Notes               string         `json:"notes,omitempty"`
 }
 
 // EvaluationBatch holds the deterministic output of EvaluateUniverse.
@@ -104,7 +107,7 @@ type EvaluationBatch struct {
 }
 
 // EvaluateUniverse runs hard filters and deterministic scoring across all tickers for a scan date.
-// It returns at most cfg.MaxDailyPick (default 4) qualified candidates scoring >= cfg.MinQualifyScore,
+// It returns at most cfg.MaxDailyPick (default 15) qualified candidates scoring >= cfg.MinQualifyScore,
 // and never relaxes filters to pad the candidate list.
 func EvaluateUniverse(inputs []TickerInput, cfg StrategyConfig, cal *calendar.Calendar) (EvaluationBatch, error) {
 	if err := cfg.Validate(); err != nil {

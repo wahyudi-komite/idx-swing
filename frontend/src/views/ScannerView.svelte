@@ -109,7 +109,7 @@
 
 {#if results.length === 0 && !loading}
   <section class="panel">
-    <p class="muted">No candidates match the current filter. Filters are never relaxed to pad the top-4 list.</p>
+    <p class="muted">No candidates match the current filter. Filters are never relaxed to pad the candidate list.</p>
   </section>
 {:else}
   <div class="stack">

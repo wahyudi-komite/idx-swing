@@ -179,6 +179,9 @@ export interface SignalRecord {
   net_return_pct: number | null;
   mae_pct: number | null;
   mfe_pct: number | null;
+  last_price?: string | null;
+  last_price_date?: string | null;
+  unrealized_return_pct?: number | null;
 }
 
 export interface DashboardPayload {

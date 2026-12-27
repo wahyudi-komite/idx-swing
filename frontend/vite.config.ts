@@ -9,6 +9,7 @@ export default defineConfig({
     proxy: { '/api': apiTarget }
   },
   preview: {
+    allowedHosts: true,
     proxy: { '/api': apiTarget }
   }
 });

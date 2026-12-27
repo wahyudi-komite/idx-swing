@@ -71,7 +71,7 @@ func DefaultConfig() StrategyConfig {
 		WeightLiquidity:   15,
 		MinQualifyScore:   75,
 		StrongScoreCutoff: 85,
-		MaxDailyPick:      4,
+		MaxDailyPick:      15,
 
 		RSIPreferredLow:  45,
 		RSIPreferredHigh: 60,

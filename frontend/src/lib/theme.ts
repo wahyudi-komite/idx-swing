@@ -1,32 +1,55 @@
 export type ThemeMode = 'dark' | 'light';
+export type ThemePreference = 'auto' | 'dark' | 'light';
 
 const STORAGE_KEY = 'idx-swing-theme';
 
-export function getInitialTheme(): ThemeMode {
-  if (typeof window === 'undefined') return 'dark';
-  const attr = document.documentElement.getAttribute('data-theme');
-  if (attr === 'light' || attr === 'dark') return attr;
-  try {
-    const saved = window.localStorage.getItem(STORAGE_KEY);
-    if (saved === 'light' || saved === 'dark') return saved;
-  } catch {
-    // ignore storage errors
-  }
-  if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+export function getSystemTheme(): ThemeMode {
+  if (typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
     return 'light';
   }
   return 'dark';
 }
 
-export function applyTheme(theme: ThemeMode): void {
-  if (typeof document !== 'undefined') {
-    document.documentElement.setAttribute('data-theme', theme);
-  }
+export function getThemePreference(): ThemePreference {
+  if (typeof window === 'undefined') return 'auto';
   try {
-    window.localStorage.setItem(STORAGE_KEY, theme);
+    const saved = window.localStorage.getItem(STORAGE_KEY);
+    if (saved === 'light' || saved === 'dark' || saved === 'auto') return saved;
   } catch {
     // ignore storage errors
   }
+  return 'auto';
+}
+
+export function resolveTheme(pref: ThemePreference): ThemeMode {
+  return pref === 'auto' ? getSystemTheme() : pref;
+}
+
+export function getInitialTheme(): ThemeMode {
+  if (typeof document !== 'undefined') {
+    const attr = document.documentElement.getAttribute('data-theme');
+    if (attr === 'light' || attr === 'dark') return attr;
+  }
+  return resolveTheme(getThemePreference());
+}
+
+export function applyThemePreference(pref: ThemePreference): ThemeMode {
+  const resolved = resolveTheme(pref);
+  if (typeof document !== 'undefined') {
+    document.documentElement.setAttribute('data-theme', resolved);
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', resolved === 'light' ? '#f4f6fa' : '#0b1220');
+  }
+  try {
+    window.localStorage.setItem(STORAGE_KEY, pref);
+  } catch {
+    // ignore storage errors
+  }
+  return resolved;
+}
+
+export function applyTheme(theme: ThemeMode): void {
+  applyThemePreference(theme);
 }
 
 export function getChartPalette(theme: ThemeMode) {
